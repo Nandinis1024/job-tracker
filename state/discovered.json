@@ -1,0 +1,186 @@
+{
+ "Zscaler": [
+  "greenhouse",
+  "zscaler"
+ ],
+ "Toast": [
+  "greenhouse",
+  "toast"
+ ],
+ "Snowflake": [
+  "ashby",
+  "snowflake"
+ ],
+ "Spotify": [
+  "lever",
+  "spotify"
+ ],
+ "Grab": [
+  "smartrecruiters",
+  "grab"
+ ],
+ "Tekion": [
+  "ashby",
+  "tekion"
+ ],
+ "Razorpay": [
+  "greenhouse",
+  "razorpaysoftwareprivatelimited"
+ ],
+ "Meesho": [
+  "lever",
+  "meesho"
+ ],
+ "Groww": [
+  "greenhouse",
+  "groww"
+ ],
+ "CRED": [
+  "lever",
+  "cred"
+ ],
+ "InMobi / Glance": [
+  "greenhouse",
+  "inmobi"
+ ],
+ "Freshworks": [
+  "smartrecruiters",
+  "freshworks"
+ ],
+ "Slice": [
+  "greenhouse",
+  "slice"
+ ],
+ "Navi": [
+  "ashby",
+  "navi"
+ ],
+ "Druva": [
+  "greenhouse",
+  "druva"
+ ],
+ "Unacademy": [
+  "smartrecruiters",
+  "unacademy"
+ ],
+ "Whatfix": [
+  "smartrecruiters",
+  "whatfix"
+ ],
+ "Mindtickle": [
+  "lever",
+  "mindtickle"
+ ],
+ "DevRev": [
+  "greenhouse",
+  "devrev"
+ ],
+ "Cars24": [
+  "smartrecruiters",
+  "cars24"
+ ],
+ "Atlan": [
+  "ashby",
+  "atlan"
+ ],
+ "Hevo Data": [
+  "lever",
+  "hevodata"
+ ],
+ "Drivetrain": [
+  "lever",
+  "drivetrain"
+ ],
+ "Sarvam AI": [
+  "ashby",
+  "sarvam"
+ ],
+ "Plane": [
+  "ashby",
+  "plane"
+ ],
+ "Vercel": [
+  "greenhouse",
+  "vercel"
+ ],
+ "FurtherAI": [
+  "ashby",
+  "furtherai"
+ ],
+ "Grafana Labs": [
+  "greenhouse",
+  "grafanalabs"
+ ],
+ "Astra Security": [
+  "ashby",
+  "astra"
+ ],
+ "Mozilla": [
+  "greenhouse",
+  "mozilla"
+ ],
+ "Wikimedia": [
+  "greenhouse",
+  "wikimedia"
+ ],
+ "Netlify": [
+  "greenhouse",
+  "netlify"
+ ],
+ "Supabase": [
+  "ashby",
+  "supabase"
+ ],
+ "Zapier": [
+  "ashby",
+  "zapier"
+ ],
+ "Sentry": [
+  "ashby",
+  "sentry"
+ ],
+ "Remote.com": [
+  "greenhouse",
+  "remote"
+ ],
+ "PostHog": [
+  "ashby",
+  "posthog"
+ ],
+ "Linear": [
+  "ashby",
+  "linear"
+ ],
+ "n8n": [
+  "ashby",
+  "n8n"
+ ],
+ "Mattermost": [
+  "greenhouse",
+  "mattermost"
+ ],
+ "Airbyte": [
+  "ashby",
+  "airbyte"
+ ],
+ "Clerk": [
+  "ashby",
+  "clerk"
+ ],
+ "Replit": [
+  "ashby",
+  "replit"
+ ],
+ "Temporal": [
+  "ashby",
+  "temporal"
+ ],
+ "Toptal": [
+  "lever",
+  "toptal"
+ ],
+ "Zeta": [
+  "lever",
+  "zeta"
+ ]
+}
