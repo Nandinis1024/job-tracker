@@ -1,13 +1,34 @@
 {
  "meta": {
-  "updated": "2026-12-04 05:08 UTC",
-  "count": 82,
-  "stretch": 47,
-  "new": 129,
+  "updated": "2026-12-04 21:29 UTC",
+  "count": 76,
+  "stretch": 49,
+  "new": 125,
   "sources_ok": 154,
   "sources_failed": 67
  },
  "jobs": [
+  {
+   "id": "Stripe::8289422",
+   "company": "Stripe",
+   "title": "Frontend Engineer, Payments & Risk",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+   "posted": "2026-12-04",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-12-04"
+  },
   {
    "id": "OpenAI::3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
    "company": "OpenAI",
@@ -114,27 +135,6 @@
    "sort_date": "2026-11-11"
   },
   {
-   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
-   "company": "HP",
-   "title": "Software Development Engineer- Frontend",
-   "location": "2 Locations",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
-   "posted": "2026-11-10",
-   "posted_label": "Posted 24 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-10"
-  },
-  {
    "id": "Stripe::8353949",
    "company": "Stripe",
    "title": "Frontend Engineer, Link",
@@ -196,27 +196,6 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-09"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
-   "company": "NVIDIA",
-   "title": "Front-End Integration Engineer",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
-   "posted": "2026-11-04",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-04"
   },
   {
    "id": "Stripe::8212319",
@@ -387,6 +366,27 @@
    "sort_date": "2026-08-31"
   },
   {
+   "id": "NVIDIA::/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
+   "company": "NVIDIA",
+   "title": "Front-End Integration Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
+   "posted": "2026-08-27",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-08-27"
+  },
+  {
    "id": "Plane::09c61871-310a-4f2d-b622-755ee9275ea5",
    "company": "Plane",
    "title": "Software Engineer, Frontend (React)",
@@ -490,27 +490,6 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-01"
-  },
-  {
-   "id": "Stripe::8421000",
-   "company": "Stripe",
-   "title": "Software Engineer, Full Stack Atlas",
-   "location": "South San Francisco, CA | US-PERM",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-   "posted": "2026-11-27",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-27"
   },
   {
    "id": "OpenAI::0d06daee-298b-4594-a67b-8955d07adb22",
@@ -681,48 +660,6 @@
    "sort_date": "2026-11-03"
   },
   {
-   "id": "GitLab::8912709002",
-   "company": "GitLab",
-   "title": "Fullstack Engineer, Source Code: Repository Services (Ruby)",
-   "location": "Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
-   "posted": "2026-10-29",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-10-29"
-  },
-  {
-   "id": "GitLab::8922427002",
-   "company": "GitLab",
-   "title": "Fullstack Engineer, Source Code: Repository Services (Ruby)",
-   "location": "Remote, Canada",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
-   "posted": "2026-10-29",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-10-29"
-  },
-  {
    "id": "Apna::B5820BBA78",
    "company": "Apna",
    "title": "Full Stack Software Developer",
@@ -870,11 +807,11 @@
    "sort_date": "2026-10-02"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -891,11 +828,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1059,6 +996,27 @@
    "sort_date": "2026-12-04"
   },
   {
+   "id": "Supabase::58bdebab-b544-41df-8c25-de6c7ba60723",
+   "company": "Supabase",
+   "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+   "location": "Remote, APAC",
+   "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
+   "posted": "2026-12-04",
+   "posted_label": null,
+   "remote": true,
+   "source": "Ashby",
+   "tier": "remote_global",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-12-04"
+  },
+  {
    "id": "Qualcomm::446722449458",
    "company": "Qualcomm",
    "title": "Associate Engineer",
@@ -1164,27 +1122,6 @@
    "sort_date": "2026-12-01"
   },
   {
-   "id": "Microsoft::1970393556913319",
-   "company": "Microsoft",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
-   "posted": "2026-11-27",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-27"
-  },
-  {
    "id": "Amazon::10611128",
    "company": "Amazon",
    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
@@ -1269,27 +1206,6 @@
    "sort_date": "2026-11-16"
   },
   {
-   "id": "Intel::/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-   "company": "Intel",
-   "title": "System Debug Software Engineer",
-   "location": "India, Bangalore",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-   "posted": "2026-11-13",
-   "posted_label": "Posted 21 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-13"
-  },
-  {
    "id": "Qualcomm::446721997186",
    "company": "Qualcomm",
    "title": "Associate Engineer",
@@ -1330,27 +1246,6 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Rubrik::8327940",
-   "company": "Rubrik",
-   "title": "Software Engineer - Cloud Native Protection",
-   "location": "Bangalore  | Bangalore, India Office",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940",
-   "posted": "2026-11-11",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-11"
   },
   {
    "id": "GitLab::8916232002",
@@ -1668,27 +1563,6 @@
    "sort_date": "2026-09-09"
   },
   {
-   "id": "GitLab::8775507002",
-   "company": "GitLab",
-   "title": "Intermediate Backend Engineer, India",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002",
-   "posted": "2026-09-02",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-09-02"
-  },
-  {
    "id": "Supabase::4eb14408-51e6-4c58-812a-3782d5c0b045",
    "company": "Supabase",
    "title": "Platform Engineer - Compute Capacity",
@@ -1729,6 +1603,27 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-01"
+  },
+  {
+   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
+   "company": "HP",
+   "title": "Software Development Engineer- Frontend",
+   "location": "Bengaluru, Karnataka, India / Sant Cugat del Valles, Barcelona, Spain",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
+   "posted": "2026-11-09",
+   "posted_label": "Posted 25 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-11-09"
   },
   {
    "id": "Snowflake::b3fab313-f31f-44b6-8c32-222084f93259",
@@ -1836,6 +1731,27 @@
    "sort_date": "2026-09-23"
   },
   {
+   "id": "Amazon::10621187",
+   "company": "Amazon",
+   "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra",
+   "posted": "2026-12-04",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-12-04"
+  },
+  {
    "id": "Goldman Sachs::https://higher.gs.com/roles/187976",
    "company": "Goldman Sachs",
    "title": "Software Engineer, Global Investment Research, Agentic Systems",
@@ -1905,7 +1821,7 @@
    "location": "India, Bengaluru / India, Pune",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
    "posted": "2026-11-25",
-   "posted_label": "Posted 8 Days Ago",
+   "posted_label": "Posted 9 Days Ago",
    "remote": false,
    "source": "Workday",
    "tier": "mnc",
@@ -2214,6 +2130,27 @@
    "sort_date": "2026-10-26"
   },
   {
+   "id": "Amazon::10587759",
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon Photos",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10587759/software-development-engineer-amazon-photos",
+   "posted": "2026-10-23",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-10-23"
+  },
+  {
    "id": "Amazon::10580361",
    "company": "Amazon",
    "title": "Software Development Engineer, Prime Video Experience Tech",
@@ -2296,27 +2233,6 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-10"
-  },
-  {
-   "id": "Amazon::10573003",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Amazon",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10573003/software-development-engineer-amazon",
-   "posted": "2026-10-08",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-10-08"
   },
   {
    "id": "Amazon::10571791",
@@ -3167,7 +3083,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 47
+   "jobs": 48
   },
   {
    "company": "American Express",
@@ -3419,7 +3335,7 @@
    "company": "GitLab",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 5
+   "jobs": 2
   },
   {
    "company": "Glean",
@@ -3575,7 +3491,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Mindtickle",
@@ -3677,13 +3593,13 @@
    "company": "Okta",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "OpenAI",
    "ok": true,
    "info": "ashby:openai",
-   "jobs": 32
+   "jobs": 31
   },
   {
    "company": "Oracle",
@@ -3803,7 +3719,7 @@
    "company": "Rubrik",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 3
+   "jobs": 2
   },
   {
    "company": "Salesforce",
@@ -3905,7 +3821,7 @@
    "company": "Supabase",
    "ok": true,
    "info": "ashby:supabase",
-   "jobs": 17
+   "jobs": 18
   },
   {
    "company": "Target",

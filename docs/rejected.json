@@ -443,22 +443,22 @@
  {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
+  "why": "asks 5+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
@@ -474,6 +474,13 @@
   "location": "Bangalore, India",
   "why": "old (2026-07-27)",
   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
+ },
+ {
+  "company": "Intel",
+  "title": "System Debug Software Engineer",
+  "location": "India, Bangalore",
+  "why": "asks 5+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184"
  },
  {
   "company": "Intercom",
@@ -526,20 +533,6 @@
  },
  {
   "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
- },
- {
-  "company": "NVIDIA",
   "title": "CAD Engineer",
   "location": "India, Bengaluru",
   "why": "not a software title",
@@ -553,18 +546,25 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
  },
  {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+ },
+ {
   "company": "Okta",
   "title": "Demo Engineering Developer",
   "location": "Bengaluru, India",
   "why": "asks 5+ years",
   "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182"
- },
- {
-  "company": "Okta",
-  "title": "Workday Extend Developer",
-  "location": "Bengaluru, India",
-  "why": "asks 8+ years",
-  "url": "https://www.okta.com/company/careers/opportunity/8195169?gh_jid=8195169"
  },
  {
   "company": "OpenAI",
@@ -635,13 +635,6 @@
   "location": "San Francisco / New York City / United States",
   "why": "asks 7+ years",
   "url": "https://jobs.ashbyhq.com/openai/60f8bcbc-3ca5-42f4-a73b-e864a6340a16"
- },
- {
-  "company": "OpenAI",
-  "title": "Full-Stack Software Engineer, Child Safety Tools & Systems",
-  "location": "San Francisco / United States",
-  "why": "asks 7+ years",
-  "url": "https://jobs.ashbyhq.com/openai/ac442f1f-c0d2-4608-a155-bfc89190e01c"
  },
  {
   "company": "OpenAI",
