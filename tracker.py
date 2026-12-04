@@ -673,23 +673,26 @@ def run(fetcher=None):
     weights = {name: i for i, (name, _) in enumerate(cfg["categories"])}
     weights["Software Engineer (general)"] = cfg.get("general_swe_rank", 2.5)
 
-    final, ids = [], set()
+    final, ids, rejected = [], set(), []
+    rej = lambda j, why: rejected.append({"company": j["company"], "title": j["title"], "location": j["location"][:60], "why": why, "url": j["url"]})
     for j in all_jobs:
         j.pop("_needs_detail", None)
         ok, loc_kind = location_ok(j, F, cfg)
-        if not ok or j["id"] in ids:
+        if not ok:
+            rej(j, "location"); continue
+        if j["id"] in ids:
             continue
         yrs = min_years(j["description"])
         if yrs is not None and yrs > max_years:
-            continue
+            rej(j, f"asks {yrs}+ years"); continue
         if j["posted"] and j["posted"] < cutoff:
-            continue
+            rej(j, f"old ({j['posted']})"); continue
         ids.add(j["id"])
         first_seen = seen.get(j["id"], TODAY)
         seen[j["id"]] = first_seen
         cat = classify(j["title"], j["description"], F)
         if cat == "Software Engineer (general)" and not F["general_ok"].search(j["title"]):
-            continue
+            rej(j, "not a software title"); continue
         entry = bool(F["entry"].search(j["title"])) or (yrs is not None and yrs <= 1)
         j.update({
             "category": cat,
@@ -711,6 +714,7 @@ def run(fetcher=None):
     old_cut = (NOW - timedelta(days=30)).date().isoformat()
     seen = {k: v for k, v in seen.items() if k in live or v >= old_cut}
 
+    save_json("docs/rejected.json", sorted(rejected, key=lambda r: (r["company"], r["why"])))
     save_json("state/seen.json", seen)
     save_json("state/discovered.json", discovered)
     health.sort(key=lambda h: (h["ok"], h["company"]))

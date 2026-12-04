@@ -17,7 +17,7 @@ def raw(url, data=None, headers=None, method=None):
     if body: h["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=body, headers=h, method=method)
     try:
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with urllib.request.urlopen(req, timeout=12) as r:
             return r.status, dict(r.headers), r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         return e.code, dict(e.headers), e.read().decode("utf-8", "replace")[:500]
@@ -107,13 +107,18 @@ CAREERS = {
 }
 ATS = r"(greenhouse\.io/[\w-]+|lever\.co/[\w-]+|ashbyhq\.com/[\w.-]+|smartrecruiters\.com/[\w-]+|myworkdayjobs\.com/[\w/-]+|workable\.com/[\w-]+|recruitee\.com|[\w-]+\.keka\.com|darwinbox\.in|[\w-]+\.darwinbox\.in|rippling\.com/[\w-]+/jobs|ats\.rippling\.com/[\w-]+|freshteam\.com|zohorecruit\.[\w.]+|bamboohr\.com|eightfold\.ai|phenompeople|icims\.com|successfactors|oraclecloud\.com|jobvite\.com|taleo\.net|teamtailor\.com|breezy\.hr|personio\.[\w]+|pinpointhq\.com|hirist|instahyre\.com/[\w-]+|trakstar\.com|mynexthire\.com|turbohire\.co|superset\.com|careers-page\.com|jobs\.gem\.com/[\w-]+|dover\.com/[\w/-]+|wellfound\.com/company/[\w-]+)"
 def careers():
-    for name, url in CAREERS.items():
+    from concurrent.futures import ThreadPoolExecutor
+    def one(item):
+        name, url = item
         try:
             st, hd, body = raw(url, headers={"Accept": "text/html"})
         except Exception as e:
-            print(f"{name:14} ERR {e}"); continue
+            return f"{name:14} ERR {e}"
         hits = sorted(set(m.group(0) for m in re.finditer(r"[\w.-]*" + ATS + r"[\w/.?=&-]*", body)))[:6]
-        print(f"{name:14} {st} len={len(body):>7} {hits}")
+        return f"{name:14} {st} len={len(body):>7} {hits}"
+    with ThreadPoolExecutor(16) as ex:
+        for line in ex.map(one, CAREERS.items()):
+            print(line, flush=True)
 
 which = sys.argv[1:] or ["workday", "eightfold", "atlassian", "oracle", "smart", "uber", "careers"]
 if "workday" in which: show("workday nvidia", workday)
