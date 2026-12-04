@@ -198,5 +198,189 @@
  "Apna": [
   "workable",
   "apna"
+ ],
+ "Figma": [
+  "greenhouse",
+  "figma"
+ ],
+ "Notion": [
+  "ashby",
+  "notion"
+ ],
+ "Ramp": [
+  "greenhouse",
+  "ramp"
+ ],
+ "Discord": [
+  "greenhouse",
+  "discord"
+ ],
+ "Airtable": [
+  "greenhouse",
+  "airtable"
+ ],
+ "Asana": [
+  "greenhouse",
+  "asana"
+ ],
+ "Webflow": [
+  "ashby",
+  "webflow"
+ ],
+ "Duolingo": [
+  "greenhouse",
+  "duolingo"
+ ],
+ "Squarespace": [
+  "greenhouse",
+  "squarespace"
+ ],
+ "Brex": [
+  "greenhouse",
+  "brex"
+ ],
+ "Mercury": [
+  "greenhouse",
+  "mercury"
+ ],
+ "Plaid": [
+  "ashby",
+  "plaid"
+ ],
+ "Intercom": [
+  "greenhouse",
+  "intercom"
+ ],
+ "Contentful": [
+  "greenhouse",
+  "contentful"
+ ],
+ "Miro": [
+  "greenhouse",
+  "realtimeboardglobal"
+ ],
+ "Monzo": [
+  "greenhouse",
+  "monzo"
+ ],
+ "N26": [
+  "greenhouse",
+  "n26"
+ ],
+ "Adyen": [
+  "greenhouse",
+  "adyen"
+ ],
+ "Deliveroo": [
+  "greenhouse",
+  "deliveroo"
+ ],
+ "GetYourGuide": [
+  "ashby",
+  "getyourguide"
+ ],
+ "Celonis": [
+  "greenhouse",
+  "celonis"
+ ],
+ "SumUp": [
+  "greenhouse",
+  "sumup"
+ ],
+ "HelloFresh": [
+  "greenhouse",
+  "hellofresh"
+ ],
+ "Sanity": [
+  "ashby",
+  "sanity"
+ ],
+ "Wise": [
+  "greenhouse",
+  "wise"
+ ],
+ "Resend": [
+  "ashby",
+  "resend"
+ ],
+ "Mintlify": [
+  "ashby",
+  "mintlify"
+ ],
+ "Convex": [
+  "ashby",
+  "convex-dev"
+ ],
+ "Neon": [
+  "lever",
+  "neon"
+ ],
+ "PlanetScale": [
+  "greenhouse",
+  "planetscale"
+ ],
+ "Perplexity": [
+  "ashby",
+  "perplexity"
+ ],
+ "OpenAI": [
+  "ashby",
+  "openai"
+ ],
+ "Warp": [
+  "greenhouse",
+  "warp"
+ ],
+ "StackBlitz": [
+  "greenhouse",
+  "stackblitz"
+ ],
+ "Instacart": [
+  "greenhouse",
+  "instacart"
+ ],
+ "Lyft": [
+  "greenhouse",
+  "lyft"
+ ],
+ "Affirm": [
+  "greenhouse",
+  "affirm"
+ ],
+ "Roblox": [
+  "greenhouse",
+  "roblox"
+ ],
+ "Glean": [
+  "greenhouse",
+  "gleanwork"
+ ],
+ "Harness": [
+  "greenhouse",
+  "harnessinc"
+ ],
+ "Observe.AI": [
+  "greenhouse",
+  "observeai"
+ ],
+ "SpotDraft": [
+  "ashby",
+  "spotdraft"
+ ],
+ "Composio": [
+  "ashby",
+  "composio"
+ ],
+ "Pocket FM": [
+  "lever",
+  "pocketfm"
+ ],
+ "Scaler / InterviewBit": [
+  "ashby",
+  "scaler"
+ ],
+ "Jar": [
+  "bamboohr",
+  "jar"
  ]
 }
