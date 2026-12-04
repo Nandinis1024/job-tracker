@@ -1,0 +1,146 @@
+# ---------------------------------------------------------------
+# Filters. Every list is a set of regular expressions (case-insensitive).
+# Edit freely; the next run picks the changes up.
+# ---------------------------------------------------------------
+
+# Order = priority on the page. Frontend first, then full-stack, then backend.
+# A title is put in the FIRST category it matches.
+categories:
+  - - Frontend
+    - ['front[\s-]?end', '\bUI\b', '\bUX engineer', '\bweb\b', 'react', 'angular', '\bvue', 'next\.?js', 'javascript', 'typescript', 'design engineer']
+  - - Full-stack
+    - ['full[\s-]?stack', 'product engineer', 'mern', 'founding engineer']
+  - - Backend
+    - ['back[\s-]?end', '\bapi\b', 'server', 'platform', 'java\b', 'node', 'python', 'golang', '\bgo\b', 'distributed', 'infrastructure software', 'microservice']
+# Titles matching none of the above (e.g. "Software Engineer I", "SDE 1") are
+# shown as "Software Engineer (general)". Rank among categories: 0=Frontend,
+# 1=Full-stack, 2=Backend. 1.5 puts them between Full-stack and Backend.
+general_swe_rank: 1.5
+
+# Title must contain one of these to count as an engineering role
+title_must_match: ['engineer', 'developer', '\bSDE', '\bSWE\b', 'programmer', 'software dev', 'member of technical staff', '\bMTS\b']
+
+# Drop these kinds of roles entirely
+title_exclude:
+  - 'android'
+  - '\bios\b'
+  - 'mobile'
+  - 'test'
+  - '\bQA\b'
+  - 'quality'
+  - 'SDET'
+  - 'automation'
+  - 'devops'
+  - '\bSRE\b'
+  - 'site reliability'
+  - 'security'
+  - 'embedded'
+  - 'firmware'
+  - 'hardware'
+  - 'silicon'
+  - '\bASIC'
+  - 'FPGA'
+  - 'verification'
+  - 'physical design'
+  - 'analog'
+  - 'RF\b'
+  - 'machine learning'
+  - '\bML\b'
+  - 'data scien'
+  - 'data engineer'
+  - 'research scientist'
+  - 'researcher'
+  - 'research (intern|fellow)'
+  - 'sales'
+  - 'solutions? engineer'
+  - 'support'
+  - 'customer'
+  - 'field'
+  - 'network'
+  - 'mainframe'
+  - 'salesforce developer'
+  - 'SAP\b'
+  - 'servicenow developer'
+  - 'intern\b'
+  - 'internship'
+  - 'apprentice'
+  - 'manufactur'
+  - 'mechanical'
+  - 'electrical'
+  - 'civil'
+
+# Seniority that is out of reach for a 2025 grad
+seniority_exclude:
+  - 'senior'
+  - '\bsr\b\.?'
+  - 'staff'
+  - 'principal'
+  - '\blead\b'
+  - 'manager'
+  - 'director'
+  - '\bhead\b'
+  - 'architect'
+  - '\bVP\b'
+  - 'distinguished'
+  - 'fellow'
+  - '\bII\b'
+  - '\bIII\b'
+  - '\bIV\b'
+  - '\b(SDE|SWE|engineer|developer)[\s-]*(2|3|4)\b'
+  - '\bL[4-9]\b'
+  - '\bE[4-9]\b'
+  - '\bP[3-9]\b'
+  - 'expert'
+  - 'specialist'
+
+# Titles that signal entry level (get the "Entry-level match" tag)
+entry_level_hints: ['\bI\b', '\b(SDE|SWE|engineer|developer)[\s-]*1\b', 'junior', '\bjr\b', 'associate', 'new grad', 'graduate', 'early career', 'entry', 'fresher', 'university', 'campus', '\bAMTS\b', 'trainee', '\bL3\b', '\bE3\b', 'class of 202']
+
+# Skip a job if its description asks for MORE than this many years
+# (e.g. "3+ years experience" is dropped when this is 2).
+max_min_years_experience: 2
+
+locations:
+  # Any of these anywhere in the location text = keep
+  keep: ['bangalore', 'bengaluru', 'karnataka']
+  # A remote job is kept if its location mentions one of these
+  remote_regions_ok: ['india', '\bIN\b', 'apac', 'asia', 'worldwide', 'anywhere', 'global', 'emea.*apac']
+  # ...and dropped if it is remote but restricted to these
+  remote_regions_exclude: ['\bUS\b', 'USA', 'united states', 'canada', '\bUK\b', 'united kingdom', 'europe', '\bEU\b', 'germany', 'latam', 'brazil', 'mexico', 'americas', 'poland', 'spain', 'france', 'netherlands', 'australia', 'japan', 'singapore', 'philippines']
+  # Remote jobs that name no region at all: keep (marked "check region")?
+  keep_remote_unspecified: true
+
+max_age_days: 60          # drop postings older than this (when a date is known)
+new_badge_days: 2         # "NEW" badge for jobs first seen within this many days
+max_detail_fetch_per_company: 60
+workers: 12
+
+# Official search pages for companies that have no public job API.
+# Shown on the dashboard as one-click links (pre-filtered where the site allows).
+manual_links:
+  - [Google, 'https://www.google.com/about/careers/applications/jobs/results?location=Bengaluru%20India&target_level=EARLY&q=software%20engineer']
+  - [Apple, 'https://jobs.apple.com/en-in/search?location=bangalore-BLR&team=software-and-services-SFTWR']
+  - [JioStar (Disney+ Hotstar) on LinkedIn, 'https://www.linkedin.com/jobs/search/?keywords=JioStar%20software%20engineer&location=Bengaluru&sortBy=DD']
+  - [Jio Platforms, 'https://careers.jio.com/']
+  - [Microsoft Research India (research fellows / RSDE), 'https://www.microsoft.com/en-us/research/lab/microsoft-research-india/careers/']
+  - [Zoho, 'https://www.zoho.com/careers/']
+  - [D. E. Shaw India, 'https://www.deshawindia.com/careers']
+  - [Myntra, 'https://careers.myntra.com/']
+  - [Meta, 'https://www.metacareers.com/jobs?offices[0]=Bangalore%2C%20India']
+  - [Intuit, 'https://jobs.intuit.com/search-jobs/Software%20Engineer%201/Bengaluru%2C%20Karnataka']
+  - [Goldman Sachs, 'https://higher.gs.com/results?LOCATION=Bengaluru&page=1&sort=POSTED_DATE']
+  - [Flipkart, 'https://www.flipkartcareers.com/#!/joblist']
+  - [Swiggy, 'https://careers.swiggy.com/#/careers']
+  - [Zomato / Eternal, 'https://www.zomato.com/careers']
+  - [Cisco, 'https://jobs.cisco.com/jobs/SearchJobs/?21178=%5B169482%5D&21178_format=6020&listFilterMode=1']
+  - [SAP, 'https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore']
+  - [Expedia, 'https://careers.expediagroup.com/jobs/?keyword=software&location=Bangalore']
+  - [Booking.com, 'https://jobs.booking.com/booking/jobs?location=Bengaluru']
+  - [Lowe's India, 'https://talent.lowes.com/in/en/search-results?keywords=software%20engineer']
+  - [Juspay, 'https://juspay.io/careers']
+  - [Toast, 'https://careers.toasttab.com/jobs?location=Bengaluru']
+  - [Cashfree, 'https://www.cashfree.com/careers/']
+  - [YC Work at a Startup (India / remote), 'https://www.workatastartup.com/companies?demographic=any&hasEquity=any&hasSalary=any&industry=any&interviewProcess=any&jobType=fulltime&layout=list-compact&locations=IN&remote=yes&role=eng&role_type=fe&sortBy=created_desc&tab=any&usVisaNotRequired=any']
+  - [Wellfound (frontend, Bangalore), 'https://wellfound.com/role/l/frontend-engineer/bangalore']
+  - [LinkedIn: Frontend · Bengaluru · last 24h · entry, 'https://www.linkedin.com/jobs/search/?keywords=frontend%20engineer&location=Bengaluru&f_TPR=r86400&f_E=1%2C2&sortBy=DD']
+  - [LinkedIn: SDE 1 · India remote · last 24h, 'https://www.linkedin.com/jobs/search/?keywords=%22SDE%201%22%20OR%20%22Software%20Engineer%20I%22&location=India&f_WT=2&f_TPR=r86400&sortBy=DD']

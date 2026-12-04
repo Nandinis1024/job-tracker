@@ -1,0 +1,178 @@
+# ---------------------------------------------------------------
+# Companies to track. Only official career systems are used.
+#
+# tier:   mnc | india_big | startup | remote_global
+# source: greenhouse | lever | ashby | smartrecruiters   -> needs `slug`
+#         workday      -> hosts (list), tenant, site   (copy from the careers URL:
+#                         https://<host>.myworkdayjobs.com/<site>)
+#         eightfold    -> host, domain
+#         oracle_hcm   -> host, site
+#         amazon | uber | atlassian                      -> nothing else
+#         auto         -> slugs: [...]  tries Greenhouse, Lever, Ashby and
+#                         SmartRecruiters and remembers what worked.
+#
+# To add a company: find its careers page, look at the "Apply" link:
+#   boards.greenhouse.io/<slug> / job-boards.greenhouse.io/<slug> -> greenhouse
+#   jobs.lever.co/<slug>                                          -> lever
+#   jobs.ashbyhq.com/<slug>                                       -> ashby
+#   jobs.smartrecruiters.com/<slug>                               -> smartrecruiters
+#   <x>.wdN.myworkdayjobs.com/<site>                              -> workday
+# Not sure? use `source: auto` with a few guesses in `slugs`.
+# Failed sources are listed at the bottom of the dashboard each run.
+# ---------------------------------------------------------------
+companies:
+
+  # ======================= BIG MNCs (Bangalore / India) =======================
+  - {name: Amazon,            tier: mnc, source: amazon}
+  - {name: Microsoft,         tier: mnc, source: eightfold, host: apply.careers.microsoft.com, domain: microsoft.com}
+  - {name: PayPal,            tier: mnc, source: eightfold, host: paypal.eightfold.ai, domain: paypal.com}
+  - {name: American Express,  tier: mnc, source: eightfold, host: aexp.eightfold.ai, domain: aexp.com}
+  - {name: Qualcomm,          tier: mnc, source: eightfold, host: careers.qualcomm.com, domain: qualcomm.com}
+  - {name: Netflix,           tier: mnc, source: eightfold, host: explore.jobs.netflix.net, domain: netflix.com, locations: ['India', 'Mumbai, India']}
+  - {name: Uber,              tier: mnc, source: uber}
+  - {name: Atlassian,         tier: mnc, source: atlassian}
+  - {name: Stripe,            tier: mnc, source: greenhouse, slug: stripe}
+  - {name: Databricks,        tier: mnc, source: greenhouse, slug: databricks}
+  - {name: Airbnb,            tier: mnc, source: greenhouse, slug: airbnb}
+  - {name: Coinbase,          tier: mnc, source: greenhouse, slug: coinbase}
+  - {name: Cloudflare,        tier: mnc, source: greenhouse, slug: cloudflare}
+  - {name: Okta,              tier: mnc, source: greenhouse, slug: okta}
+  - {name: MongoDB,           tier: mnc, source: greenhouse, slug: mongodb}
+  - {name: Elastic,           tier: mnc, source: greenhouse, slug: elastic}
+  - {name: Datadog,           tier: mnc, source: greenhouse, slug: datadog}
+  - {name: Twilio,            tier: mnc, source: greenhouse, slug: twilio}
+  - {name: Pinterest,         tier: mnc, source: greenhouse, slug: pinterest}
+  - {name: Rubrik,            tier: mnc, source: greenhouse, slug: rubrik}
+  - {name: Samsara,           tier: mnc, source: greenhouse, slug: samsara}
+  - {name: Dropbox,           tier: mnc, source: greenhouse, slug: dropbox}
+  - {name: Reddit,            tier: mnc, source: greenhouse, slug: reddit}
+  - {name: Robinhood,         tier: mnc, source: greenhouse, slug: robinhood}
+  - {name: Zscaler,           tier: mnc, source: auto, slugs: [zscaler]}
+  - {name: Postman,           tier: mnc, source: auto, slugs: [postman]}
+  - {name: Rippling,          tier: mnc, source: auto, slugs: [rippling]}
+  - {name: Confluent,         tier: mnc, source: auto, slugs: [confluent]}
+  - {name: Snowflake,         tier: mnc, source: auto, slugs: [snowflake, snowflakecomputing]}
+  - {name: Nutanix,           tier: mnc, source: auto, slugs: [nutanix]}
+  - {name: Toast,             tier: mnc, source: auto, slugs: [toast, toasttab]}
+  - {name: Sprinklr,          tier: mnc, source: auto, slugs: [sprinklr]}
+  - {name: Visa,              tier: mnc, source: smartrecruiters, slug: Visa}
+  - {name: ServiceNow,        tier: mnc, source: smartrecruiters, slug: ServiceNow}
+  - {name: Bosch,             tier: mnc, source: smartrecruiters, slug: BoschGroup}
+  - {name: JPMorgan Chase,    tier: mnc, source: oracle_hcm, host: jpmc.fa.oraclecloud.com, site: CX_1001}
+  - {name: Oracle,            tier: mnc, source: oracle_hcm, host: eeho.fa.us2.oraclecloud.com, site: CX_45001}
+  - {name: Salesforce,        tier: mnc, source: workday, hosts: [salesforce.wd12], tenant: salesforce, site: External_Career_Site}
+  - {name: Adobe,             tier: mnc, source: workday, hosts: [adobe.wd5], tenant: adobe, site: external_experienced}
+  - {name: Adobe (university),tier: mnc, source: workday, hosts: [adobe.wd5], tenant: adobe, site: external_university}
+  - {name: NVIDIA,            tier: mnc, source: workday, hosts: [nvidia.wd5], tenant: nvidia, site: NVIDIAExternalCareerSite}
+  - {name: Intel,             tier: mnc, source: workday, hosts: [intel.wd1], tenant: intel, site: External}
+  - {name: Walmart Global Tech, tier: mnc, source: workday, hosts: [walmart.wd5, walmart.wd504], tenant: walmart, site: WalmartExternal}
+  - {name: Target,            tier: mnc, source: workday, hosts: [target.wd5], tenant: target, site: targetcareers}
+  - {name: Mastercard,        tier: mnc, source: workday, hosts: [mastercard.wd1], tenant: mastercard, site: CorporateCareers}
+  - {name: Wells Fargo,       tier: mnc, source: workday, hosts: [wf.wd1], tenant: wf, site: WF_External_Careers}
+  - {name: Morgan Stanley,    tier: mnc, source: workday, hosts: [ms.wd5], tenant: ms, site: External}
+  - {name: Fidelity,          tier: mnc, source: workday, hosts: [fmr.wd1], tenant: fmr, site: FidelityCareers}
+  - {name: BlackRock,         tier: mnc, source: workday, hosts: [blackrock.wd1], tenant: blackrock, site: BlackRock_Professional}
+  - {name: State Street,      tier: mnc, source: workday, hosts: [statestreet.wd1], tenant: statestreet, site: Global}
+  - {name: HP,                tier: mnc, source: workday, hosts: [hp.wd5], tenant: hp, site: ExternalCareerSite}
+  - {name: Dell,              tier: mnc, source: workday, hosts: [dell.wd1], tenant: dell, site: External}
+  - {name: Autodesk,          tier: mnc, source: workday, hosts: [autodesk.wd1], tenant: autodesk, site: Ext}
+  - {name: Broadcom,          tier: mnc, source: workday, hosts: [broadcom.wd1], tenant: broadcom, site: External_Career}
+  - {name: Workday,           tier: mnc, source: workday, hosts: [workday.wd5], tenant: workday, site: Workday}
+  - {name: Thomson Reuters,   tier: mnc, source: workday, hosts: [thomsonreuters.wd5], tenant: thomsonreuters, site: External_Career_Site}
+  - {name: Google,            tier: mnc, source: google}
+  - {name: Disney,            tier: mnc, source: workday, hosts: [disney.wd5], tenant: disney, site: disneycareer}
+  - {name: JioStar (Disney+ Hotstar), tier: mnc, source: auto, slugs: [jiostar, hotstar, startv, starindia]}
+  - {name: Spotify,           tier: mnc, source: auto, slugs: [spotify]}
+  - {name: Canva,             tier: mnc, source: auto, slugs: [canva, Canva]}
+  - {name: Grab,              tier: mnc, source: auto, slugs: [grab, Grab]}
+  - {name: Gojek / GoTo,      tier: mnc, source: auto, slugs: [gojek, gotogroup]}
+  - {name: Shopify,           tier: mnc, source: auto, slugs: [shopify]}
+  - {name: Tekion,            tier: mnc, source: auto, slugs: [tekion]}
+  - {name: Motorola Solutions,tier: mnc, source: workday, hosts: [motorolasolutions.wd5], tenant: motorolasolutions, site: Careers}
+
+  # ===================== Indian unicorns / large product cos ==================
+  - {name: PhonePe,           tier: india_big, source: auto, slugs: [phonepe]}
+  - {name: Razorpay,          tier: india_big, source: auto, slugs: [razorpaysoftwareprivatelimited, razorpay]}
+  - {name: Zepto,             tier: india_big, source: auto, slugs: [zepto, zeptonow, kiranakart]}
+  - {name: Meesho,            tier: india_big, source: auto, slugs: [meesho]}
+  - {name: CRED,              tier: india_big, source: auto, slugs: [cred, dreamplug]}
+  - {name: Groww,             tier: india_big, source: auto, slugs: [groww, growwinvest]}
+  - {name: ShareChat,         tier: india_big, source: auto, slugs: [sharechat, mohalla]}
+  - {name: Dream11 / Dream Sports, tier: india_big, source: auto, slugs: [dreamsports, dream11]}
+  - {name: InMobi / Glance,   tier: india_big, source: auto, slugs: [inmobi, glance]}
+  - {name: BrowserStack,      tier: india_big, source: auto, slugs: [browserstack]}
+  - {name: Freshworks,        tier: india_big, source: auto, slugs: [freshworks, Freshworks]}
+  - {name: Zeta,              tier: india_big, source: auto, slugs: [zeta, zetasuite]}
+  - {name: Udaan,             tier: india_big, source: auto, slugs: [udaan]}
+  - {name: Urban Company,     tier: india_big, source: auto, slugs: [urbancompany]}
+  - {name: Navi,              tier: india_big, source: auto, slugs: [navi, navitechnologies]}
+  - {name: Rapido,            tier: india_big, source: auto, slugs: [rapido]}
+  - {name: Slice,             tier: india_big, source: auto, slugs: [slice, sliceit]}
+  - {name: Jupiter,           tier: india_big, source: auto, slugs: [jupiter, jupitermoney]}
+  - {name: Unacademy,         tier: india_big, source: auto, slugs: [unacademy]}
+  - {name: Innovaccer,        tier: india_big, source: auto, slugs: [innovaccer]}
+  - {name: Chargebee,         tier: india_big, source: auto, slugs: [chargebee]}
+  - {name: Druva,             tier: india_big, source: auto, slugs: [druva]}
+  - {name: Darwinbox,         tier: india_big, source: auto, slugs: [darwinbox]}
+  - {name: Whatfix,           tier: india_big, source: auto, slugs: [whatfix]}
+  - {name: Mindtickle,        tier: india_big, source: auto, slugs: [mindtickle]}
+  - {name: CleverTap,         tier: india_big, source: auto, slugs: [clevertap]}
+  - {name: MoEngage,          tier: india_big, source: auto, slugs: [moengage]}
+  - {name: Acko,              tier: india_big, source: auto, slugs: [acko]}
+  - {name: Cars24,            tier: india_big, source: auto, slugs: [cars24]}
+  - {name: Spinny,            tier: india_big, source: auto, slugs: [spinny]}
+  - {name: Licious,           tier: india_big, source: auto, slugs: [licious]}
+  - {name: Smallcase,         tier: india_big, source: auto, slugs: [smallcase]}
+  - {name: DevRev,            tier: india_big, source: auto, slugs: [devrev]}
+  - {name: Atlan,             tier: india_big, source: auto, slugs: [atlan]}
+  - {name: LeadSquared,       tier: india_big, source: auto, slugs: [leadsquared]}
+  - {name: Uniphore,          tier: india_big, source: auto, slugs: [uniphore]}
+
+  # =========================== Startups (India) ===============================
+  - {name: AiPrise,           tier: startup, source: ashby, slug: aiprise}
+  - {name: CrewAI,            tier: startup, source: auto, slugs: [crewai]}
+  - {name: Sarvam AI,         tier: startup, source: auto, slugs: [sarvam, sarvamai]}
+  - {name: Hevo Data,         tier: startup, source: auto, slugs: [hevodata, hevo]}
+  - {name: Astra Security,    tier: startup, source: auto, slugs: [getastra, astra]}
+  - {name: WisdomAI,          tier: startup, source: auto, slugs: [wisdomai]}
+  - {name: Writesonic,        tier: startup, source: auto, slugs: [writesonic]}
+  - {name: Drivetrain,        tier: startup, source: auto, slugs: [drivetrain]}
+  - {name: Setu,              tier: startup, source: auto, slugs: [setu]}
+  - {name: Plum,              tier: startup, source: auto, slugs: [plum, plumhq]}
+  - {name: Khatabook,         tier: startup, source: auto, slugs: [khatabook]}
+  - {name: Apna,              tier: startup, source: auto, slugs: [apna, apnatime]}
+  - {name: Appsmith,          tier: startup, source: auto, slugs: [appsmith]}
+  - {name: Hasura,            tier: startup, source: auto, slugs: [hasura]}
+  - {name: Plane,             tier: startup, source: auto, slugs: [plane, makeplane]}
+  - {name: Outmarket AI,      tier: startup, source: ashby, slug: outmarket}
+  - {name: FurtherAI,         tier: startup, source: auto, slugs: [furtherai]}
+  - {name: Gather AI,         tier: startup, source: greenhouse, slug: gatherai}
+
+  # ===================== Global companies hiring remote =======================
+  - {name: Canonical,         tier: remote_global, source: greenhouse, slug: canonical}
+  - {name: GitLab,            tier: remote_global, source: greenhouse, slug: gitlab}
+  - {name: HighLevel,         tier: remote_global, source: lever, slug: gohighlevel}
+  - {name: Zapier,            tier: remote_global, source: auto, slugs: [zapier]}
+  - {name: Deel,              tier: remote_global, source: auto, slugs: [deel]}
+  - {name: Remote.com,        tier: remote_global, source: auto, slugs: [remotecom, remote]}
+  - {name: Vercel,            tier: remote_global, source: auto, slugs: [vercel]}
+  - {name: Supabase,          tier: remote_global, source: auto, slugs: [supabase]}
+  - {name: PostHog,           tier: remote_global, source: auto, slugs: [posthog]}
+  - {name: Sentry,            tier: remote_global, source: auto, slugs: [sentry]}
+  - {name: Grafana Labs,      tier: remote_global, source: auto, slugs: [grafanalabs]}
+  - {name: Mozilla,           tier: remote_global, source: auto, slugs: [mozilla]}
+  - {name: Wikimedia,         tier: remote_global, source: auto, slugs: [wikimedia]}
+  - {name: Netlify,           tier: remote_global, source: auto, slugs: [netlify]}
+  - {name: Linear,            tier: remote_global, source: auto, slugs: [linear]}
+  - {name: Cal.com,           tier: remote_global, source: auto, slugs: [cal, calcom]}
+  - {name: n8n,               tier: remote_global, source: auto, slugs: [n8n]}
+  - {name: Airbyte,           tier: remote_global, source: auto, slugs: [airbyte]}
+  - {name: Clerk,             tier: remote_global, source: auto, slugs: [clerk]}
+  - {name: Replit,            tier: remote_global, source: auto, slugs: [replit]}
+  - {name: Sourcegraph,       tier: remote_global, source: auto, slugs: [sourcegraph]}
+  - {name: Temporal,          tier: remote_global, source: auto, slugs: [temporal, temporaltechnologies]}
+  - {name: Doist,             tier: remote_global, source: auto, slugs: [doist]}
+  - {name: Toptal,            tier: remote_global, source: auto, slugs: [toptal]}
+  - {name: Automattic,        tier: remote_global, source: auto, slugs: [automattic]}
+  - {name: Mattermost,        tier: remote_global, source: auto, slugs: [mattermost]}
+  - {name: Hashnode,          tier: remote_global, source: auto, slugs: [hashnode]}

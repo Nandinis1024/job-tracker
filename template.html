@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Tracker · Frontend / Full-stack / Backend SDE 1</title>
+<style>
+  :root{--bg:#f7f7f5;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e6e6e3;--acc:#2f5bea;--new:#e8590c;--ok:#2b8a3e;--warn:#b7791f}
+  @media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1c1c1f;--ink:#ececee;--mute:#9a9aa1;--line:#2c2c30;--acc:#7b9bff;--new:#ff922b;--ok:#69db7c;--warn:#f0b955}}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  header{padding:28px 24px 8px;max-width:1200px;margin:auto}
+  h1{font-size:22px;margin:0 0 4px;letter-spacing:-.01em}
+  .sub{color:var(--mute)}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:110px}
+  .stat b{display:block;font-size:20px}
+  .stat span{color:var(--mute);font-size:12px}
+  main{max-width:1200px;margin:auto;padding:0 24px 40px}
+  .bar{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:2;border-bottom:1px solid var(--line)}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .chip small{opacity:.65;margin-left:4px}
+  input[type=search],select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+  input[type=search]{flex:1;min-width:180px}
+  label.tog{display:flex;gap:6px;align-items:center;color:var(--mute);cursor:pointer}
+  h2{font-size:15px;margin:26px 0 8px;display:flex;gap:8px;align-items:baseline}
+  h2 span{color:var(--mute);font-weight:400;font-size:13px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;color:var(--mute);font-weight:600;background:transparent}
+  tr:last-child td{border-bottom:0}
+  td a{color:var(--acc);text-decoration:none;font-weight:600}
+  td a:hover{text-decoration:underline}
+  .co{font-weight:600;white-space:nowrap}
+  .tier{display:block;font-size:11px;color:var(--mute);font-weight:400}
+  .loc{color:var(--mute);max-width:260px}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);white-space:nowrap}
+  .tag.entry{color:var(--ok);border-color:currentColor}
+  .tag.check{color:var(--warn);border-color:currentColor}
+  .new{background:var(--new);color:#fff;font-size:10px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:6px;vertical-align:1px}
+  .date{white-space:nowrap;color:var(--mute)}
+  details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+  summary{cursor:pointer;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px;margin-top:10px}
+  .grid a{color:var(--acc);text-decoration:none}
+  .bad{color:var(--warn)}
+  .empty{padding:30px;text-align:center;color:var(--mute)}
+  @media (max-width:760px){.loc,.hide-sm{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Job Tracker — Frontend · Full-stack · Backend (SDE 1)</h1>
+  <div class="sub" id="sub"></div>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <div class="bar">
+    <div id="cats"></div>
+    <select id="tier">
+      <option value="">All companies</option>
+      <option value="mnc">Big MNCs</option>
+      <option value="india_big">Indian unicorns</option>
+      <option value="startup">Startups</option>
+      <option value="remote_global">Global remote</option>
+    </select>
+    <select id="loc">
+      <option value="">Bangalore + Remote</option>
+      <option value="blr">Bangalore / India only</option>
+      <option value="remote">Remote only</option>
+    </select>
+    <input type="search" id="q" placeholder="Search company, title, location…">
+    <label class="tog"><input type="checkbox" id="onlyNew"> New only</label>
+    <label class="tog"><input type="checkbox" id="onlyEntry"> Entry-level tag only</label>
+    <label class="tog"><input type="checkbox" id="byDate"> Sort by date only</label>
+  </div>
+  <div id="list"></div>
+
+  <details>
+    <summary>Check these by hand (no public job API) — official search pages</summary>
+    <div class="grid" id="manual"></div>
+  </details>
+  <details>
+    <summary id="healthSum">Sources</summary>
+    <div class="grid" id="health"></div>
+  </details>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const ORDER = ["Frontend","Full-stack","Software Engineer (general)","Backend"];
+const TIER = {mnc:"MNC",india_big:"Indian unicorn",startup:"Startup",remote_global:"Global remote"};
+const st = {cat:"", tier:"", loc:"", q:"", onlyNew:false, onlyEntry:false, byDate:false};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function filtered(){
+  const q = st.q.toLowerCase();
+  return DATA.jobs.filter(j =>
+    (!st.cat || j.category === st.cat) &&
+    (!st.tier || j.tier === st.tier) &&
+    (!st.loc || (st.loc === "remote" ? j.loc_kind.startsWith("Remote") : !j.loc_kind.startsWith("Remote"))) &&
+    (!st.onlyNew || j.is_new) && (!st.onlyEntry || j.entry) &&
+    (!q || (j.company + " " + j.title + " " + j.location).toLowerCase().includes(q)));
+}
+
+function row(j){
+  const fit = j.entry ? `<span class="tag entry">Entry-level</span>` :
+              j.min_years == null ? `<span class="tag check">Check exp.</span>` : `<span class="tag">${j.min_years}+ yrs</span>`;
+  const date = j.posted ? j.posted : `seen ${j.first_seen}`;
+  return `<tr>
+    <td class="co">${esc(j.company)}<span class="tier">${TIER[j.tier]||""}</span></td>
+    <td>${j.is_new ? '<span class="new">NEW</span>' : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></td>
+    <td class="loc">${esc(j.location)}</td>
+    <td>${fit}</td>
+    <td class="date">${esc(date)}</td>
+    <td class="hide-sm date">${esc(j.category === "Software Engineer (general)" ? "General" : j.category)}</td></tr>`;
+}
+function table(rows){
+  return `<table><thead><tr><th>Company</th><th>Role (opens official posting)</th><th class="loc">Location</th><th>Fit</th><th>Posted</th><th class="hide-sm">Type</th></tr></thead><tbody>${rows.map(row).join("")}</tbody></table>`;
+}
+function render(){
+  const js = filtered();
+  if (!js.length){ $("list").innerHTML = `<div class="empty">No jobs match these filters.</div>`; return; }
+  if (st.byDate){
+    const s = [...js].sort((a,b) => b.sort_date.localeCompare(a.sort_date));
+    $("list").innerHTML = `<h2>All, newest first <span>${s.length}</span></h2>` + table(s);
+    return;
+  }
+  $("list").innerHTML = ORDER.map(c => {
+    const g = js.filter(j => j.category === c);
+    return g.length ? `<h2>${c} <span>${g.length}</span></h2>` + table(g) : "";
+  }).join("");
+}
+function init(){
+  const m = DATA.meta;
+  $("sub").textContent = `Updated ${m.updated} · official career sites only · refreshes every 12 hours`;
+  const count = c => DATA.jobs.filter(j => j.category === c).length;
+  $("stats").innerHTML = [
+    [m.count,"open roles"],[m.new,"new (48h)"],[count("Frontend"),"frontend"],
+    [DATA.jobs.filter(j=>j.tier==="mnc").length,"at MNCs"],[m.sources_ok,"sources live"]]
+    .map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+  $("cats").innerHTML = [["","All",m.count]].concat(ORDER.map(c => [c, c === "Software Engineer (general)" ? "General SWE" : c, count(c)]))
+    .map(([v,l,n]) => `<button class="chip${v===""?" on":""}" data-v="${esc(v)}">${l}<small>${n}</small></button>`).join(" ");
+  $("cats").onclick = e => { const b = e.target.closest(".chip"); if(!b) return;
+    st.cat = b.dataset.v; [...$("cats").children].forEach(x => x.classList.toggle("on", x === b)); render(); };
+  $("tier").onchange = e => { st.tier = e.target.value; render(); };
+  $("loc").onchange = e => { st.loc = e.target.value; render(); };
+  $("q").oninput = e => { st.q = e.target.value; render(); };
+  ["onlyNew","onlyEntry","byDate"].forEach(k => $(k).onchange = e => { st[k] = e.target.checked; render(); });
+  $("manual").innerHTML = DATA.manual.map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
+  const bad = DATA.health.filter(h => !h.ok);
+  $("healthSum").textContent = `Sources: ${m.sources_ok} working, ${bad.length} failed this run`;
+  $("health").innerHTML = DATA.health.map(h => h.ok
+     ? `<div>✓ ${esc(h.company)} <span class="sub">(${h.jobs})</span></div>`
+     : `<div class="bad" title="${esc(h.info)}">✗ ${esc(h.company)}</div>`).join("");
+  render();
+}
+init();
+</script>
+</body>
+</html>
