@@ -166,3 +166,25 @@ companies:
   - {name: Automattic,        tier: remote_global, source: auto, slugs: [automattic]}
   - {name: Mattermost,        tier: remote_global, source: auto, slugs: [mattermost]}
   - {name: Hashnode,          tier: remote_global, source: auto, slugs: [hashnode]}
+
+  # ============ Official career pages read with a real browser ===============
+  # (these companies have no public job feed). `link` = regex for job URLs.
+  - {name: JioStar (Disney+ Hotstar), tier: mnc, source: browser, url: 'https://jobs.lever.co/jiostar?location=Bengaluru', link: 'jobs\.lever\.co/jiostar/[0-9a-f-]{36}$'}
+  - {name: PhonePe,      tier: india_big, source: browser, url: ['https://job-boards.greenhouse.io/phonepe', 'https://job-boards.greenhouse.io/phonepe?page=2', 'https://job-boards.greenhouse.io/phonepe?page=3'], link: '/phonepe/jobs/\d+'}
+  - {name: Postman,      tier: mnc, source: browser, url: ['https://job-boards.greenhouse.io/postman', 'https://job-boards.greenhouse.io/postman?page=2'], link: '/postman/jobs/\d+'}
+  - {name: Apple,        tier: mnc, source: browser, url: 'https://jobs.apple.com/en-in/search?location=bangalore-BLR&team=software-and-services-SFTWR', link: '/details/\d+', location_hint: 'Bengaluru'}
+  - {name: Meta,         tier: mnc, source: browser, url: 'https://www.metacareers.com/jobs?offices[0]=Bangalore%2C%20India', link: 'metacareers\.com/jobs/\d+', location_hint: 'Bengaluru'}
+  - {name: Intuit,       tier: mnc, source: browser, url: ['https://jobs.intuit.com/search-jobs/software%20engineer%201', 'https://jobs.intuit.com/search-jobs/software%20engineer'], link: '/job/bengaluru/[^/]+/27595/\d+', location_hint: 'Bengaluru'}
+  - {name: Goldman Sachs,tier: mnc, source: browser, url: 'https://higher.gs.com/results?LOCATION=Bengaluru&page=1&sort=POSTED_DATE', link: 'higher\.gs\.com/roles/\d+', location_hint: 'Bengaluru'}
+  - {name: Cisco,        tier: mnc, source: browser, url: ['https://jobs.cisco.com/jobs/SearchJobs/software%20engineer%20bangalore?listFilterMode=1', 'https://jobs.cisco.com/jobs/SearchJobs/new%20grad%20bangalore?listFilterMode=1'], link: '/jobs/ProjectDetail/[^/]+/\d+'}
+  - {name: Uber,         tier: mnc, source: browser, url: 'https://www.uber.com/us/en/careers/list/?query=software%20engineer&location=IND-Karnataka-Bangalore', link: '/careers/list/\d+', location_hint: 'Bengaluru'}
+  - {name: American Express, tier: mnc, source: browser, url: 'https://careers.americanexpress.com/en/sites/CX_1/jobs?location=Bengaluru%2C+KA%2C+India', link: '/sites/CX_1/job/\d+'}
+  - {name: Expedia Group,tier: mnc, source: browser, url: 'https://careers.expediagroup.com/jobs/?filter%5Bcountry%5D=India&filter%5Bstate%5D=Bangalore', link: '/job/[^/]+/bangalore[^/]*/R-\d+', location_hint: 'Bengaluru'}
+  - {name: SAP Labs,     tier: mnc, source: browser, url: 'https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore', link: '/job/Bangalore-[^/]+/\d+', location_hint: 'Bengaluru'}
+  - {name: Wells Fargo,  tier: mnc, source: browser, url: 'https://www.wellsfargojobs.com/en/jobs/?search=software&location=Bengaluru', link: '/en/jobs/r-\d+/'}
+  - {name: Dell,         tier: mnc, source: browser, url: 'https://jobs.dell.com/en/search-jobs/software/Bengaluru%2C%20Karnataka', link: '/job/bengaluru/[^/]+/375/\d+', location_hint: 'Bengaluru'}
+  - {name: Lowe's India, tier: mnc, source: browser, url: 'https://talent.lowes.com/in/en/search-results?keywords=software%20engineer', link: '/in/en/job/'}
+  - {name: Booking.com,  tier: mnc, source: browser, url: 'https://jobs.booking.com/booking/jobs?location=Bengaluru', link: '/booking/jobs/\d+'}
+  - {name: Toast,        tier: mnc, source: browser, url: 'https://careers.toasttab.com/jobs?location=Bengaluru', link: '/jobs/[^/?]+-[0-9a-f]{8}-'}
+  - {name: Swiggy,       tier: india_big, source: browser, url: 'https://careers.swiggy.com/#/careers', link: '(mynexthire|/careers/.+/\d+|jobId=)'}
+  - {name: Flipkart,     tier: india_big, source: browser, url: 'https://www.flipkartcareers.com/#!/joblist', link: '#!/job(view|details)?/'}

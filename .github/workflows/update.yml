@@ -11,13 +11,14 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
+      - run: pip install pyyaml playwright
+      - run: python -m playwright install --with-deps chromium
       - name: Fetch jobs
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}

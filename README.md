@@ -6,7 +6,7 @@ This tracker updates itself every 12 hours and uses **no Claude tokens**. It run
 - **Order:** Frontend first, then Full-stack, then general SWE, then Backend. Newest jobs come first inside each group.
 - **Filters out:** senior, II/III and lead roles; anything asking for more than 2 years; mobile, QA, DevOps, ML and hardware roles; and anything that isn't in Bangalore or remote-from-India.
 - **NEW badge:** shown on jobs found in the last 48 hours.
-- **Not covered by the scraper:** Apple, Meta, Flipkart, Swiggy and other companies without a public API. They appear as one-click links to their official search pages.
+- **Companies without a public job feed** (Apple, Meta, Intuit, Goldman Sachs, Cisco, Uber, JioStar, PhonePe, Postman, Amex, Expedia, SAP, Wells Fargo, Dell, Lowe's, Booking.com, Swiggy, Flipkart, ...) are read with a real headless browser (Playwright) straight from their official careers pages. If a site changes its layout it shows up under failed sources, and the one-click links stay on the dashboard as a fallback.
 
 ## One-time setup (about 10 minutes)
 

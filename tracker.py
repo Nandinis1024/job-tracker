@@ -693,8 +693,25 @@ def run(fetcher=None):
                     pass
         return c, kept, used, time.time() - t0
 
+    browser_cos = [c for c in companies if c["source"] == "browser"]
+    api_cos = [c for c in companies if c["source"] != "browser"]
+    browser_result = {}
+
+    def run_browser():
+        try:
+            from browser_sources import fetch_browser_companies
+            browser_result["v"] = fetch_browser_companies(
+                browser_cos, job, lambda j: prefilter(j, F), log=lambda m: print(m, file=sys.stderr))
+        except Exception as e:
+            browser_result["v"] = ([], [{"company": c["name"], "ok": False, "info": f"browser error: {e}", "jobs": 0} for c in browser_cos])
+
+    bt = None
+    if browser_cos and fetcher is fetch_company:
+        bt = threading.Thread(target=run_browser, daemon=True)
+        bt.start()
+
     with ThreadPoolExecutor(max_workers=cfg.get("workers", 12)) as ex:
-        futs = [ex.submit(work, c) for c in companies]
+        futs = [ex.submit(work, c) for c in api_cos]
         for fu in as_completed(futs):
             c, kept, info, secs = fu.result()
             if kept is None:
@@ -704,6 +721,12 @@ def run(fetcher=None):
                 health.append({"company": c["name"], "ok": True, "info": info, "jobs": len(kept)})
                 print(f"  ✓ {c['name']:<28} {len(kept):>3} candidates  ({info}, {secs:.1f}s)", file=sys.stderr)
                 all_jobs.extend(kept)
+
+    if bt:
+        bt.join()
+        bjobs, bhealth = browser_result.get("v", ([], []))
+        all_jobs.extend(bjobs)
+        health.extend(bhealth)
 
     # second pass: location (after details) + experience + category + age
     max_age = cfg.get("max_age_days", 60)
