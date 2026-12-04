@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import traceback
 import urllib.error
@@ -44,7 +45,7 @@ class FetchError(Exception):
     pass
 
 
-def _request(url, data=None, headers=None, method=None, timeout=25, retries=2, raw_text=False):
+def _request(url, data=None, headers=None, method=None, timeout=25, retries=3, raw_text=False):
     hdrs = {"User-Agent": UA, "Accept": "application/json, text/plain, */*"}
     if headers:
         hdrs.update(headers)
@@ -63,6 +64,13 @@ def _request(url, data=None, headers=None, method=None, timeout=25, retries=2, r
             last = FetchError(f"HTTP {e.code} for {url}")
             if e.code in (400, 401, 403, 404, 405, 410, 422):
                 break  # not worth retrying
+            if e.code == 429:  # rate limited: wait properly
+                try:
+                    wait = min(int(e.headers.get("Retry-After") or 0), 30)
+                except ValueError:
+                    wait = 0
+                time.sleep(max(wait, 6 * (attempt + 1)))
+                continue
         except Exception as e:  # timeouts, bad JSON, DNS, ...
             last = FetchError(f"{type(e).__name__}: {e} for {url}")
         time.sleep(1.5 * (attempt + 1))
@@ -245,11 +253,20 @@ def src_smartrecruiters(c):
     return out
 
 
+WORKDAY_LOCK = threading.BoundedSemaphore(2)   # Workday's Cloudflare rate-limits bursts
+EIGHTFOLD_LOCK = threading.BoundedSemaphore(1)
+
+
 def src_workday(c):
+    with WORKDAY_LOCK:
+        return _src_workday(c)
+
+
+def _src_workday(c):
     """c: hosts: [walmart.wd5, ...], tenant, site"""
     hosts = c["hosts"] if isinstance(c.get("hosts"), list) else [c["hosts"]]
     tenant, site = c["tenant"], c["site"]
-    queries = c.get("queries") or ["Bengaluru", "Bangalore", "India remote", "frontend India"]
+    queries = c.get("queries") or ["Bengaluru", "Bangalore", "India remote"]
     last_err = None
     for host in hosts:
         base = f"https://{host}.myworkdayjobs.com"
@@ -259,8 +276,9 @@ def src_workday(c):
             for q in queries:
                 offset = 0
                 while offset < c.get("max_per_query", 300):
-                    d = post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q},
-                                  headers={"Origin": base, "Referer": f"{base}/{site}"})
+                    hdr = {"Origin": base, "Referer": f"{base}/en-US/{site}", "Accept-Language": "en-US"}
+                    time.sleep(0.8)
+                    d = post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q}, headers=hdr)
                     posts = d.get("jobPostings", []) or []
                     for p in posts:
                         path = p.get("externalPath")
@@ -272,8 +290,10 @@ def src_workday(c):
                                  f"{base}/en-US/{site}{path}", posted=posted, posted_label=label,
                                  jid=path, source="Workday")
 
-                        def detail(jb=jb, path=path):
-                            dd = get_json(f"{base}/wday/cxs/{tenant}/{site}{path}")
+                        def detail(jb=jb, path=path, hdr=hdr):
+                            with WORKDAY_LOCK:
+                                time.sleep(0.5)
+                                dd = get_json(f"{base}/wday/cxs/{tenant}/{site}{path}", headers=hdr)
                             info = dd.get("jobPostingInfo", {}) or {}
                             jb["description"] = strip_html(info.get("jobDescription"))
                             locs = [info.get("location") or ""] + list(info.get("additionalLocations") or [])
@@ -298,10 +318,16 @@ def src_workday(c):
 
 
 def src_eightfold(c):
+    with EIGHTFOLD_LOCK:
+        return _src_eightfold(c)
+
+
+def _src_eightfold(c):
     """Eightfold-powered career sites (PayPal, Microsoft, Netflix, Qualcomm, AmEx ...)."""
     host, domain = c["host"], c["domain"]
     queries = c.get("queries") or ["software engineer", "frontend", "developer", "full stack"]
-    locations = c.get("locations") or ["Bangalore, India", "Bengaluru, India", "India"]
+    locations = c.get("locations") or ["India"]
+    paths = c.get("paths") or ["/api/pcsx/search?"]
     seen, out, errors = set(), [], []
     for loc in locations:
         for q in queries:
@@ -309,8 +335,9 @@ def src_eightfold(c):
                 params = urllib.parse.urlencode({"domain": domain, "start": start, "num": 10,
                                                  "query": q, "location": loc, "sort_by": "timestamp"})
                 positions = None
-                for path in ("/api/apply/v2/jobs?", "/api/pcsx/search?"):
+                for path in paths:
                     try:
+                        time.sleep(1)
                         d = get_json(f"https://{host}{path}{params}")
                         positions = d.get("positions") or (d.get("data") or {}).get("positions")
                         if positions is not None:
@@ -330,7 +357,7 @@ def src_eightfold(c):
                     url = p.get("canonicalPositionUrl") or p.get("positionUrl") or f"https://{host}/careers/job/{pid}?domain={domain}"
                     if url.startswith("/"):
                         url = f"https://{host}{url}"
-                    ts = p.get("t_create") or p.get("postedTs") or p.get("t_update")
+                    ts = p.get("t_create") or p.get("postedTs") or p.get("creationTs") or p.get("t_update")
                     out.append(job(c["name"], p.get("name"), loc_s + (" (Remote)" if wlo == "remote" else ""), url,
                                    posted=s_to_date(ts) if ts else None,
                                    description=strip_html(p.get("job_description") or ""),
@@ -347,7 +374,7 @@ def src_oracle_hcm(c):
     host, site = c["host"], c["site"]
     out, seen = [], set()
     for kw in c.get("queries") or ["software engineer", "frontend", "developer"]:
-        for offset in range(0, c.get("max_per_query", 150), 25):
+        for offset in range(0, c.get("max_per_query", 500), 25):
             finder = (f"findReqs;siteNumber={site},facetsList=LOCATIONS,limit=25,offset={offset},"
                       f"keyword=\"{kw}\",sortBy=POSTING_DATES_DESC")
             url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
