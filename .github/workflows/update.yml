@@ -1,0 +1,33 @@
+name: Update job list
+on:
+  schedule:
+    - cron: "17 1,13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: job-tracker
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Fetch jobs
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python tracker.py
+      - name: Commit results
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs JOBS.md state
+          git diff --cached --quiet || git commit -m "Update jobs $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
