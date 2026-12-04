@@ -266,7 +266,7 @@ def _src_workday(c):
     """c: hosts: [walmart.wd5, ...], tenant, site"""
     hosts = c["hosts"] if isinstance(c.get("hosts"), list) else [c["hosts"]]
     tenant, site = c["tenant"], c["site"]
-    queries = c.get("queries") or ["Bengaluru", "Bangalore", "India remote"]
+    queries = c.get("queries") or ["Bengaluru", "India remote"]
     last_err = None
     for host in hosts:
         base = f"https://{host}.myworkdayjobs.com"
@@ -275,7 +275,7 @@ def _src_workday(c):
         try:
             for q in queries:
                 offset = 0
-                while offset < c.get("max_per_query", 300):
+                while offset < c.get("max_per_query", 200):
                     hdr = {"Origin": base, "Referer": f"{base}/en-US/{site}", "Accept-Language": "en-US"}
                     time.sleep(0.8)
                     d = post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q}, headers=hdr)

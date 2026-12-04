@@ -124,6 +124,10 @@ title_exclude:
   - 'implementation'
   - 'consultant'
   - 'technician'
+  - 'coordinator'
+  - 'designer'
+  - 'eclipse'
+  - 'vscode'
 
 # Seniority that is out of reach for a 2025 grad
 seniority_exclude:
@@ -137,6 +141,9 @@ seniority_exclude:
   - '\bhead\b'
   - 'architect'
   - 'principle'
+  - 'vice president'
+  - '\bAVP\b'
+  - '\bVP\b'
   - '\b(engineer|developer)\s+V\b'
   - '\bVP\b'
   - 'distinguished'
@@ -188,11 +195,14 @@ manual_links:
   - [D. E. Shaw India, 'https://www.deshawindia.com/careers']
   - [Myntra, 'https://careers.myntra.com/']
   - [Uber, 'https://www.uber.com/us/en/careers/']
-  - [American Express, 'https://www.americanexpress.com/en-us/careers/']
+  - [American Express, 'https://careers.americanexpress.com/en/sites/CX_1/jobs?location=india']
   - [Dell, 'https://jobs.dell.com/en/search-jobs/Bengaluru%2C%20Karnataka']
   - [Wells Fargo, 'https://www.wellsfargojobs.com/en/jobs/?search=software&location=Bengaluru']
   - [BrowserStack, 'https://www.browserstack.com/careers']
   - [Sprinklr, 'https://www.sprinklr.com/careers/']
+  - [JioStar (official Lever board), 'https://jobs.lever.co/jiostar']
+  - [PhonePe (official board), 'https://job-boards.greenhouse.io/phonepe']
+  - [Postman (official board), 'https://job-boards.greenhouse.io/postman']
   - [Meta, 'https://www.metacareers.com/jobs?offices[0]=Bangalore%2C%20India']
   - [Intuit, 'https://jobs.intuit.com/search-jobs/Software%20Engineer%201/Bengaluru%2C%20Karnataka']
   - [Goldman Sachs, 'https://higher.gs.com/results?LOCATION=Bengaluru&page=1&sort=POSTED_DATE']
