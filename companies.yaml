@@ -75,7 +75,7 @@ companies:
   - {name: Thomson Reuters,   tier: mnc, source: workday, hosts: [thomsonreuters.wd5], tenant: thomsonreuters, site: External_Career_Site}
   - {name: Google,            tier: mnc, source: google}
   - {name: Disney,            tier: mnc, source: workday, hosts: [disney.wd5], tenant: disney, site: disneycareer}
-  - {name: JioStar (Disney+ Hotstar), tier: mnc, source: auto, slugs: [jiostar, hotstar, startv, starindia]}
+  - {name: JioStar (Disney+ Hotstar), tier: mnc, source: lever, slug: jiostar}
   - {name: Spotify,           tier: mnc, source: auto, slugs: [spotify]}
   - {name: Canva,             tier: mnc, source: auto, slugs: [canva, Canva]}
   - {name: Grab,              tier: mnc, source: auto, slugs: [grab, Grab]}
