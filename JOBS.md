@@ -1,5 +1,5 @@
-# Job tracker — 29 openings (29 new)
-_Updated 2026-12-04 02:42 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 35 openings (35 new)
+_Updated 2026-12-04 02:48 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -24,18 +24,24 @@ _Updated 2026-12-04 02:42 UTC · official career sites only · sorted Frontend �
 |---|---|---|---|---|---|
 | 🆕 | Qualcomm | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722449458) | Bangalore, India | Entry-level match | 2026-12-03 |
 | 🆕 | PayPal | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923513430) | Bangalore, Karnataka, India | Check experience | 2026-12-03 |
+| 🆕 | Broadcom | [R&D Engineer Software 5](https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-Software-5_R027121) | IND-Bangalore Electronic City - S1 | Check experience | 2026-12-02 |
+| 🆕 | Broadcom | [R&D Engineer Software 5](https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-Software-5_R027120) | IND-Bangalore Electronic City - S1 | Check experience | 2026-12-02 |
+| 🆕 | State Street | [Emerging Technology and Transformation Developer - Assistant Vice President](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Emerging-Technology-and-Transformation-Developer---Assistant-Vice-President_R-788268) | Bangalore, India | Check experience | 2026-12-02 |
 | 🆕 | Microsoft | [Software Engineering](https://apply.careers.microsoft.com/careers/job/1970393557108813) | India, Multiple Locations, Multiple Locations / India, Telan | Check experience | 2026-12-01 |
-| 🆕 | State Street | [Emerging Technology and Transformation Developer - Assistant Vice President](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Bangalore-India/Emerging-Technology-and-Transformation-Developer---Assistant-Vice-President_R-788268) | Bangalore, India | Check experience | 2026-12-01 |
 | 🆕 | Supabase | [Software Engineer - Pipelines](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) | Remote, Global | Check experience | 2026-12-01 |
+| 🆕 | Intel | [Cloud Software Development Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0289578) | India, Bangalore | Check experience | 2026-11-27 |
 | 🆕 | Microsoft | [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393556913319) | India, Karnataka, Bangalore | Check experience | 2026-11-27 |
 | 🆕 | Amazon | [Software Dev Engineer I, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | Entry-level match | 2026-11-25 |
 | 🆕 | Hevo Data | [Associate SDE](https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe) | Bangalore, India | Entry-level match | 2026-11-18 |
 | 🆕 | Canonical | [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://job-boards.greenhouse.io/canonical/jobs/8379825) | Home based - Worldwide / Home Based - Worldwide | Entry-level match | 2026-11-16 |
 | 🆕 | Motorola Solutions | [Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer_R69470) | Bangalore, India | 2+ yrs | 2026-11-16 |
 | 🆕 | Rubrik | [Software Engineer](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) | bangalore / Bangalore, India Office | Check experience | 2026-11-16 |
+| 🆕 | Intel | [System Debug Software Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184) | India, Bangalore | Check experience | 2026-11-13 |
 | 🆕 | Qualcomm | [Associate Engineer](https://careers.qualcomm.com/careers/job/446721997186) | Bangalore, India | Entry-level match | 2026-11-12 |
 | 🆕 | Bosch | [HMI Developer - EPS1](https://jobs.smartrecruiters.com/BoschGroup/744000161220364-hmi-developer-eps1) | bangalore, , India | Check experience | 2026-11-12 |
 | 🆕 | Rubrik | [Software Engineer - Cloud Native Protection](https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940) | Bangalore  / Bangalore, India Office | 2+ yrs | 2026-11-11 |
+| 🆕 | Intel | [AI Software Engineer - AI Frameworks](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Software-Engineer---AI-Frameworks_JR0288900) | India, Bangalore | Check experience | 2026-11-07 |
+| 🆕 | Intel | [Software Enabling and Optimization Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Software-Enabling-and-Optimization-Engineer_JR0287256) | India, Bangalore | Check experience | 2026-11-04 |
 | 🆕 | GitLab | [Software Engineer, Delivery : Release](https://job-boards.greenhouse.io/gitlab/jobs/8916232002) | Bangalore, India | Check experience | 2026-10-28 |
 | 🆕 | Supabase | [Software Engineer - Turso](https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259) | Remote, Global | Check experience | 2026-10-21 |
 | 🆕 | Motorola Solutions | [Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer_R68252) | Bangalore, India | Check experience | 2026-10-07 |
