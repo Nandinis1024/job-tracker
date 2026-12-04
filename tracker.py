@@ -583,7 +583,8 @@ def location_ok(j, F, cfg):
         return ok, kind
     ab = cfg["locations"].get("abroad") or {}
     loc = j["location"]
-    if ab.get("enabled") and loc.strip() and not F["india"].search(loc):
+    vague = re.fullmatch(r"\s*(\d+\s+locations?|n/?a|multiple locations?)\s*", loc, re.I)
+    if ab.get("enabled") and loc.strip() and not vague and not F["india"].search(loc):
         cats = ab.get("categories") or []
         title = j["title"]
         if not cats or any(r.search(title) for n, r in F["cats"] if n in cats):
