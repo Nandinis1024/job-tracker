@@ -7,7 +7,7 @@
 # A title is put in the FIRST category it matches.
 categories:
   - - Frontend
-    - ['front[\s-]?end', '\bUI\b', '\bUX engineer', '\bweb\b', 'react', 'angular', '\bvue', 'next\.?js', 'javascript', 'typescript', 'design engineer']
+    - ['front[\s-]?end', '\bUI\b', '\bUX engineer', '\bweb\b', 'react', 'angular', '\bvue', 'next\.?js', 'javascript', 'typescript']
   - - Full-stack
     - ['full[\s-]?stack', 'product engineer', 'mern', 'founding engineer']
   - - Backend
@@ -16,6 +16,9 @@ categories:
 # shown as "Software Engineer (general)". Rank among categories: 0=Frontend,
 # 1=Full-stack, 2=Backend. 1.5 puts them between Full-stack and Backend.
 general_swe_rank: 1.5
+# A "general" title must also contain one of these, or it is dropped
+# (stops hardware / automotive "Engineer" roles from slipping in)
+general_must_match: ['software', '\bSDE', '\bSWE\b', 'programm', 'technical staff', '\bMTS\b', 'developer', 'associate engineer', 'graduate engineer', 'engineer[\s-]*(I|1)\b']
 
 # Title must contain one of these to count as an engineering role
 title_must_match: ['engineer', 'developer', '\bSDE', '\bSWE\b', 'programmer', 'software dev', 'member of technical staff', '\bMTS\b']
@@ -68,6 +71,59 @@ title_exclude:
   - 'mechanical'
   - 'electrical'
   - 'civil'
+  - 'phd'
+  - 'automotive'
+  - 'ADAS'
+  - 'autosar'
+  - 'braking'
+  - 'reliability'
+  - 'cost engineering'
+  - 'component'
+  - 'integrity'
+  - 'timing'
+  - '\bSTA\b'
+  - '\bDSP\b'
+  - '\bCPU\b'
+  - '\bGPU\b'
+  - '\bNPU\b'
+  - 'kernel'
+  - '\bBSP\b'
+  - 'telematics'
+  - 'systemc'
+  - 'modeling'
+  - 'application engineer'
+  - 'diagnostic'
+  - '\bHW\b'
+  - 'power bi'
+  - 'oracle sql'
+  - 'stibo'
+  - 'people systems'
+  - 'enterprise applications'
+  - 'threat'
+  - 'deployment engineer'
+  - 'forward deployed'
+  - 'container'
+  - 'developer relations'
+  - 'devrel'
+  - 'advocate'
+  - 'analytics'
+  - 'business intelligence'
+  - '\bBI\b'
+  - 'ETL'
+  - 'semiconductor'
+  - 'multimedia'
+  - 'audio'
+  - 'camera'
+  - 'display'
+  - 'performance engineer'
+  - 'validation'
+  - 'design engineer'
+  - 'process engineer'
+  - 'cloud engineer'
+  - 'database administrator'
+  - 'implementation'
+  - 'consultant'
+  - 'technician'
 
 # Seniority that is out of reach for a 2025 grad
 seniority_exclude:
@@ -80,6 +136,8 @@ seniority_exclude:
   - 'director'
   - '\bhead\b'
   - 'architect'
+  - 'principle'
+  - '\b(engineer|developer)\s+V\b'
   - '\bVP\b'
   - 'distinguished'
   - 'fellow'
@@ -106,8 +164,8 @@ locations:
   # A remote job is kept if its location mentions one of these
   remote_regions_ok: ['india', '\bIN\b', 'apac', 'asia', 'worldwide', 'anywhere', 'global', 'emea.*apac']
   # ...and dropped if it is remote but restricted to these
-  remote_regions_exclude: ['\bUS\b', 'USA', 'united states', 'canada', '\bUK\b', 'united kingdom', 'europe', '\bEU\b', 'germany', 'latam', 'brazil', 'mexico', 'americas', 'poland', 'spain', 'france', 'netherlands', 'australia', 'japan', 'singapore', 'philippines']
-  # Remote jobs that name no region at all: keep (marked "check region")?
+  remote_regions_exclude: ['\bUS\b', 'USA', 'united states', 'canada', '\bUK\b', 'united kingdom', 'europe', '\bEU\b', 'germany', 'latam', 'brazil', 'mexico', 'americas', 'poland', 'spain', 'france', 'netherlands', 'australia', 'japan', 'singapore', 'philippines', 'AMER', 'north america', '\bNA\b', 'austria', 'ireland', 'portugal', 'sweden', 'italy', 'romania', 'israel', 'california', 'new york', 'texas', 'argentina', 'colombia', 'chile', 'south africa', 'nigeria', 'kenya', 'turkey', 'ukraine', 'czech', 'switzerland', 'denmark', 'finland', 'norway', 'belgium', 'korea', 'taiwan', 'vietnam', 'indonesia', 'malaysia', 'thailand', 'new zealand', 'pakistan', 'bangladesh', 'egypt', 'UAE', 'dubai', 'saudi']
+  # Remote jobs whose location is only "Remote" (no country/city): keep, marked "check region"?
   keep_remote_unspecified: true
 
 max_age_days: 60          # drop postings older than this (when a date is known)

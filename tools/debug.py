@@ -76,6 +76,10 @@ def uber():
         print(url, st, body[:300].replace("\n", " "))
 
 CAREERS = {
+ "Visa": "https://corporate.visa.com/en/jobs/", "ServiceNow": "https://careers.servicenow.com/jobs/",
+ "Uber": "https://www.uber.com/us/en/careers/", "AmEx": "https://www.americanexpress.com/en-us/careers/",
+ "Microsoft": "https://jobs.careers.microsoft.com/global/en/search", "Sprinklr2": "https://www.sprinklr.com/careers/jobs/",
+ "BrowserStack2": "https://www.browserstack.com/careers/jobs",
  "Postman": "https://www.postman.com/company/careers/", "Rippling": "https://www.rippling.com/careers/open-roles",
  "Sprinklr": "https://www.sprinklr.com/careers/", "Nutanix": "https://www.nutanix.com/company/careers",
  "Confluent": "https://careers.confluent.io/", "PhonePe": "https://www.phonepe.com/careers/",
@@ -104,8 +108,11 @@ CAREERS = {
 ATS = r"(greenhouse\.io/[\w-]+|lever\.co/[\w-]+|ashbyhq\.com/[\w.-]+|smartrecruiters\.com/[\w-]+|myworkdayjobs\.com/[\w/-]+|workable\.com/[\w-]+|recruitee\.com|[\w-]+\.keka\.com|darwinbox\.in|[\w-]+\.darwinbox\.in|rippling\.com/[\w-]+/jobs|ats\.rippling\.com/[\w-]+|freshteam\.com|zohorecruit\.[\w.]+|bamboohr\.com|eightfold\.ai|phenompeople|icims\.com|successfactors|oraclecloud\.com|jobvite\.com|taleo\.net|teamtailor\.com|breezy\.hr|personio\.[\w]+|pinpointhq\.com|hirist|instahyre\.com/[\w-]+|trakstar\.com|mynexthire\.com|turbohire\.co|superset\.com|careers-page\.com|jobs\.gem\.com/[\w-]+|dover\.com/[\w/-]+|wellfound\.com/company/[\w-]+)"
 def careers():
     for name, url in CAREERS.items():
-        st, hd, body = raw(url, headers={"Accept": "text/html"})
-        hits = sorted(set(re.findall(ATS, body)))[:8]
+        try:
+            st, hd, body = raw(url, headers={"Accept": "text/html"})
+        except Exception as e:
+            print(f"{name:14} ERR {e}"); continue
+        hits = sorted(set(m.group(0) for m in re.finditer(r"[\w.-]*" + ATS + r"[\w/.?=&-]*", body)))[:6]
         print(f"{name:14} {st} len={len(body):>7} {hits}")
 
 which = sys.argv[1:] or ["workday", "eightfold", "atlassian", "oracle", "smart", "uber", "careers"]

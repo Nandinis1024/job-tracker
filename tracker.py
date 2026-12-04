@@ -434,7 +434,7 @@ def src_google(c):
     searches = c.get("searches") or [
         {"q": "software engineer", "location": "Bengaluru India", "target_level": "EARLY"},
         {"q": "frontend", "location": "Bengaluru India"},
-        {"q": "software engineer", "location": "Bengaluru India", "target_level": "MID"},
+        {"q": "software engineer", "location": "Bengaluru India", "target_level": "EARLY", "employment_type": "FULL_TIME"},
     ]
     for params in searches:
         for page in range(1, 6):
@@ -506,6 +506,7 @@ def build_filters(cfg):
     f["remote_ok"] = rx(cfg["locations"]["remote_regions_ok"])
     f["remote_bad"] = rx(cfg["locations"]["remote_regions_exclude"])
     f["cats"] = [(name, rx(words)) for name, words in cfg["categories"]]
+    f["general_ok"] = rx(cfg.get("general_must_match") or ["."])
     return f
 
 
@@ -520,7 +521,8 @@ def location_ok(j, F, cfg):
             return True, "Remote (India OK)"
         if F["remote_bad"].search(loc):
             return False, None
-        if cfg["locations"].get("keep_remote_unspecified", True):
+        rest = re.sub(r"remote|fully|home[\s-]*based|work from home|wfh|anywhere|worldwide|global|[\W_]+", " ", text).strip()
+        if not rest and cfg["locations"].get("keep_remote_unspecified", True):
             return True, "Remote (check region)"
     return False, None
 
@@ -658,9 +660,12 @@ def run(fetcher=None):
         ids.add(j["id"])
         first_seen = seen.get(j["id"], TODAY)
         seen[j["id"]] = first_seen
+        cat = classify(j["title"], j["description"], F)
+        if cat == "Software Engineer (general)" and not F["general_ok"].search(j["title"]):
+            continue
         entry = bool(F["entry"].search(j["title"])) or (yrs is not None and yrs <= 1)
         j.update({
-            "category": classify(j["title"], j["description"], F),
+            "category": cat,
             "loc_kind": loc_kind,
             "min_years": yrs,
             "fit": "Entry-level match" if entry else ("Check experience" if yrs is None else f"{yrs}+ yrs"),
