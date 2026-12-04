@@ -1,318 +1,10 @@
 [
  {
-  "company": "AiPrise",
-  "title": "Software Engineer I (Bangalore, India)",
-  "location": "Bengaluru / India",
-  "why": "old (2026-08-24)",
-  "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6"
- },
- {
   "company": "Airbnb",
   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
   "location": "Remote - Bangalore, India",
-  "why": "asks 3+ years",
+  "why": "not a software title",
   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer , PaySec, StoreSec",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, ASA",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Last Mile Platform Services, SDE",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, SW-Device OS",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Just Walk Out",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Amazon Business India",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, IN Amazon Business",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10603992/software-development-engineer-in-amazon-business"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Buyer Fraud Prevention",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Amazon Regulatory and Trade Services (ARTS Tech)",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10590891/software-development-engineer-amazon-regulatory-and-trade-services-arts-tech"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer - Connectivity, Emerging Device Software",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10589519/software-development-engineer-connectivity-emerging-device-software"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Finance Technology, FinTech TAX",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, RBS Tech",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10590907/software-development-engineer-rbs-tech"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Alexa LLM Inference, Capacity, & Efficiency",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10586505/software-development-engineer-alexa-llm-inference-capacity-efficiency"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, RBS Tech",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10590909/software-development-engineer-rbs-tech"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Prime Video Experience Tech",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10580361/software-development-engineer-prime-video-experience-tech"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer - Connectivity, Emerging Device Software",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10575929/software-development-engineer-connectivity-emerging-device-software"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, FBA Defect Prevention",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10575325/software-development-engineer-fba-defect-prevention"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, AWS DynamoDB",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10570699/software-development-engineer-aws-dynamodb"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10571791/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10571784/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10571793/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10571786/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineer, Selection Monitoring, Selection Monitoring",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10561925/software-engineer-selection-monitoring-selection-monitoring"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, AI Trust & Innovation",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10578602/software-development-engineer-ai-trust-innovation"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Amazon",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Amazon",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10573003/software-development-engineer-amazon"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Alexa for Shopping",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10558895/software-development-engineer-alexa-for-shopping"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Tax Engine Services",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Buyer Fraud Prevention",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10553122/software-development-engineer-buyer-fraud-prevention"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, AFT External Fulfillment",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, AFT External Fulfillment",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, AFT External Fulfillment",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10589197/software-development-engineer-aft-external-fulfillment"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Amazon Flex",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10530754/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Vendor Experience",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10512590/software-development-engineer-vendor-experience"
- },
- {
-  "company": "Amazon",
-  "title": "Software dev engineer, WWGST Workforce management",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10502034/software-dev-engineer-wwgst-workforce-management"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, FBA",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Fulfillment by Amazon, FBA",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10479653/software-development-engineer-fulfillment-by-amazon-fba"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Inbound & Inventory Management Tech",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10423408/software-development-engineer-inbound-inventory-management-tech"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, FTV Frameworks and Performance",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10435882/software-development-engineer-ftv-frameworks-and-performance"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Dev Engineer, CMT ASIN Importer",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/3176641/software-dev-engineer-cmt-asin-importer"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 3+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10375342/software-development-engineer-sidewalk-cloud-sidewalk-cloud"
  },
  {
   "company": "Amazon",
@@ -330,73 +22,59 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Dev Engineer I FTC",
+  "title": "Software Dev Engineer, CMT ASIN Importer",
   "location": "Bengaluru, Karnataka, IND",
-  "why": "old (2026-09-17)",
-  "url": "https://www.amazon.jobs/en/jobs/10551515/software-dev-engineer-i-ftc"
+  "why": "old (2026-02-09)",
+  "url": "https://www.amazon.jobs/en/jobs/3176641/software-dev-engineer-cmt-asin-importer"
  },
  {
-  "company": "Bosch",
-  "title": "eAxle engineering order management",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164214437-eaxle-engineering-order-management"
+  "company": "Amazon",
+  "title": "Software Development Engineer",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-02-24)",
+  "url": "https://www.amazon.jobs/en/jobs/3187761/software-development-engineer"
  },
  {
-  "company": "Bosch",
-  "title": "IN_RBAI_Engineer - SMT Team Leader Production_IN",
-  "location": "Bengaluru, KA, India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163606219-in-rbai-engineer-smt-team-leader-production-in"
+  "company": "Amazon",
+  "title": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-03-25)",
+  "url": "https://www.amazon.jobs/en/jobs/10375342/software-development-engineer-sidewalk-cloud-sidewalk-cloud"
  },
  {
-  "company": "Bosch",
-  "title": "Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems",
-  "location": "bengaluru, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162231579-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems"
+  "company": "Amazon",
+  "title": "Software Development Engineer, Inbound & Inventory Management Tech",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-05-19)",
+  "url": "https://www.amazon.jobs/en/jobs/10423408/software-development-engineer-inbound-inventory-management-tech"
  },
  {
-  "company": "Bosch",
-  "title": "AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)",
-  "location": "bengaluru, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162220979-ai-backend-software-engineer-intellectual-property-rights-python-fastapi-genai-"
+  "company": "Amazon",
+  "title": "Software Development Engineer, FTV Frameworks and Performance",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-06-01)",
+  "url": "https://www.amazon.jobs/en/jobs/10435882/software-development-engineer-ftv-frameworks-and-performance"
  },
  {
-  "company": "Bosch",
-  "title": "Full stack Engineer",
-  "location": "bengaluru, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160794268-full-stack-engineer"
+  "company": "Amazon",
+  "title": "Software Development Engineer, Fulfillment by Amazon, FBA",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-07-21)",
+  "url": "https://www.amazon.jobs/en/jobs/10479653/software-development-engineer-fulfillment-by-amazon-fba"
  },
  {
-  "company": "Bosch",
+  "company": "Amazon",
+  "title": "Software Development Engineer, FBA",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-07-29)",
+  "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba"
+ },
+ {
+  "company": "Apna",
   "title": "Full Stack Developer",
-  "location": "bangalore, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160600719-full-stack-developer"
- },
- {
-  "company": "Bosch",
-  "title": "Research Engineer – Generative AI and Computer Vision",
-  "location": "bengaluru, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155700095-research-engineer-generative-ai-and-computer-vision"
- },
- {
-  "company": "Bosch",
-  "title": "Apriso MES Engineer",
-  "location": "bangalore, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146789028-apriso-mes-engineer"
- },
- {
-  "company": "Bosch",
-  "title": "Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems",
-  "location": "bengaluru, , India",
-  "why": "asks 3+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139912519-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems"
+  "location": "Bengaluru, Karnataka, India",
+  "why": "old (2026-03-18)",
+  "url": "https://apply.workable.com/apna/j/5883933961/"
  },
  {
   "company": "Bosch",
@@ -463,6 +141,13 @@
  },
  {
   "company": "Bosch",
+  "title": "eAxle engineering order management",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164214437-eaxle-engineering-order-management"
+ },
+ {
+  "company": "Bosch",
   "title": "Generative AI & Agent Systems Engineer",
   "location": "bangalore, , India",
   "why": "not a software title",
@@ -484,45 +169,94 @@
  },
  {
   "company": "Bosch",
-  "title": "Model-Based Design (MBD) Engineer_ECT",
-  "location": "hosur road bangalore, , India",
-  "why": "old (2026-08-25)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145443839-model-based-design-mbd-engineer-ect"
+  "title": "IN_RBAI_Engineer - SMT Team Leader Production_IN",
+  "location": "Bengaluru, KA, India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163606219-in-rbai-engineer-smt-team-leader-production-in"
  },
  {
   "company": "Bosch",
-  "title": "Applied Computer Vision Engineer - Data Driven Development",
-  "location": "bangalore, , India",
-  "why": "old (2026-09-17)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150051588-applied-computer-vision-engineer-data-driven-development"
+  "title": "Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems",
+  "location": "bengaluru, , India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162231579-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems"
+ },
+ {
+  "company": "Bosch",
+  "title": "Research Engineer – Generative AI and Computer Vision",
+  "location": "bengaluru, , India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155700095-research-engineer-generative-ai-and-computer-vision"
  },
  {
   "company": "Bosch",
   "title": "FEA Engineer",
   "location": "Bangalore, , India",
-  "why": "old (2026-09-22)",
+  "why": "not a software title",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000151005470-fea-engineer"
  },
  {
   "company": "Bosch",
-  "title": "C# & C++ developer",
+  "title": "Applied Computer Vision Engineer - Data Driven Development",
+  "location": "bangalore, , India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150051588-applied-computer-vision-engineer-data-driven-development"
+ },
+ {
+  "company": "Bosch",
+  "title": "Apriso MES Engineer",
+  "location": "bangalore, , India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146789028-apriso-mes-engineer"
+ },
+ {
+  "company": "Bosch",
+  "title": "Model-Based Design (MBD) Engineer_ECT",
   "location": "hosur road bangalore, , India",
-  "why": "old (2026-09-29)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152327948-c-c-developer"
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145443839-model-based-design-mbd-engineer-ect"
  },
  {
   "company": "Bosch",
-  "title": "EMT2-VM_EclipsePlugin_Developer",
-  "location": "bangalore, , India",
-  "why": "old (2026-10-02)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153224614-emt2-vm-eclipseplugin-developer"
+  "title": "Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems",
+  "location": "bengaluru, , India",
+  "why": "old (2026-07-27)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000139912519-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems"
  },
  {
-  "company": "Bosch",
-  "title": "MS_EMT2-VM_VSCODE_Developer",
-  "location": "bangalore, , India",
-  "why": "old (2026-10-04)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153372868-ms-emt2-vm-vscode-developer"
+  "company": "Broadcom",
+  "title": "R&D Engineer Software 5",
+  "location": "IND-Bangalore Electronic City - S1",
+  "why": "asks 10+ years",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-Software-5_R027121"
+ },
+ {
+  "company": "Broadcom",
+  "title": "R&D Engineer Software 5",
+  "location": "IND-Bangalore Electronic City - S1",
+  "why": "asks 10+ years",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-Software-5_R027120"
+ },
+ {
+  "company": "Broadcom",
+  "title": "R&D Systems Applications Engineer",
+  "location": "IND-Bangalore Electronic City - S1",
+  "why": "asks 4+ years",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Systems-Applications-Engineer_R027913"
+ },
+ {
+  "company": "Broadcom",
+  "title": "R&D Engineer",
+  "location": "IND-Bangalore Electronic City - S1",
+  "why": "asks 4+ years",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer_R026551-6"
+ },
+ {
+  "company": "Broadcom",
+  "title": "R&D Engineer IC Design",
+  "location": "IND-Bangalore Electronic City - S1",
+  "why": "asks 8+ years",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-IC-Design_R027963-6"
  },
  {
   "company": "Broadcom",
@@ -561,31 +295,10 @@
  },
  {
   "company": "Broadcom",
-  "title": "R&D Engineer IC Design",
-  "location": "IND-Bangalore Electronic City - S1",
-  "why": "not a software title",
-  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer-IC-Design_R027963-6"
- },
- {
-  "company": "Broadcom",
   "title": "SOC DV Engineer",
   "location": "IND-Bangalore Electronic City - S1",
   "why": "not a software title",
   "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/SOC-DV-Engineer_R027844"
- },
- {
-  "company": "Broadcom",
-  "title": "R&D Systems Applications Engineer",
-  "location": "IND-Bangalore Electronic City - S1",
-  "why": "not a software title",
-  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Systems-Applications-Engineer_R027913"
- },
- {
-  "company": "Broadcom",
-  "title": "R&D Engineer",
-  "location": "IND-Bangalore Electronic City - S1",
-  "why": "not a software title",
-  "url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/IND-Bangalore-Electronic-City---S1/R-D-Engineer_R026551-6"
  },
  {
   "company": "Broadcom",
@@ -714,31 +427,10 @@
   "url": "https://job-boards.greenhouse.io/canonical/jobs/7612825"
  },
  {
-  "company": "Cloudflare",
-  "title": "Software Engineer - Platforms & Productivity",
-  "location": "Hybrid | Remote India",
-  "why": "old (2026-09-01)",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8168623?gh_jid=8168623"
- },
- {
-  "company": "Cloudflare",
-  "title": "Software Engineer",
-  "location": "Hybrid | Remote India",
-  "why": "old (2026-09-18)",
-  "url": "https://boards.greenhouse.io/cloudflare/jobs/8212060?gh_jid=8212060"
- },
- {
-  "company": "Databricks",
-  "title": "Software Engineer (Infrastructure)",
-  "location": "Bengaluru, India",
-  "why": "asks 3+ years",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002"
- },
- {
   "company": "Drivetrain",
   "title": "Backend Engineer",
   "location": "India (Remote)",
-  "why": "asks 3+ years",
+  "why": "old (2024-07-02)",
   "url": "https://jobs.lever.co/drivetrain/e2aafad8-a785-4515-9e3f-2b4981b727b8"
  },
  {
@@ -749,32 +441,11 @@
   "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce"
  },
  {
-  "company": "GitLab",
-  "title": "Intermediate Backend Engineer, India",
-  "location": "Bangalore, India",
-  "why": "old (2026-09-02)",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002"
- },
- {
   "company": "HP",
-  "title": "Agentic AI Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 10+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
- },
- {
-  "company": "HP",
-  "title": "Software Development Engineer- Frontend",
-  "location": "Bengaluru, Karnataka, India / Sant Cugat del Valles, Barcelo",
-  "why": "asks 3+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1"
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
@@ -785,17 +456,38 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+  "title": "Database Engineering SME, Global Database Administration",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
-  "title": "Software System Engineer",
+  "title": "Software Development Engineer- Frontend",
   "location": "2 Locations",
   "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1"
+ },
+ {
+  "company": "HP",
+  "title": "Agentic AI Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "not a software title",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "not a software title",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+ },
+ {
+  "company": "Hevo Data",
+  "title": "Business System Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://jobs.lever.co/hevodata/95ab9f01-3671-4073-9990-4418aecb24e7"
  },
  {
   "company": "Hevo Data",
@@ -805,25 +497,11 @@
   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
  },
  {
-  "company": "Hevo Data",
-  "title": "Business System Engineer",
-  "location": "Bangalore, India",
-  "why": "old (2026-09-17)",
-  "url": "https://jobs.lever.co/hevodata/95ab9f01-3671-4073-9990-4418aecb24e7"
- },
- {
-  "company": "HighLevel",
-  "title": "Software Development Engineer - Backend",
-  "location": "India (Remote)",
-  "why": "old (2026-09-09)",
-  "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e"
- },
- {
   "company": "Intel",
-  "title": "AI Model Optimization Engineer",
+  "title": "PERC Rule Deck Development Engineer",
   "location": "India, Bangalore",
-  "why": "asks 3+ years",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1"
+  "why": "asks 10+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PERC-Rule-Deck-Development-Engineer_JR0286602"
  },
  {
   "company": "Intel",
@@ -843,15 +521,22 @@
   "company": "Intel",
   "title": "Cloud Software Development Engineer",
   "location": "India, Bangalore",
-  "why": "asks 5+ years",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0287692"
+  "why": "asks 4+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0289578"
  },
  {
   "company": "Intel",
   "title": "PCB layout Engineer",
   "location": "India, Bangalore",
   "why": "asks 5+ years",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PCB-layout-Engineer_JR0289388"
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PCB-layout-Engineer_JR0288840"
+ },
+ {
+  "company": "Intel",
+  "title": "System Debug Software Engineer",
+  "location": "India, Bangalore",
+  "why": "asks 5+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184"
  },
  {
   "company": "Intel",
@@ -866,6 +551,13 @@
   "location": "India, Bangalore",
   "why": "asks 5+ years",
   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/BT-System-Integration-Engineer_JR0289488"
+ },
+ {
+  "company": "Intel",
+  "title": "AI Software Engineer - AI Frameworks",
+  "location": "India, Bangalore",
+  "why": "asks 6+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Software-Engineer---AI-Frameworks_JR0288900"
  },
  {
   "company": "Intel",
@@ -890,13 +582,6 @@
  },
  {
   "company": "Intel",
-  "title": "PERC Rule Deck Development Engineer",
-  "location": "India, Bangalore",
-  "why": "not a software title",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PERC-Rule-Deck-Development-Engineer_JR0286602"
- },
- {
-  "company": "Intel",
   "title": "LVS Runset Development Engineer",
   "location": "India, Bangalore",
   "why": "not a software title",
@@ -904,10 +589,17 @@
  },
  {
   "company": "Intel",
+  "title": "AI Model Optimization Engineer",
+  "location": "India, Bangalore",
+  "why": "not a software title",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1"
+ },
+ {
+  "company": "Intel",
   "title": "PCB layout Engineer",
   "location": "India, Bangalore",
   "why": "not a software title",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PCB-layout-Engineer_JR0288840"
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/PCB-layout-Engineer_JR0289388"
  },
  {
   "company": "Intel",
@@ -980,53 +672,18 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "Motorola Solutions",
-  "title": "Software Engineer-Golang/Java/Data Structures/Algorithms",
-  "location": "Bangalore, India",
-  "why": "asks 3+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-Golang-Java-Data-Structures-Algorithms_R68250"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "AI Engineer / Developer (Cloud & Communications)",
-  "location": "Bangalore, India",
-  "why": "asks 3+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/AI-Engineer---Developer--Cloud---Communications-_R70675"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "Software Engineer I",
-  "location": "Bangalore, India",
-  "why": "asks 3+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Software-Engineer-I_R69349"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "Full Stack Developer",
-  "location": "Bangalore, India (ZIN114)",
-  "why": "asks 3+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "IT - Full Stack Developer",
-  "location": "Bangalore, India",
-  "why": "asks 7+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/IT---Full-Stack-Developer_R67142"
- },
- {
-  "company": "Motorola Solutions",
-  "title": "Full Stack Developer (IT)",
-  "location": "Bangalore, India",
-  "why": "asks 7+ years",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R67118-1"
- },
- {
   "company": "NVIDIA",
   "title": "System Software Engineer",
   "location": "2 Locations",
   "why": "location",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -1044,23 +701,9 @@
  },
  {
   "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "Front-End Integration Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-08-27)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228"
- },
- {
-  "company": "NVIDIA",
   "title": "Chip Power Estimation Engineer",
   "location": "India, Bengaluru",
-  "why": "old (2026-09-11)",
+  "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
  },
  {
@@ -1079,17 +722,17 @@
  },
  {
   "company": "Outmarket AI",
-  "title": "Full Stack AI Engineer",
-  "location": "Remote US / Remote India / United States",
-  "why": "asks 3+ years",
-  "url": "https://jobs.ashbyhq.com/outmarket/716e3319-1d72-4f8d-b5d9-efb9de1cf72f"
- },
- {
-  "company": "Outmarket AI",
   "title": "Platform Engineer",
   "location": "Remote US / Remote India / United States",
   "why": "asks 4+ years",
   "url": "https://jobs.ashbyhq.com/outmarket/ab2be675-76ac-44b3-98ed-d59f5285b4f9"
+ },
+ {
+  "company": "Outmarket AI",
+  "title": "Full Stack AI Engineer",
+  "location": "Remote US / Remote India / United States",
+  "why": "old (2026-06-19)",
+  "url": "https://jobs.ashbyhq.com/outmarket/716e3319-1d72-4f8d-b5d9-efb9de1cf72f"
  },
  {
   "company": "Outmarket AI",
@@ -1121,30 +764,16 @@
  },
  {
   "company": "Qualcomm",
-  "title": "Graphics Software Infrastructure Engineer",
-  "location": "Bangalore, India",
-  "why": "old (2026-09-11)",
-  "url": "https://careers.qualcomm.com/careers/job/446721050797"
- },
- {
-  "company": "Qualcomm",
-  "title": "XR Software Engineer (All Levels - Multiple Positions)",
-  "location": "Bangalore, India",
-  "why": "old (2026-09-11)",
-  "url": "https://careers.qualcomm.com/careers/job/446721052756"
- },
- {
-  "company": "Qualcomm",
   "title": "2027 Campus Hire_ System Engineer",
   "location": "Bangalore, India",
-  "why": "old (2026-09-30)",
+  "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334828"
  },
  {
   "company": "Qualcomm",
   "title": "WLAN- Engineer",
   "location": "Bangalore, India",
-  "why": "old (2026-09-30)",
+  "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334036"
  },
  {
@@ -1212,13 +841,6 @@
  },
  {
   "company": "Supabase",
-  "title": "Data API Engineer",
-  "location": "Remote, Global",
-  "why": "asks 3+ years",
-  "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0"
- },
- {
-  "company": "Supabase",
   "title": "Software Engineer - Auth",
   "location": "Remote, Global",
   "why": "asks 4+ years",
@@ -1282,6 +904,13 @@
  },
  {
   "company": "Supabase",
+  "title": "FinOps Engineer",
+  "location": "Remote, Global",
+  "why": "not a software title",
+  "url": "https://jobs.ashbyhq.com/supabase/fab1525f-3d89-4d1c-9094-84d21647415e"
+ },
+ {
+  "company": "Supabase",
   "title": "Multigres Engineer",
   "location": "Remote, Global",
   "why": "old (2025-06-04)",
@@ -1293,20 +922,6 @@
   "location": "Remote, Global",
   "why": "old (2026-07-31)",
   "url": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541"
- },
- {
-  "company": "Supabase",
-  "title": "Platform Engineer - Compute Capacity",
-  "location": "Remote, Global",
-  "why": "old (2026-09-02)",
-  "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045"
- },
- {
-  "company": "Supabase",
-  "title": "FinOps Engineer",
-  "location": "Remote, Global",
-  "why": "old (2026-09-16)",
-  "url": "https://jobs.ashbyhq.com/supabase/fab1525f-3d89-4d1c-9094-84d21647415e"
  },
  {
   "company": "Unacademy",
@@ -1332,16 +947,16 @@
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
  },
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
  },
  {
   "company": "Zscaler",
