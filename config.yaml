@@ -157,6 +157,9 @@ entry_level_hints: ['\bI\b', '\b(SDE|SWE|engineer|developer)[\s-]*1\b', 'junior'
 # Skip a job if its description asks for MORE than this many years
 # (e.g. "3+ years experience" is dropped when this is 2).
 max_min_years_experience: 2
+# Roles asking up to this many years are still listed, but in a separate
+# "Stretch" section (hidden on the dashboard unless you tick the box).
+stretch_years: 3
 
 locations:
   # Any of these anywhere in the location text = keep
@@ -168,7 +171,7 @@ locations:
   # Remote jobs whose location is only "Remote" (no country/city): keep, marked "check region"?
   keep_remote_unspecified: true
 
-max_age_days: 60          # drop postings older than this (when a date is known)
+max_age_days: 120         # drop postings older than this (when a date is known); live postings on official sites are usually still open
 new_badge_days: 2         # "NEW" badge for jobs first seen within this many days
 max_detail_fetch_per_company: 60
 workers: 12
@@ -186,6 +189,10 @@ manual_links:
   - [Myntra, 'https://careers.myntra.com/']
   - [Uber, 'https://www.uber.com/us/en/careers/']
   - [American Express, 'https://www.americanexpress.com/en-us/careers/']
+  - [Dell, 'https://jobs.dell.com/en/search-jobs/Bengaluru%2C%20Karnataka']
+  - [Wells Fargo, 'https://www.wellsfargojobs.com/en/jobs/?search=software&location=Bengaluru']
+  - [BrowserStack, 'https://www.browserstack.com/careers']
+  - [Sprinklr, 'https://www.sprinklr.com/careers/']
   - [Meta, 'https://www.metacareers.com/jobs?offices[0]=Bangalore%2C%20India']
   - [Intuit, 'https://jobs.intuit.com/search-jobs/Software%20Engineer%201/Bengaluru%2C%20Karnataka']
   - [Goldman Sachs, 'https://higher.gs.com/results?LOCATION=Bengaluru&page=1&sort=POSTED_DATE']

@@ -46,13 +46,12 @@ companies:
   - {name: Reddit,            tier: mnc, source: greenhouse, slug: reddit}
   - {name: Robinhood,         tier: mnc, source: greenhouse, slug: robinhood}
   - {name: Zscaler,           tier: mnc, source: auto, slugs: [zscaler]}
-  - {name: Postman,           tier: mnc, source: auto, slugs: [postman]}
+  - {name: Postman,           tier: mnc, source: greenhouse, slug: postman}
   - {name: Rippling,          tier: mnc, source: auto, slugs: [rippling]}
   - {name: Confluent,         tier: mnc, source: auto, slugs: [confluent]}
   - {name: Snowflake,         tier: mnc, source: auto, slugs: [snowflake, snowflakecomputing]}
   - {name: Nutanix,           tier: mnc, source: auto, slugs: [nutanix]}
   - {name: Toast,             tier: mnc, source: auto, slugs: [toast, toasttab]}
-  - {name: Sprinklr,          tier: mnc, source: auto, slugs: [sprinklr]}
   - {name: Visa,              tier: mnc, source: smartrecruiters, slug: Visa}
   - {name: ServiceNow,        tier: mnc, source: smartrecruiters, slug: ServiceNow}
   - {name: Bosch,             tier: mnc, source: smartrecruiters, slug: BoschGroup}
@@ -65,13 +64,11 @@ companies:
   - {name: Walmart Global Tech, tier: mnc, source: workday, hosts: [walmart.wd5, walmart.wd504], tenant: walmart, site: WalmartExternal}
   - {name: Target,            tier: mnc, source: workday, hosts: [target.wd5], tenant: target, site: targetcareers}
   - {name: Mastercard,        tier: mnc, source: workday, hosts: [mastercard.wd1], tenant: mastercard, site: CorporateCareers}
-  - {name: Wells Fargo,       tier: mnc, source: workday, hosts: [wf.wd1], tenant: wf, site: WF_External_Careers}
   - {name: Morgan Stanley,    tier: mnc, source: workday, hosts: [ms.wd5], tenant: ms, site: External}
   - {name: Fidelity,          tier: mnc, source: workday, hosts: [fmr.wd1], tenant: fmr, site: FidelityCareers}
   - {name: BlackRock,         tier: mnc, source: workday, hosts: [blackrock.wd1], tenant: blackrock, site: BlackRock_Professional}
   - {name: State Street,      tier: mnc, source: workday, hosts: [statestreet.wd1], tenant: statestreet, site: Global}
   - {name: HP,                tier: mnc, source: workday, hosts: [hp.wd5], tenant: hp, site: ExternalCareerSite}
-  - {name: Dell,              tier: mnc, source: workday, hosts: [dell.wd1], tenant: dell, site: External}
   - {name: Autodesk,          tier: mnc, source: workday, hosts: [autodesk.wd1], tenant: autodesk, site: Ext}
   - {name: Broadcom,          tier: mnc, source: workday, hosts: [broadcom.wd1], tenant: broadcom, site: External_Career}
   - {name: Workday,           tier: mnc, source: workday, hosts: [workday.wd5], tenant: workday, site: Workday}
@@ -88,16 +85,15 @@ companies:
   - {name: Motorola Solutions,tier: mnc, source: workday, hosts: [motorolasolutions.wd5], tenant: motorolasolutions, site: Careers}
 
   # ===================== Indian unicorns / large product cos ==================
-  - {name: PhonePe,           tier: india_big, source: auto, slugs: [phonepe]}
+  - {name: PhonePe,           tier: india_big, source: greenhouse, slug: phonepe}
   - {name: Razorpay,          tier: india_big, source: auto, slugs: [razorpaysoftwareprivatelimited, razorpay]}
-  - {name: Zepto,             tier: india_big, source: auto, slugs: [zepto, zeptonow, kiranakart]}
+  - {name: Zepto,             tier: india_big, source: auto, slugs: [zepto, zeptonow, kiranakart, zeptotechnologies]}
   - {name: Meesho,            tier: india_big, source: auto, slugs: [meesho]}
   - {name: CRED,              tier: india_big, source: auto, slugs: [cred, dreamplug]}
   - {name: Groww,             tier: india_big, source: auto, slugs: [groww, growwinvest]}
   - {name: ShareChat,         tier: india_big, source: auto, slugs: [sharechat, mohalla]}
   - {name: Dream11 / Dream Sports, tier: india_big, source: lever, slug: dreamsports}
   - {name: InMobi / Glance,   tier: india_big, source: auto, slugs: [inmobi, glance]}
-  - {name: BrowserStack,      tier: india_big, source: auto, slugs: [browserstack]}
   - {name: Freshworks,        tier: india_big, source: auto, slugs: [freshworks, Freshworks]}
   - {name: Zeta,              tier: india_big, source: auto, slugs: [zeta, zetasuite]}
   - {name: Udaan,             tier: india_big, source: auto, slugs: [udaan]}

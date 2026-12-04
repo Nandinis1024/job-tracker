@@ -74,6 +74,7 @@
     <label class="tog"><input type="checkbox" id="onlyNew"> New only</label>
     <label class="tog"><input type="checkbox" id="onlyEntry"> Entry-level tag only</label>
     <label class="tog"><input type="checkbox" id="byDate"> Sort by date only</label>
+    <label class="tog"><input type="checkbox" id="showStretch"> Show stretch (3 yrs)</label>
   </div>
   <div id="list"></div>
 
@@ -90,13 +91,14 @@
 const DATA = /*__DATA__*/null;
 const ORDER = ["Frontend","Full-stack","Software Engineer (general)","Backend"];
 const TIER = {mnc:"MNC",india_big:"Indian unicorn",startup:"Startup",remote_global:"Global remote"};
-const st = {cat:"", tier:"", loc:"", q:"", onlyNew:false, onlyEntry:false, byDate:false};
+const st = {cat:"", tier:"", loc:"", q:"", onlyNew:false, onlyEntry:false, byDate:false, showStretch:false};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 function filtered(){
   const q = st.q.toLowerCase();
   return DATA.jobs.filter(j =>
+    (st.showStretch || !j.stretch) &&
     (!st.cat || j.category === st.cat) &&
     (!st.tier || j.tier === st.tier) &&
     (!st.loc || (st.loc === "remote" ? j.loc_kind.startsWith("Remote") : !j.loc_kind.startsWith("Remote"))) &&
@@ -106,7 +108,7 @@ function filtered(){
 
 function row(j){
   const fit = j.entry ? `<span class="tag entry">Entry-level</span>` :
-              j.min_years == null ? `<span class="tag check">Check exp.</span>` : `<span class="tag">${j.min_years}+ yrs</span>`;
+              j.min_years == null ? `<span class="tag check">Check exp.</span>` : `<span class="tag${j.stretch?" check":""}">${j.min_years}+ yrs${j.stretch?" · stretch":""}</span>`;
   const date = j.posted ? j.posted : `seen ${j.first_seen}`;
   return `<tr>
     <td class="co">${esc(j.company)}<span class="tier">${TIER[j.tier]||""}</span></td>
@@ -135,9 +137,9 @@ function render(){
 function init(){
   const m = DATA.meta;
   $("sub").textContent = `Updated ${m.updated} · official career sites only · refreshes every 12 hours`;
-  const count = c => DATA.jobs.filter(j => j.category === c).length;
+  const count = c => DATA.jobs.filter(j => j.category === c && !j.stretch).length;
   $("stats").innerHTML = [
-    [m.count,"open roles"],[m.new,"new (48h)"],[count("Frontend"),"frontend"],
+    [m.count,"open roles"],[m.stretch||0,"stretch (3 yrs)"],[m.new,"new (48h)"],[count("Frontend"),"frontend"],
     [DATA.jobs.filter(j=>j.tier==="mnc").length,"at MNCs"],[m.sources_ok,"sources live"]]
     .map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
   $("cats").innerHTML = [["","All",m.count]].concat(ORDER.map(c => [c, c === "Software Engineer (general)" ? "General SWE" : c, count(c)]))
@@ -147,7 +149,7 @@ function init(){
   $("tier").onchange = e => { st.tier = e.target.value; render(); };
   $("loc").onchange = e => { st.loc = e.target.value; render(); };
   $("q").oninput = e => { st.q = e.target.value; render(); };
-  ["onlyNew","onlyEntry","byDate"].forEach(k => $(k).onchange = e => { st[k] = e.target.checked; render(); });
+  ["onlyNew","onlyEntry","byDate","showStretch"].forEach(k => $(k).onchange = e => { st[k] = e.target.checked; render(); });
   $("manual").innerHTML = DATA.manual.map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
   const bad = DATA.health.filter(h => !h.ok);
   $("healthSum").textContent = `Sources: ${m.sources_ok} working, ${bad.length} failed this run`;

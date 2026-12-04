@@ -162,7 +162,7 @@ def job(company, title, location, url, posted=None, description="", remote=False
 
 def src_greenhouse(c):
     slug = c["slug"]
-    d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
+    d = get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true", timeout=60)
     out = []
     for j in d.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
@@ -486,12 +486,51 @@ def src_google(c):
     return out
 
 
+def src_workable(c):
+    slug = c["slug"]
+    out, token = [], None
+    for _ in range(10):
+        body = {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
+        if token:
+            body["token"] = token
+        d = post_json(f"https://apply.workable.com/api/v3/accounts/{slug}/jobs", body)
+        for j in d.get("results", []):
+            L = j.get("location") or {}
+            loc = ", ".join(x for x in [L.get("city"), L.get("region"), L.get("country")] if x)
+            remote = bool(j.get("remote")) or (j.get("workplace") or "") == "remote"
+            out.append(job(c["name"], j.get("title"), loc + (" (Remote)" if remote else ""),
+                           f"https://apply.workable.com/{slug}/j/{j.get('shortcode')}/",
+                           posted=iso_to_date(j.get("published")), remote=remote, jid=j.get("shortcode"), source="Workable"))
+        token = d.get("nextPage")
+        if not token:
+            break
+    if not out and c.get("_auto"):
+        raise FetchError("no postings")
+    return out
+
+
+def src_bamboohr(c):
+    slug = c["slug"]
+    d = get_json(f"https://{slug}.bamboohr.com/careers/list")
+    out = []
+    for j in d.get("result", []) or []:
+        L = j.get("location") or {}
+        loc = ", ".join(x for x in [L.get("city"), L.get("state"), (j.get("atsLocation") or {}).get("country")] if x)
+        remote = str(j.get("isRemote")).lower() in ("1", "true") or "remote" in loc.lower()
+        out.append(job(c["name"], j.get("jobOpeningName"), loc + (" (Remote)" if remote else ""),
+                       f"https://{slug}.bamboohr.com/careers/{j.get('id')}", remote=remote, jid=j.get("id"), source="BambooHR"))
+    if not out and c.get("_auto"):
+        raise FetchError("no postings")
+    return out
+
+
 SOURCES = {
     "greenhouse": src_greenhouse, "lever": src_lever, "ashby": src_ashby,
     "smartrecruiters": src_smartrecruiters, "workday": src_workday, "eightfold": src_eightfold,
     "oracle_hcm": src_oracle_hcm, "amazon": src_amazon, "uber": src_uber, "atlassian": src_atlassian, "google": src_google,
+    "workable": src_workable, "bamboohr": src_bamboohr,
 }
-AUTO_ORDER = ["greenhouse", "lever", "ashby", "smartrecruiters"]
+AUTO_ORDER = ["greenhouse", "lever", "ashby", "smartrecruiters", "workable", "bamboohr"]
 
 
 def src_auto(c, discovered):
@@ -683,7 +722,8 @@ def run(fetcher=None):
         if j["id"] in ids:
             continue
         yrs = min_years(j["description"])
-        if yrs is not None and yrs > max_years:
+        stretch_max = cfg.get("stretch_years", max_years)
+        if yrs is not None and yrs > stretch_max:
             rej(j, f"asks {yrs}+ years"); continue
         if j["posted"] and j["posted"] < cutoff:
             rej(j, f"old ({j['posted']})"); continue
@@ -698,8 +738,9 @@ def run(fetcher=None):
             "category": cat,
             "loc_kind": loc_kind,
             "min_years": yrs,
-            "fit": "Entry-level match" if entry else ("Check experience" if yrs is None else f"{yrs}+ yrs"),
+            "fit": "Entry-level match" if entry else ("Check experience" if yrs is None else f"{yrs}+ yrs" + (" (stretch)" if yrs > max_years else "")),
             "entry": entry,
+            "stretch": yrs is not None and yrs > max_years,
             "first_seen": first_seen,
             "is_new": first_seen >= (NOW - timedelta(days=cfg.get("new_badge_days", 2))).date().isoformat(),
             "sort_date": j["posted"] or first_seen,
@@ -707,7 +748,7 @@ def run(fetcher=None):
         j.pop("description", None)
         final.append(j)
 
-    final.sort(key=lambda j: (weights.get(j["category"], 9), -int(j["sort_date"].replace("-", "")), not j["entry"], j["company"]))
+    final.sort(key=lambda j: (j["stretch"], weights.get(j["category"], 9), -int(j["sort_date"].replace("-", "")), not j["entry"], j["company"]))
 
     # forget jobs not seen for 30 days so state stays small
     live = {j["id"] for j in final}
@@ -718,7 +759,8 @@ def run(fetcher=None):
     save_json("state/seen.json", seen)
     save_json("state/discovered.json", discovered)
     health.sort(key=lambda h: (h["ok"], h["company"]))
-    meta = {"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": len(final),
+    meta = {"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "count": sum(not j["stretch"] for j in final),
+            "stretch": sum(j["stretch"] for j in final),
             "new": sum(j["is_new"] for j in final),
             "sources_ok": sum(h["ok"] for h in health), "sources_failed": sum(not h["ok"] for h in health)}
     write_outputs(final, health, meta, cfg)
@@ -744,8 +786,11 @@ def write_outputs(jobs, health, meta, cfg):
     lines = [f"# Job tracker — {meta['count']} openings ({meta['new']} new)",
              f"_Updated {meta['updated']} · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._", ""]
     current = None
-    for j in jobs:
-        if j["category"] != current:
+    for j in [x for x in jobs if not x["stretch"]] + [x for x in jobs if x["stretch"]]:
+        if j["stretch"] and current != "stretch":
+            current = "stretch"
+            lines += ["", "## Stretch roles (ask 3 years)", "", "| | Company | Role | Location | Fit | Posted |", "|---|---|---|---|---|---|"]
+        if not j["stretch"] and j["category"] != current:
             current = j["category"]
             lines += ["", f"## {current}", "", "| | Company | Role | Location | Fit | Posted |", "|---|---|---|---|---|---|"]
         badge = "🆕" if j["is_new"] else ""
