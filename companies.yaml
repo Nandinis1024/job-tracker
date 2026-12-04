@@ -167,6 +167,76 @@ companies:
   - {name: Mattermost,        tier: remote_global, source: auto, slugs: [mattermost]}
   - {name: Hashnode,          tier: remote_global, source: auto, slugs: [hashnode]}
 
+  # ========== High-paying, frontend-heavy companies (global / abroad / remote) ==========
+  # (added Dec 2026; first run auto-detects their official job board)
+  - {name: Figma,         tier: remote_global, source: auto, slugs: [figma]}
+  - {name: Notion,        tier: remote_global, source: auto, slugs: [notion]}
+  - {name: Ramp,          tier: remote_global, source: auto, slugs: [ramp]}
+  - {name: Discord,       tier: remote_global, source: auto, slugs: [discord]}
+  - {name: Airtable,      tier: remote_global, source: auto, slugs: [airtable]}
+  - {name: Asana,         tier: remote_global, source: auto, slugs: [asana]}
+  - {name: Webflow,       tier: remote_global, source: auto, slugs: [webflow]}
+  - {name: Grammarly,     tier: remote_global, source: auto, slugs: [grammarly]}
+  - {name: Duolingo,      tier: remote_global, source: auto, slugs: [duolingo]}
+  - {name: Squarespace,   tier: remote_global, source: auto, slugs: [squarespace]}
+  - {name: Brex,          tier: remote_global, source: auto, slugs: [brex]}
+  - {name: Plaid,         tier: remote_global, source: auto, slugs: [plaid]}
+  - {name: Mercury,       tier: remote_global, source: auto, slugs: [mercury]}
+  - {name: Retool,        tier: remote_global, source: auto, slugs: [retool]}
+  - {name: Intercom,      tier: remote_global, source: auto, slugs: [intercom]}
+  - {name: Contentful,    tier: remote_global, source: auto, slugs: [contentful]}
+  - {name: Miro,          tier: remote_global, source: auto, slugs: [realtimeboardglobal, miro]}
+  - {name: Monzo,         tier: remote_global, source: auto, slugs: [monzo]}
+  - {name: Wise,          tier: remote_global, source: auto, slugs: [transferwise, wise]}
+  - {name: N26,           tier: remote_global, source: auto, slugs: [n26]}
+  - {name: Adyen,         tier: remote_global, source: auto, slugs: [adyen]}
+  - {name: Klarna,        tier: remote_global, source: auto, slugs: [klarna]}
+  - {name: Deliveroo,     tier: remote_global, source: auto, slugs: [deliveroo]}
+  - {name: Delivery Hero, tier: remote_global, source: auto, slugs: [DeliveryHero, deliveryhero]}
+  - {name: GetYourGuide,  tier: remote_global, source: auto, slugs: [getyourguide]}
+  - {name: Celonis,       tier: remote_global, source: auto, slugs: [celonis]}
+  - {name: SumUp,         tier: remote_global, source: auto, slugs: [sumup]}
+  - {name: HelloFresh,    tier: remote_global, source: auto, slugs: [hellofresh]}
+  - {name: Sanity,        tier: remote_global, source: auto, slugs: [sanity]}
+  - {name: Builder.io,    tier: remote_global, source: auto, slugs: [builderio, builder]}
+  - {name: Framer,        tier: remote_global, source: auto, slugs: [framer]}
+  - {name: Raycast,       tier: remote_global, source: auto, slugs: [raycast]}
+  - {name: Resend,        tier: remote_global, source: auto, slugs: [resend]}
+  - {name: Mintlify,      tier: remote_global, source: auto, slugs: [mintlify]}
+  - {name: Liveblocks,    tier: remote_global, source: auto, slugs: [liveblocks]}
+  - {name: Convex,        tier: remote_global, source: auto, slugs: [convex-dev, convex]}
+  - {name: Neon,          tier: remote_global, source: auto, slugs: [neon, neondatabase]}
+  - {name: Prisma,        tier: remote_global, source: auto, slugs: [prisma]}
+  - {name: PlanetScale,   tier: remote_global, source: auto, slugs: [planetscale]}
+  - {name: Cursor (Anysphere), tier: remote_global, source: auto, slugs: [anysphere, cursor]}
+  - {name: Perplexity,    tier: remote_global, source: auto, slugs: [perplexity, perplexity-ai]}
+  - {name: OpenAI,        tier: remote_global, source: auto, slugs: [openai]}
+  - {name: Dub,           tier: remote_global, source: auto, slugs: [dub]}
+  - {name: Warp,          tier: remote_global, source: auto, slugs: [warp]}
+  - {name: StackBlitz,    tier: remote_global, source: auto, slugs: [stackblitz]}
+  - {name: Instacart,     tier: remote_global, source: auto, slugs: [instacart]}
+  - {name: Lyft,          tier: remote_global, source: auto, slugs: [lyft]}
+  - {name: Affirm,        tier: remote_global, source: auto, slugs: [affirm]}
+  - {name: Roblox,        tier: remote_global, source: auto, slugs: [roblox]}
+
+  # ========== High-paying product companies in Bangalore with web/frontend teams ==========
+  - {name: Glean,         tier: mnc, source: auto, slugs: [gleanwork, glean]}
+  - {name: Harness,       tier: mnc, source: auto, slugs: [harnessinc, harness]}
+  - {name: Eightfold AI,  tier: mnc, source: auto, slugs: [eightfoldai, eightfold]}
+  - {name: Observe.AI,    tier: startup, source: auto, slugs: [observeai, observe-ai]}
+  - {name: Rocketlane,    tier: startup, source: auto, slugs: [rocketlane]}
+  - {name: SpotDraft,     tier: startup, source: auto, slugs: [spotdraft]}
+  - {name: Fyle,          tier: startup, source: auto, slugs: [fyle]}
+  - {name: Composio,      tier: startup, source: auto, slugs: [composio, composiohq]}
+  - {name: Pocket FM,     tier: india_big, source: auto, slugs: [pocketfm]}
+  - {name: Lenskart,      tier: india_big, source: auto, slugs: [lenskart]}
+  - {name: Jar,           tier: startup, source: auto, slugs: [jar, jarapp, changejar]}
+  - {name: Gupshup,       tier: india_big, source: auto, slugs: [gupshup]}
+  - {name: Simplismart,   tier: startup, source: auto, slugs: [simplismart]}
+  - {name: Scaler / InterviewBit, tier: startup, source: auto, slugs: [scaler, interviewbit]}
+  - {name: Coinswitch,    tier: india_big, source: auto, slugs: [coinswitch]}
+  - {name: Kuku FM,       tier: startup, source: auto, slugs: [kukufm, kuku]}
+
   # ============ Official career pages read with a real browser ===============
   # (these companies have no public job feed). `link` = regex for job URLs.
   - {name: JioStar (Disney+ Hotstar), tier: mnc, source: browser, url: 'https://jobs.lever.co/jiostar?location=Bengaluru', link: 'jobs\.lever\.co/jiostar/[0-9a-f-]{36}$'}

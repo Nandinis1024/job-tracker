@@ -66,9 +66,11 @@
       <option value="remote_global">Global remote</option>
     </select>
     <select id="loc">
-      <option value="">Bangalore + Remote</option>
+      <option value="">All locations</option>
       <option value="blr">Bangalore / India only</option>
       <option value="remote">Remote only</option>
+      <option value="abroad">Abroad only</option>
+      <option value="noabroad">Hide abroad</option>
     </select>
     <input type="search" id="q" placeholder="Search company, title, location…">
     <label class="tog"><input type="checkbox" id="onlyNew"> New only</label>
@@ -101,7 +103,10 @@ function filtered(){
     (st.showStretch || !j.stretch) &&
     (!st.cat || j.category === st.cat) &&
     (!st.tier || j.tier === st.tier) &&
-    (!st.loc || (st.loc === "remote" ? j.loc_kind.startsWith("Remote") : !j.loc_kind.startsWith("Remote"))) &&
+    (!st.loc || (st.loc === "remote" ? j.loc_kind.startsWith("Remote")
+               : st.loc === "abroad" ? j.loc_kind.startsWith("Abroad")
+               : st.loc === "noabroad" ? !j.loc_kind.startsWith("Abroad")
+               : !j.loc_kind.startsWith("Remote") && !j.loc_kind.startsWith("Abroad"))) &&
     (!st.onlyNew || j.is_new) && (!st.onlyEntry || j.entry) &&
     (!q || (j.company + " " + j.title + " " + j.location).toLowerCase().includes(q)));
 }
@@ -113,7 +118,7 @@ function row(j){
   return `<tr>
     <td class="co">${esc(j.company)}<span class="tier">${TIER[j.tier]||""}</span></td>
     <td>${j.is_new ? '<span class="new">NEW</span>' : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></td>
-    <td class="loc">${esc(j.location)}</td>
+    <td class="loc">${esc(j.location)}${j.loc_kind.startsWith("Abroad") ? ' <span class="tag check">'+esc(j.loc_kind)+'</span>' : ''}</td>
     <td>${fit}</td>
     <td class="date">${esc(date)}</td>
     <td class="hide-sm date">${esc(j.category === "Software Engineer (general)" ? "General" : j.category)}</td></tr>`;

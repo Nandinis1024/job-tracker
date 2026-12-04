@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml playwright
-      - run: python -m playwright install --with-deps chromium
+      - name: Browser fallback (only used if Chrome is missing)
+        run: timeout 300 python -m playwright install chromium || true
       - name: Fetch jobs
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}

@@ -571,12 +571,28 @@ def build_filters(cfg):
     f["loc_ok"] = rx(cfg["locations"]["keep"])
     f["remote_ok"] = rx(cfg["locations"]["remote_regions_ok"])
     f["remote_bad"] = rx(cfg["locations"]["remote_regions_exclude"])
+    f["india"] = rx(["india", "\\bIND\\b", "hyderabad", "pune", "chennai", "mumbai", "gurgaon", "gurugram", "noida", "delhi", "kolkata", "ahmedabad"])
     f["cats"] = [(name, rx(words)) for name, words in cfg["categories"]]
     f["general_ok"] = rx(cfg.get("general_must_match") or ["."])
     return f
 
 
 def location_ok(j, F, cfg):
+    ok, kind = _location_ok(j, F, cfg)
+    if ok:
+        return ok, kind
+    ab = cfg["locations"].get("abroad") or {}
+    loc = j["location"]
+    if ab.get("enabled") and loc.strip() and not F["india"].search(loc):
+        cats = ab.get("categories") or []
+        title = j["title"]
+        if not cats or any(r.search(title) for n, r in F["cats"] if n in cats):
+            remote = j["remote"] or "remote" in loc.lower()
+            return True, "Abroad remote (check eligibility)" if remote else "Abroad (check visa)"
+    return False, None
+
+
+def _location_ok(j, F, cfg):
     loc = j["location"]
     text = loc.lower()
     if F["loc_ok"].search(loc):

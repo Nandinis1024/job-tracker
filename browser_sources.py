@@ -66,7 +66,11 @@ def fetch_browser_companies(companies, make_job, prefilter, log=print):
         return jobs, health
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
+        args = ["--disable-blink-features=AutomationControlled"]
+        try:   # GitHub's Ubuntu runners already have Google Chrome installed
+            browser = p.chromium.launch(channel="chrome", args=args)
+        except Exception:
+            browser = p.chromium.launch(args=args)
         ctx = browser.new_context(
             user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                         "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),

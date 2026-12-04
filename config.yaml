@@ -177,6 +177,12 @@ locations:
   remote_regions_exclude: ['\bUS\b', 'USA', 'united states', 'canada', '\bUK\b', 'united kingdom', 'europe', '\bEU\b', 'germany', 'latam', 'brazil', 'mexico', 'americas', 'poland', 'spain', 'france', 'netherlands', 'australia', 'japan', 'singapore', 'philippines', 'AMER', 'north america', '\bNA\b', 'austria', 'ireland', 'portugal', 'sweden', 'italy', 'romania', 'israel', 'california', 'new york', 'texas', 'argentina', 'colombia', 'chile', 'south africa', 'nigeria', 'kenya', 'turkey', 'ukraine', 'czech', 'switzerland', 'denmark', 'finland', 'norway', 'belgium', 'korea', 'taiwan', 'vietnam', 'indonesia', 'malaysia', 'thailand', 'new zealand', 'pakistan', 'bangladesh', 'egypt', 'UAE', 'dubai', 'saudi']
   # Remote jobs whose location is only "Remote" (no country/city): keep, marked "check region"?
   keep_remote_unspecified: true
+  # Jobs outside India (on-site abroad, or remote limited to other countries).
+  # Only kept for the categories listed, to avoid a flood of foreign backend roles.
+  # Most need a work visa - the dashboard marks them "Abroad (check visa)".
+  abroad:
+    enabled: true
+    categories: [Frontend, Full-stack]
 
 max_age_days: 120         # drop postings older than this (when a date is known); live postings on official sites are usually still open
 new_badge_days: 2         # "NEW" badge for jobs first seen within this many days
