@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-05 09:07 UTC",
-  "count": 76,
-  "stretch": 47,
-  "new": 123,
-  "sources_ok": 157,
-  "sources_failed": 61
+  "updated": "2026-12-05 10:00 UTC",
+  "count": 94,
+  "stretch": 51,
+  "new": 145,
+  "sources_ok": 184,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -25,6 +25,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -46,6 +48,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-02"
@@ -67,6 +71,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-25"
@@ -88,6 +94,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-25"
@@ -109,6 +117,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-11"
@@ -130,6 +140,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-11"
@@ -151,6 +163,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-10"
@@ -172,6 +186,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-09"
@@ -193,6 +209,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-09"
@@ -214,6 +232,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-27"
@@ -235,6 +255,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-27"
@@ -256,9 +278,57 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-26"
+  },
+  {
+   "id": "AiPrise::ade1484a-8158-4a7f-8991-69ce294ca11d",
+   "company": "AiPrise",
+   "title": "Software Engineer II, Frontend (Bangalore, India)",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/aiprise/ade1484a-8158-4a7f-8991-69ce294ca11d",
+   "posted": "2026-10-14",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-10-14"
+  },
+  {
+   "id": "AiPrise::a7edc996-3407-4a1e-b80b-a62f5005a156",
+   "company": "AiPrise",
+   "title": "Software Engineer II, Full Stack (Frontend Focused) (Bangalore, India)",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/aiprise/a7edc996-3407-4a1e-b80b-a62f5005a156",
+   "posted": "2026-10-14",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "SDE-2 · 2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-10-14"
   },
   {
    "id": "Toast::8261282",
@@ -277,6 +347,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-14"
@@ -298,6 +370,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-08"
@@ -319,9 +393,34 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-01"
+  },
+  {
+   "id": "HighLevel::e5334935-0cf7-4c61-9a3e-77cf7eb1848f",
+   "company": "HighLevel",
+   "title": "Software Development Engineer II (Frontend) - Opportunities",
+   "location": "India (Remote)",
+   "url": "https://jobs.lever.co/gohighlevel/e5334935-0cf7-4c61-9a3e-77cf7eb1848f",
+   "posted": "2026-09-17",
+   "posted_label": null,
+   "remote": true,
+   "source": "Lever",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Remote (India OK)",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-09-17"
   },
   {
    "id": "Reddit::8147559",
@@ -340,6 +439,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-17"
@@ -361,6 +462,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-31"
@@ -382,6 +485,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-27"
@@ -403,9 +508,57 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
+   "company": "Entangl (YC)",
+   "title": "Full Stack Engineer",
+   "location": "Remote (from posting)",
+   "url": "https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-12-05"
+  },
+  {
+   "id": "Maintouch (YC)::https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
+   "company": "Maintouch (YC)",
+   "title": "Full-Stack Engineer (Remote)",
+   "location": "Remote (from posting)",
+   "url": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-12-05"
   },
   {
    "id": "Atlassian::25566",
@@ -424,6 +577,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -445,6 +600,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-02"
@@ -466,6 +623,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-01"
@@ -487,9 +646,57 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-01"
+  },
+  {
+   "id": "Bolna::f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
+   "company": "Bolna",
+   "title": "Product Engineer, Backend",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
+   "posted": "2026-11-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-27"
+  },
+  {
+   "id": "Bolna::dae9d4f0-fcef-478d-a774-86e80eb437ac",
+   "company": "Bolna",
+   "title": "Product Engineer, Voice AI",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac",
+   "posted": "2026-11-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-27"
   },
   {
    "id": "OpenAI::0d06daee-298b-4594-a67b-8955d07adb22",
@@ -508,6 +715,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-24"
@@ -529,9 +738,57 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-20"
+  },
+  {
+   "id": "Affirm::8197543003",
+   "company": "Affirm",
+   "title": "Software Engineer II, Full stack (Open Banking)",
+   "location": "Remote UK",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8197543003",
+   "posted": "2026-11-19",
+   "posted_label": null,
+   "remote": true,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-19"
+  },
+  {
+   "id": "Deliveroo::8286801",
+   "company": "Deliveroo",
+   "title": "Software Engineer II (Full-Stack) - Growth",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8286801",
+   "posted": "2026-11-18",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-18"
   },
   {
    "id": "OpenAI::7447dd43-9bf5-445f-bb8c-ba57756c8d04",
@@ -550,6 +807,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-17"
@@ -571,6 +830,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-13"
@@ -592,27 +853,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-05"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-05",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-05"
@@ -634,6 +876,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": true,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-05"
@@ -652,9 +896,11 @@
    "category": "Full-stack",
    "loc_kind": "Abroad remote (check eligibility)",
    "min_years": null,
-   "fit": "Check experience",
+   "fit": "SDE-2 · Check experience",
    "entry": false,
    "stretch": false,
+   "level2": true,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-03"
@@ -676,6 +922,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-27"
@@ -697,6 +945,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-23"
@@ -718,6 +968,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-16"
@@ -739,6 +991,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-15"
@@ -760,6 +1014,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-15"
@@ -781,6 +1037,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-08"
@@ -802,6 +1060,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-02"
@@ -823,6 +1083,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-28"
@@ -844,9 +1106,34 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-28"
+  },
+  {
+   "id": "HighLevel::254ef24c-ff4b-42c9-8b43-603e55e650a3",
+   "company": "HighLevel",
+   "title": "Software Development Engineer II (Fullstack) - Contacts",
+   "location": "India (Remote)",
+   "url": "https://jobs.lever.co/gohighlevel/254ef24c-ff4b-42c9-8b43-603e55e650a3",
+   "posted": "2026-09-16",
+   "posted_label": null,
+   "remote": true,
+   "source": "Lever",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 3,
+   "fit": "SDE-2 · 3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-09-16"
   },
   {
    "id": "OpenAI::4d1ede8c-3d4c-4503-8408-81e4b68c5c91",
@@ -865,6 +1152,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-03"
@@ -886,6 +1175,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-02"
@@ -907,6 +1198,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-01"
@@ -928,6 +1221,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-18"
@@ -949,6 +1244,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-17"
@@ -970,7 +1267,32 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Composio Labs::01e0e7ad-44a2-44e8-9340-64ca70eff491",
+   "company": "Composio Labs",
+   "title": "Fullstack Engineer, Product Team (New Grad)",
+   "location": "sf / USA",
+   "url": "https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491",
+   "posted": "2026-08-14",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-08-14"
   },
@@ -991,6 +1313,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1012,6 +1336,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1033,6 +1359,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1054,6 +1382,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-03"
@@ -1075,6 +1405,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-03"
@@ -1096,6 +1428,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-03"
@@ -1117,6 +1451,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-01"
@@ -1138,6 +1474,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-01"
@@ -1159,6 +1497,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-25"
@@ -1180,6 +1520,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-18"
@@ -1201,6 +1543,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-16"
@@ -1222,6 +1566,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-16"
@@ -1243,6 +1589,8 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-12"
@@ -1264,6 +1612,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-12"
@@ -1285,9 +1635,34 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-28"
+  },
+  {
+   "id": "Smallest.ai::f0879803-4119-4278-bcfc-4f0b25df943b",
+   "company": "Smallest.ai",
+   "title": "Software Engineer - Systems and Reliablity",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b",
+   "posted": "2026-10-22",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-10-22"
   },
   {
    "id": "Supabase::7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
@@ -1306,6 +1681,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-21"
@@ -1327,9 +1704,34 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-06"
+  },
+  {
+   "id": "Fampay::9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
+   "company": "Fampay",
+   "title": "SDE 2 Infra",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
+   "posted": "2026-10-01",
+   "posted_label": null,
+   "remote": false,
+   "source": "Lever",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-10-01"
   },
   {
    "id": "Bosch::744000152327948",
@@ -1348,6 +1750,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-29"
@@ -1369,6 +1773,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-18"
@@ -1390,7 +1796,32 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-09-17"
+  },
+  {
+   "id": "HighLevel::92002249-671d-4d08-96b0-e87c1d6082cb",
+   "company": "HighLevel",
+   "title": "Software Development Engineer II - CRM",
+   "location": "India (Remote)",
+   "url": "https://jobs.lever.co/gohighlevel/92002249-671d-4d08-96b0-e87c1d6082cb",
+   "posted": "2026-09-17",
+   "posted_label": null,
+   "remote": true,
+   "source": "Lever",
+   "tier": "remote_global",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 2,
+   "fit": "SDE-2 · 2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-09-17"
   },
@@ -1411,6 +1842,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-11"
@@ -1432,6 +1865,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-11"
@@ -1453,7 +1888,32 @@
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-08-24"
+  },
+  {
+   "id": "AiPrise::02112df8-70fa-4133-a860-151b5f585ed9",
+   "company": "AiPrise",
+   "title": "Software Engineer II (Bangalore, India)",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/aiprise/02112df8-70fa-4133-a860-151b5f585ed9",
+   "posted": "2026-08-24",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "SDE-2 · 2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-08-24"
   },
@@ -1474,6 +1934,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1495,9 +1957,103 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-03"
+  },
+  {
+   "id": "Lyzr::e0a202b1-4845-4bcc-8738-b9123fdd7641",
+   "company": "Lyzr",
+   "title": "Core Platform Engineer – Platform – India",
+   "location": "India (Remote)",
+   "url": "https://jobs.ashbyhq.com/lyzr/e0a202b1-4845-4bcc-8738-b9123fdd7641",
+   "posted": "2026-11-25",
+   "posted_label": null,
+   "remote": true,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Backend",
+   "loc_kind": "Remote (India OK)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-25"
+  },
+  {
+   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
+   "company": "HP",
+   "title": "Backend Developer ( Go Lang)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
+   "posted": "2026-11-05",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-11-05"
+  },
+  {
+   "id": "Sarvam AI::fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+   "company": "Sarvam AI",
+   "title": "SDE2 - API Platform",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+   "posted": "2026-10-29",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-10-29"
+  },
+  {
+   "id": "Supabase::950e8ffc-79a5-4626-b1dd-115fcbcddad0",
+   "company": "Supabase",
+   "title": "Data API Engineer",
+   "location": "Remote, Global",
+   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
+   "posted": "2026-10-24",
+   "posted_label": null,
+   "remote": true,
+   "source": "Ashby",
+   "tier": "remote_global",
+   "category": "Backend",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 3,
+   "fit": "3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-10-24"
   },
   {
    "id": "Supabase::b65287c7-2071-4bc6-8717-58c090e2a372",
@@ -1516,6 +2072,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-16"
@@ -1537,6 +2095,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-13"
@@ -1558,6 +2118,8 @@
    "fit": "2+ yrs",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-09"
@@ -1579,6 +2141,8 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-02"
@@ -1600,9 +2164,80 @@
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-01"
+  },
+  {
+   "id": "Brex::8939938002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-12"
+  },
+  {
+   "id": "Brex::8939939002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-12"
+  },
+  {
+   "id": "Brex::8928935002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-11-12"
   },
   {
    "id": "Snowflake::b3fab313-f31f-44b6-8c32-222084f93259",
@@ -1621,6 +2256,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-29"
@@ -1642,6 +2279,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-11"
@@ -1663,6 +2302,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-10"
@@ -1684,6 +2325,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-09"
@@ -1705,9 +2348,34 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-23"
+  },
+  {
+   "id": "Celonis::7885808003",
+   "company": "Celonis",
+   "title": "Full stack AI Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003",
+   "posted": "2026-08-18",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": 4,
+   "fit": "4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-08-18"
   },
   {
    "id": "Amazon::10621187",
@@ -1726,6 +2394,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1747,6 +2417,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -1768,6 +2440,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-02"
@@ -1789,9 +2463,34 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-02"
+  },
+  {
+   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru / India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 10 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -1810,6 +2509,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-24"
@@ -1831,6 +2532,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-23"
@@ -1852,6 +2555,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-18"
@@ -1873,6 +2578,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-16"
@@ -1894,6 +2601,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-13"
@@ -1915,6 +2624,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-13"
@@ -1936,6 +2647,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-10"
@@ -1957,6 +2670,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-03"
@@ -1978,6 +2693,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-03"
@@ -1999,6 +2716,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-28"
@@ -2020,6 +2739,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-27"
@@ -2041,6 +2762,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-26"
@@ -2062,6 +2785,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-26"
@@ -2083,6 +2808,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-26"
@@ -2104,6 +2831,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-23"
@@ -2125,6 +2854,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-23"
@@ -2146,6 +2877,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-14"
@@ -2167,6 +2900,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-12"
@@ -2188,6 +2923,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-10"
@@ -2209,6 +2946,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-07"
@@ -2230,6 +2969,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-07"
@@ -2251,6 +2992,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-07"
@@ -2272,6 +3015,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-07"
@@ -2293,6 +3038,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-07"
@@ -2314,6 +3061,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-06"
@@ -2335,6 +3084,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-10-02"
@@ -2356,6 +3107,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-30"
@@ -2377,6 +3130,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-28"
@@ -2398,6 +3153,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-24"
@@ -2419,6 +3176,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-23"
@@ -2440,6 +3199,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-18"
@@ -2461,6 +3222,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-09-06"
@@ -2482,6 +3245,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-24"
@@ -2503,6 +3268,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-08-14"
@@ -2524,6 +3291,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
@@ -2545,6 +3314,8 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-18"
@@ -2566,30 +3337,11 @@
    "fit": "3+ yrs (stretch)",
    "entry": false,
    "stretch": true,
+   "level2": false,
+   "founding": false,
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-18"
-  },
-  {
-   "id": "Supabase::950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "company": "Supabase",
-   "title": "Data API Engineer",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "posted": "2026-10-24",
-   "posted_label": null,
-   "remote": true,
-   "source": "Ashby",
-   "tier": "remote_global",
-   "category": "Backend",
-   "loc_kind": "Remote (India OK)",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-10-24"
   }
  ],
  "health": [
@@ -2606,9 +3358,39 @@
    "jobs": 0
   },
   {
+   "company": "Ather Energy",
+   "ok": false,
+   "info": "no board found for slugs ['atherenergy', 'ather']",
+   "jobs": 0
+  },
+  {
+   "company": "Atomicwork",
+   "ok": false,
+   "info": "no board found for slugs ['atomicwork']",
+   "jobs": 0
+  },
+  {
    "company": "Automattic",
    "ok": false,
    "info": "no board found for slugs ['automattic']",
+   "jobs": 0
+  },
+  {
+   "company": "BigBasket",
+   "ok": false,
+   "info": "no board found for slugs ['bigbasket']",
+   "jobs": 0
+  },
+  {
+   "company": "Bitespeed",
+   "ok": false,
+   "info": "no board found for slugs ['bitespeed']",
+   "jobs": 0
+  },
+  {
+   "company": "Blinkit",
+   "ok": false,
+   "info": "no board found for slugs ['blinkit']",
    "jobs": 0
   },
   {
@@ -2630,6 +3412,12 @@
    "jobs": 0
   },
   {
+   "company": "CarDekho",
+   "ok": false,
+   "info": "no board found for slugs ['cardekho', 'girnarsoft']",
+   "jobs": 0
+  },
+  {
    "company": "Chargebee",
    "ok": false,
    "info": "no board found for slugs ['chargebee']",
@@ -2639,6 +3427,18 @@
    "company": "Cisco",
    "ok": false,
    "info": "RuntimeError: no job links found on page (site layout may have changed)",
+   "jobs": 0
+  },
+  {
+   "company": "CityMall",
+   "ok": false,
+   "info": "no board found for slugs ['citymall']",
+   "jobs": 0
+  },
+  {
+   "company": "Classplus",
+   "ok": false,
+   "info": "no board found for slugs ['classplus']",
    "jobs": 0
   },
   {
@@ -2660,6 +3460,24 @@
    "jobs": 0
   },
   {
+   "company": "Country Delight",
+   "ok": false,
+   "info": "no board found for slugs ['countrydelight']",
+   "jobs": 0
+  },
+  {
+   "company": "Credgenics",
+   "ok": false,
+   "info": "no board found for slugs ['credgenics']",
+   "jobs": 0
+  },
+  {
+   "company": "Cult.fit",
+   "ok": false,
+   "info": "no board found for slugs ['curefit', 'cultfit']",
+   "jobs": 0
+  },
+  {
    "company": "Cursor (Anysphere)",
    "ok": false,
    "info": "no board found for slugs ['anysphere', 'cursor']",
@@ -2672,15 +3490,39 @@
    "jobs": 0
   },
   {
+   "company": "DealShare",
+   "ok": false,
+   "info": "no board found for slugs ['dealshare']",
+   "jobs": 0
+  },
+  {
+   "company": "Decentro",
+   "ok": false,
+   "info": "no board found for slugs ['decentro']",
+   "jobs": 0
+  },
+  {
    "company": "Deel",
    "ok": false,
    "info": "no board found for slugs ['deel']",
    "jobs": 0
   },
   {
+   "company": "Delhivery",
+   "ok": false,
+   "info": "no board found for slugs ['delhivery']",
+   "jobs": 0
+  },
+  {
    "company": "Delivery Hero",
    "ok": false,
    "info": "no board found for slugs ['DeliveryHero', 'deliveryhero']",
+   "jobs": 0
+  },
+  {
+   "company": "Dhan",
+   "ok": false,
+   "info": "no board found for slugs ['dhan', 'raisesecurities']",
    "jobs": 0
   },
   {
@@ -2708,9 +3550,45 @@
    "jobs": 0
   },
   {
+   "company": "Eka Care",
+   "ok": false,
+   "info": "no board found for slugs ['ekacare', 'eka']",
+   "jobs": 0
+  },
+  {
+   "company": "Emergent",
+   "ok": false,
+   "info": "no board found for slugs ['emergent', 'emergentlabs']",
+   "jobs": 0
+  },
+  {
+   "company": "Eruditus",
+   "ok": false,
+   "info": "no board found for slugs ['eruditus']",
+   "jobs": 0
+  },
+  {
+   "company": "Exotel",
+   "ok": false,
+   "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Fello",
+   "ok": false,
+   "info": "no board found for slugs ['fello']",
+   "jobs": 0
+  },
+  {
    "company": "Flipkart",
    "ok": false,
    "info": "RuntimeError: no job links found on page (site layout may have changed)",
+   "jobs": 0
+  },
+  {
+   "company": "Floworks",
+   "ok": false,
+   "info": "no board found for slugs ['floworks']",
    "jobs": 0
   },
   {
@@ -2723,6 +3601,18 @@
    "company": "Fyle",
    "ok": false,
    "info": "no board found for slugs ['fyle']",
+   "jobs": 0
+  },
+  {
+   "company": "Gan.ai",
+   "ok": false,
+   "info": "no board found for slugs ['ganai', 'gan']",
+   "jobs": 0
+  },
+  {
+   "company": "GoKwik",
+   "ok": false,
+   "info": "no board found for slugs ['gokwik']",
    "jobs": 0
   },
   {
@@ -2744,9 +3634,9 @@
    "jobs": 0
   },
   {
-   "company": "HP",
+   "company": "Haptik",
    "ok": false,
-   "info": "HTTP 502 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "info": "no board found for slugs ['haptik']",
    "jobs": 0
   },
   {
@@ -2762,9 +3652,57 @@
    "jobs": 0
   },
   {
+   "company": "HealthifyMe",
+   "ok": false,
+   "info": "no board found for slugs ['healthifyme', 'healthify']",
+   "jobs": 0
+  },
+  {
+   "company": "HomeLane",
+   "ok": false,
+   "info": "no board found for slugs ['homelane']",
+   "jobs": 0
+  },
+  {
+   "company": "HyperVerge",
+   "ok": false,
+   "info": "no board found for slugs ['hyperverge']",
+   "jobs": 0
+  },
+  {
+   "company": "Hyperline",
+   "ok": false,
+   "info": "no board found for slugs ['hyperline']",
+   "jobs": 0
+  },
+  {
+   "company": "IDfy",
+   "ok": false,
+   "info": "no board found for slugs ['idfy']",
+   "jobs": 0
+  },
+  {
+   "company": "INDmoney",
+   "ok": false,
+   "info": "no board found for slugs ['indmoney']",
+   "jobs": 0
+  },
+  {
+   "company": "InVideo",
+   "ok": false,
+   "info": "no board found for slugs ['invideo']",
+   "jobs": 0
+  },
+  {
    "company": "Innovaccer",
    "ok": false,
    "info": "no board found for slugs ['innovaccer']",
+   "jobs": 0
+  },
+  {
+   "company": "Jumbotail",
+   "ok": false,
+   "info": "no board found for slugs ['jumbotail']",
    "jobs": 0
   },
   {
@@ -2780,6 +3718,18 @@
    "jobs": 0
   },
   {
+   "company": "Juspay Hyperswitch",
+   "ok": false,
+   "info": "no board found for slugs ['hyperswitch']",
+   "jobs": 0
+  },
+  {
+   "company": "Kapture CX",
+   "ok": false,
+   "info": "no board found for slugs ['kapture', 'kapturecx']",
+   "jobs": 0
+  },
+  {
    "company": "Khatabook",
    "ok": false,
    "info": "no board found for slugs ['khatabook']",
@@ -2792,6 +3742,12 @@
    "jobs": 0
   },
   {
+   "company": "KreditBee",
+   "ok": false,
+   "info": "no board found for slugs ['kreditbee']",
+   "jobs": 0
+  },
+  {
    "company": "Kuku FM",
    "ok": false,
    "info": "no board found for slugs ['kukufm', 'kuku']",
@@ -2801,6 +3757,12 @@
    "company": "LeadSquared",
    "ok": false,
    "info": "no board found for slugs ['leadsquared']",
+   "jobs": 0
+  },
+  {
+   "company": "Leena AI",
+   "ok": false,
+   "info": "no board found for slugs ['leenaai', 'leena']",
    "jobs": 0
   },
   {
@@ -2822,9 +3784,63 @@
    "jobs": 0
   },
   {
+   "company": "Livspace",
+   "ok": false,
+   "info": "no board found for slugs ['livspace']",
+   "jobs": 0
+  },
+  {
+   "company": "M2P Fintech",
+   "ok": false,
+   "info": "no board found for slugs ['m2p', 'm2pfintech']",
+   "jobs": 0
+  },
+  {
+   "company": "Mamaearth / Honasa",
+   "ok": false,
+   "info": "no board found for slugs ['honasa', 'mamaearth']",
+   "jobs": 0
+  },
+  {
+   "company": "Masai School",
+   "ok": false,
+   "info": "no board found for slugs ['masai', 'masaischool']",
+   "jobs": 0
+  },
+  {
+   "company": "Maxim AI",
+   "ok": false,
+   "info": "no board found for slugs ['maxim', 'getmaxim']",
+   "jobs": 0
+  },
+  {
+   "company": "Mem0",
+   "ok": false,
+   "info": "no board found for slugs ['mem0', 'embedchain']",
+   "jobs": 0
+  },
+  {
+   "company": "Middleware",
+   "ok": false,
+   "info": "no board found for slugs ['middleware', 'middlewareio']",
+   "jobs": 0
+  },
+  {
    "company": "MoEngage",
    "ok": false,
    "info": "no board found for slugs ['moengage']",
+   "jobs": 0
+  },
+  {
+   "company": "Mokobara",
+   "ok": false,
+   "info": "no board found for slugs ['mokobara']",
+   "jobs": 0
+  },
+  {
+   "company": "Neodocs",
+   "ok": false,
+   "info": "no board found for slugs ['neodocs']",
    "jobs": 0
   },
   {
@@ -2834,15 +3850,99 @@
    "jobs": 0
   },
   {
+   "company": "Nykaa",
+   "ok": false,
+   "info": "no board found for slugs ['nykaa']",
+   "jobs": 0
+  },
+  {
+   "company": "Ola / Krutrim",
+   "ok": false,
+   "info": "no board found for slugs ['olakrutrim', 'krutrim', 'ola']",
+   "jobs": 0
+  },
+  {
+   "company": "OneCard",
+   "ok": false,
+   "info": "no board found for slugs ['onecard', 'fplt']",
+   "jobs": 0
+  },
+  {
+   "company": "Onsurity",
+   "ok": false,
+   "info": "no board found for slugs ['onsurity']",
+   "jobs": 0
+  },
+  {
+   "company": "Open Financial",
+   "ok": false,
+   "info": "no board found for slugs ['open', 'openfinancial', 'bankopen']",
+   "jobs": 0
+  },
+  {
+   "company": "Park+",
+   "ok": false,
+   "info": "no board found for slugs ['parkplus', 'park']",
+   "jobs": 0
+  },
+  {
+   "company": "Pepper Content",
+   "ok": false,
+   "info": "no board found for slugs ['peppercontent', 'pepper']",
+   "jobs": 0
+  },
+  {
+   "company": "Peppo",
+   "ok": false,
+   "info": "no board found for slugs ['peppo']",
+   "jobs": 0
+  },
+  {
+   "company": "Perfios",
+   "ok": false,
+   "info": "no board found for slugs ['perfios']",
+   "jobs": 0
+  },
+  {
+   "company": "Physics Wallah",
+   "ok": false,
+   "info": "no board found for slugs ['physicswallah', 'pw']",
+   "jobs": 0
+  },
+  {
+   "company": "Pixis",
+   "ok": false,
+   "info": "no board found for slugs ['pixis']",
+   "jobs": 0
+  },
+  {
    "company": "Plum",
    "ok": false,
    "info": "no board found for slugs ['plum', 'plumhq']",
    "jobs": 0
   },
   {
+   "company": "Portkey",
+   "ok": false,
+   "info": "no board found for slugs ['portkey', 'portkeyai']",
+   "jobs": 0
+  },
+  {
+   "company": "Practo",
+   "ok": false,
+   "info": "no board found for slugs ['practo']",
+   "jobs": 0
+  },
+  {
    "company": "Prisma",
    "ok": false,
    "info": "no board found for slugs ['prisma']",
+   "jobs": 0
+  },
+  {
+   "company": "Qure.ai",
+   "ok": false,
+   "info": "no board found for slugs ['qureai', 'qure']",
    "jobs": 0
   },
   {
@@ -2858,6 +3958,24 @@
    "jobs": 0
   },
   {
+   "company": "Reo.dev",
+   "ok": false,
+   "info": "no board found for slugs ['reodev', 'reo']",
+   "jobs": 0
+  },
+  {
+   "company": "Rephrase.ai",
+   "ok": false,
+   "info": "no board found for slugs ['rephrase']",
+   "jobs": 0
+  },
+  {
+   "company": "Requestly",
+   "ok": false,
+   "info": "no board found for slugs ['requestly']",
+   "jobs": 0
+  },
+  {
    "company": "Retool",
    "ok": false,
    "info": "no board found for slugs ['retool']",
@@ -2870,9 +3988,39 @@
    "jobs": 0
   },
   {
+   "company": "Rippling India",
+   "ok": false,
+   "info": "no board found for slugs ['rippling']",
+   "jobs": 0
+  },
+  {
    "company": "Rocketlane",
    "ok": false,
    "info": "no board found for slugs ['rocketlane']",
+   "jobs": 0
+  },
+  {
+   "company": "Rupeek",
+   "ok": false,
+   "info": "no board found for slugs ['rupeek']",
+   "jobs": 0
+  },
+  {
+   "company": "Scapia",
+   "ok": false,
+   "info": "no board found for slugs ['scapia']",
+   "jobs": 0
+  },
+  {
+   "company": "Scrut Automation",
+   "ok": false,
+   "info": "no board found for slugs ['scrut', 'scrutautomation']",
+   "jobs": 0
+  },
+  {
+   "company": "Seekho",
+   "ok": false,
+   "info": "no board found for slugs ['seekho']",
    "jobs": 0
   },
   {
@@ -2882,15 +4030,39 @@
    "jobs": 0
   },
   {
+   "company": "Shadowfax",
+   "ok": false,
+   "info": "no board found for slugs ['shadowfax']",
+   "jobs": 0
+  },
+  {
    "company": "ShareChat",
    "ok": false,
    "info": "no board found for slugs ['sharechat', 'mohalla']",
    "jobs": 0
   },
   {
+   "company": "Shiprocket",
+   "ok": false,
+   "info": "no board found for slugs ['shiprocket']",
+   "jobs": 0
+  },
+  {
    "company": "Shopify",
    "ok": false,
    "info": "no board found for slugs ['shopify']",
+   "jobs": 0
+  },
+  {
+   "company": "Signzy",
+   "ok": false,
+   "info": "no board found for slugs ['signzy']",
+   "jobs": 0
+  },
+  {
+   "company": "Simpl",
+   "ok": false,
+   "info": "no board found for slugs ['simpl', 'getsimpl']",
    "jobs": 0
   },
   {
@@ -2912,15 +4084,51 @@
    "jobs": 0
   },
   {
+   "company": "Spendflo",
+   "ok": false,
+   "info": "no board found for slugs ['spendflo']",
+   "jobs": 0
+  },
+  {
    "company": "Spinny",
    "ok": false,
    "info": "no board found for slugs ['spinny']",
    "jobs": 0
   },
   {
-   "company": "State Street",
+   "company": "Sprinto",
    "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+   "info": "no board found for slugs ['sprinto']",
+   "jobs": 0
+  },
+  {
+   "company": "Spry",
+   "ok": false,
+   "info": "no board found for slugs ['spry', 'sprytherapy']",
+   "jobs": 0
+  },
+  {
+   "company": "Stable Money",
+   "ok": false,
+   "info": "no board found for slugs ['stablemoney']",
+   "jobs": 0
+  },
+  {
+   "company": "Sugar Cosmetics",
+   "ok": false,
+   "info": "no board found for slugs ['sugarcosmetics']",
+   "jobs": 0
+  },
+  {
+   "company": "Superjoin",
+   "ok": false,
+   "info": "no board found for slugs ['superjoin']",
+   "jobs": 0
+  },
+  {
+   "company": "Supermemory",
+   "ok": false,
+   "info": "no board found for slugs ['supermemory']",
    "jobs": 0
   },
   {
@@ -2930,9 +4138,57 @@
    "jobs": 0
   },
   {
+   "company": "Teachmint",
+   "ok": false,
+   "info": "no board found for slugs ['teachmint']",
+   "jobs": 0
+  },
+  {
+   "company": "Testbook",
+   "ok": false,
+   "info": "no board found for slugs ['testbook']",
+   "jobs": 0
+  },
+  {
+   "company": "Toddle",
+   "ok": false,
+   "info": "no board found for slugs ['toddle', 'toddleapp']",
+   "jobs": 0
+  },
+  {
+   "company": "ToolJet",
+   "ok": false,
+   "info": "no board found for slugs ['tooljet']",
+   "jobs": 0
+  },
+  {
+   "company": "Tracxn",
+   "ok": false,
+   "info": "no board found for slugs ['tracxn']",
+   "jobs": 0
+  },
+  {
    "company": "Udaan",
    "ok": false,
    "info": "no board found for slugs ['udaan']",
+   "jobs": 0
+  },
+  {
+   "company": "Ultrahuman",
+   "ok": false,
+   "info": "no board found for slugs ['ultrahuman']",
+   "jobs": 0
+  },
+  {
+   "company": "Uni Cards",
+   "ok": false,
+   "info": "no board found for slugs ['uni', 'unicards']",
+   "jobs": 0
+  },
+  {
+   "company": "Unify Apps",
+   "ok": false,
+   "info": "no board found for slugs ['unifyapps']",
    "jobs": 0
   },
   {
@@ -2942,9 +4198,27 @@
    "jobs": 0
   },
   {
+   "company": "Unstop",
+   "ok": false,
+   "info": "no board found for slugs ['unstop']",
+   "jobs": 0
+  },
+  {
+   "company": "Uplers",
+   "ok": false,
+   "info": "no board found for slugs ['uplers']",
+   "jobs": 0
+  },
+  {
    "company": "Urban Company",
    "ok": false,
    "info": "no board found for slugs ['urbancompany']",
+   "jobs": 0
+  },
+  {
+   "company": "Vahan",
+   "ok": false,
+   "info": "no board found for slugs ['vahan']",
    "jobs": 0
   },
   {
@@ -2954,10 +4228,64 @@
    "jobs": 0
   },
   {
+   "company": "Wint Wealth",
+   "ok": false,
+   "info": "no board found for slugs ['wintwealth', 'wint']",
+   "jobs": 0
+  },
+  {
    "company": "WisdomAI",
    "ok": false,
    "info": "no board found for slugs ['wisdomai']",
    "jobs": 0
+  },
+  {
+   "company": "Yellow.ai",
+   "ok": false,
+   "info": "no board found for slugs ['yellowai', 'yellow']",
+   "jobs": 0
+  },
+  {
+   "company": "Yulu",
+   "ok": false,
+   "info": "no board found for slugs ['yulu']",
+   "jobs": 0
+  },
+  {
+   "company": "Zenduty",
+   "ok": false,
+   "info": "no board found for slugs ['zenduty']",
+   "jobs": 0
+  },
+  {
+   "company": "Zipy",
+   "ok": false,
+   "info": "no board found for slugs ['zipy']",
+   "jobs": 0
+  },
+  {
+   "company": "Zluri",
+   "ok": false,
+   "info": "no board found for slugs ['zluri']",
+   "jobs": 0
+  },
+  {
+   "company": "Zolve",
+   "ok": false,
+   "info": "no board found for slugs ['zolve']",
+   "jobs": 0
+  },
+  {
+   "company": "boAt",
+   "ok": false,
+   "info": "no board found for slugs ['boat', 'imaginemarketing']",
+   "jobs": 0
+  },
+  {
+   "company": "100ms",
+   "ok": true,
+   "info": "lever:100ms",
+   "jobs": 1
   },
   {
    "company": "Adobe",
@@ -2975,13 +4303,13 @@
    "company": "Affirm",
    "ok": true,
    "info": "greenhouse:affirm",
-   "jobs": 4
+   "jobs": 18
   },
   {
    "company": "AiPrise",
    "ok": true,
    "info": "ashby",
-   "jobs": 3
+   "jobs": 6
   },
   {
    "company": "Airbnb",
@@ -3050,6 +4378,12 @@
    "jobs": 1
   },
   {
+   "company": "Atlys",
+   "ok": true,
+   "info": "ashby:atlys",
+   "jobs": 0
+  },
+  {
    "company": "Autodesk",
    "ok": true,
    "info": "workday",
@@ -3060,6 +4394,12 @@
    "ok": true,
    "info": "workday",
    "jobs": 0
+  },
+  {
+   "company": "Bolna",
+   "ok": true,
+   "info": "ashby:bolna",
+   "jobs": 2
   },
   {
    "company": "Booking.com",
@@ -3077,7 +4417,7 @@
    "company": "Brex",
    "ok": true,
    "info": "greenhouse:brex",
-   "jobs": 0
+   "jobs": 3
   },
   {
    "company": "Broadcom",
@@ -3140,6 +4480,12 @@
    "jobs": 1
   },
   {
+   "company": "Composio Labs",
+   "ok": true,
+   "info": "ashby:composio",
+   "jobs": 1
+  },
+  {
    "company": "Contentful",
    "ok": true,
    "info": "greenhouse:contentful",
@@ -3173,7 +4519,7 @@
    "company": "Deliveroo",
    "ok": true,
    "info": "greenhouse:deliveroo",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "DevRev",
@@ -3191,6 +4537,12 @@
    "company": "Disney",
    "ok": true,
    "info": "workday",
+   "jobs": 0
+  },
+  {
+   "company": "Dodo Payments",
+   "ok": true,
+   "info": "ashby:dodo",
    "jobs": 0
   },
   {
@@ -3224,9 +4576,21 @@
    "jobs": 1
   },
   {
+   "company": "Even Healthcare",
+   "ok": true,
+   "info": "ashby:even",
+   "jobs": 0
+  },
+  {
    "company": "Expedia Group",
    "ok": true,
    "info": "browser",
+   "jobs": 1
+  },
+  {
+   "company": "Fampay",
+   "ok": true,
+   "info": "lever:fampay",
    "jobs": 1
   },
   {
@@ -3263,6 +4627,12 @@
    "company": "GetYourGuide",
    "ok": true,
    "info": "ashby:getyourguide",
+   "jobs": 0
+  },
+  {
+   "company": "Giga ML",
+   "ok": true,
+   "info": "ashby:gigaml",
    "jobs": 0
   },
   {
@@ -3308,6 +4678,18 @@
    "jobs": 0
   },
   {
+   "company": "Gushwork",
+   "ok": true,
+   "info": "lever:gushwork",
+   "jobs": 0
+  },
+  {
+   "company": "HP",
+   "ok": true,
+   "info": "workday",
+   "jobs": 6
+  },
+  {
    "company": "Harness",
    "ok": true,
    "info": "greenhouse:harnessinc",
@@ -3323,19 +4705,19 @@
    "company": "Hevo Data",
    "ok": true,
    "info": "lever:hevodata",
-   "jobs": 3
+   "jobs": 4
   },
   {
    "company": "HighLevel",
    "ok": true,
    "info": "lever",
-   "jobs": 1
+   "jobs": 4
   },
   {
    "company": "InMobi / Glance",
    "ok": true,
    "info": "greenhouse:inmobi",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Instacart",
@@ -3374,6 +4756,18 @@
    "jobs": 0
   },
   {
+   "company": "Kiwi",
+   "ok": true,
+   "info": "ashby:kiwi",
+   "jobs": 0
+  },
+  {
+   "company": "Leap Scholar",
+   "ok": true,
+   "info": "ashby:leap",
+   "jobs": 0
+  },
+  {
    "company": "Linear",
    "ok": true,
    "info": "ashby:linear",
@@ -3390,6 +4784,12 @@
    "ok": true,
    "info": "greenhouse:lyft",
    "jobs": 0
+  },
+  {
+   "company": "Lyzr",
+   "ok": true,
+   "info": "ashby:lyzr",
+   "jobs": 1
   },
   {
    "company": "Mastercard",
@@ -3512,10 +4912,28 @@
    "jobs": 0
   },
   {
+   "company": "Newton School",
+   "ok": true,
+   "info": "smartrecruiters:newtonschool",
+   "jobs": 0
+  },
+  {
+   "company": "NoBroker",
+   "ok": true,
+   "info": "smartrecruiters:nobroker",
+   "jobs": 0
+  },
+  {
    "company": "Notion",
    "ok": true,
    "info": "ashby:notion",
    "jobs": 1
+  },
+  {
+   "company": "Nurix AI",
+   "ok": true,
+   "info": "greenhouse:nurix",
+   "jobs": 0
   },
   {
    "company": "Observe.AI",
@@ -3587,6 +5005,12 @@
    "company": "Pocket FM",
    "ok": true,
    "info": "lever:pocketfm",
+   "jobs": 0
+  },
+  {
+   "company": "Porter",
+   "ok": true,
+   "info": "greenhouse:porter",
    "jobs": 0
   },
   {
@@ -3662,6 +5086,12 @@
    "jobs": 0
   },
   {
+   "company": "STAGE",
+   "ok": true,
+   "info": "greenhouse:stage",
+   "jobs": 0
+  },
+  {
    "company": "Salesforce",
    "ok": true,
    "info": "workday",
@@ -3683,7 +5113,7 @@
    "company": "Sarvam AI",
    "ok": true,
    "info": "ashby:sarvam",
-   "jobs": 3
+   "jobs": 4
   },
   {
    "company": "Scaler / InterviewBit",
@@ -3704,10 +5134,22 @@
    "jobs": 0
   },
   {
+   "company": "SigNoz",
+   "ok": true,
+   "info": "ashby:signoz",
+   "jobs": 2
+  },
+  {
    "company": "Slice",
    "ok": true,
    "info": "greenhouse:slice",
    "jobs": 0
+  },
+  {
+   "company": "Smallest.ai",
+   "ok": true,
+   "info": "ashby:smallest",
+   "jobs": 1
   },
   {
    "company": "Snowflake",
@@ -3737,6 +5179,12 @@
    "company": "StackBlitz",
    "ok": true,
    "info": "greenhouse:stackblitz",
+   "jobs": 0
+  },
+  {
+   "company": "State Street",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
@@ -3794,6 +5242,12 @@
    "jobs": 0
   },
   {
+   "company": "Truefoundry",
+   "ok": true,
+   "info": "greenhouse:truefoundry",
+   "jobs": 0
+  },
+  {
    "company": "Twilio",
    "ok": true,
    "info": "greenhouse",
@@ -3810,6 +5264,18 @@
    "ok": true,
    "info": "smartrecruiters:unacademy",
    "jobs": 1
+  },
+  {
+   "company": "Upstox",
+   "ok": true,
+   "info": "smartrecruiters:upstox",
+   "jobs": 0
+  },
+  {
+   "company": "Vapi",
+   "ok": true,
+   "info": "ashby:vapi",
+   "jobs": 0
   },
   {
    "company": "Vercel",
@@ -3869,6 +5335,24 @@
    "company": "Writesonic",
    "ok": true,
    "info": "workable:writesonic",
+   "jobs": 0
+  },
+  {
+   "company": "YC startups (India)",
+   "ok": true,
+   "info": "browser",
+   "jobs": 4
+  },
+  {
+   "company": "YC startups (remote)",
+   "ok": true,
+   "info": "browser",
+   "jobs": 9
+  },
+  {
+   "company": "Zania",
+   "ok": true,
+   "info": "ashby:zania",
    "jobs": 0
   },
   {

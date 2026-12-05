@@ -382,5 +382,97 @@
  "Jar": [
   "bamboohr",
   "jar"
+ ],
+ "Lyzr": [
+  "ashby",
+  "lyzr"
+ ],
+ "Bolna": [
+  "ashby",
+  "bolna"
+ ],
+ "Giga ML": [
+  "ashby",
+  "gigaml"
+ ],
+ "Nurix AI": [
+  "greenhouse",
+  "nurix"
+ ],
+ "SigNoz": [
+  "ashby",
+  "signoz"
+ ],
+ "100ms": [
+  "lever",
+  "100ms"
+ ],
+ "Smallest.ai": [
+  "ashby",
+  "smallest"
+ ],
+ "STAGE": [
+  "greenhouse",
+  "stage"
+ ],
+ "Fampay": [
+  "lever",
+  "fampay"
+ ],
+ "Kiwi": [
+  "ashby",
+  "kiwi"
+ ],
+ "Upstox": [
+  "smartrecruiters",
+  "upstox"
+ ],
+ "Even Healthcare": [
+  "ashby",
+  "even"
+ ],
+ "NoBroker": [
+  "smartrecruiters",
+  "nobroker"
+ ],
+ "Porter": [
+  "greenhouse",
+  "porter"
+ ],
+ "Leap Scholar": [
+  "ashby",
+  "leap"
+ ],
+ "Newton School": [
+  "smartrecruiters",
+  "newtonschool"
+ ],
+ "Zania": [
+  "ashby",
+  "zania"
+ ],
+ "Vapi": [
+  "ashby",
+  "vapi"
+ ],
+ "Atlys": [
+  "ashby",
+  "atlys"
+ ],
+ "Truefoundry": [
+  "greenhouse",
+  "truefoundry"
+ ],
+ "Dodo Payments": [
+  "ashby",
+  "dodo"
+ ],
+ "Composio Labs": [
+  "ashby",
+  "composio"
+ ],
+ "Gushwork": [
+  "lever",
+  "gushwork"
  ]
 }
