@@ -476,6 +476,13 @@
   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
  },
  {
+  "company": "Intel",
+  "title": "System Debug Software Engineer",
+  "location": "India, Bangalore",
+  "why": "asks 5+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184"
+ },
+ {
   "company": "Intercom",
   "title": "Product Engineer",
   "location": "Berlin, Germany",
@@ -523,6 +530,41 @@
   "location": "Bengaluru",
   "why": "asks 8+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "System Software Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "CAD Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Chip Power Estimation Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Okta",
@@ -729,17 +771,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "2027 Campus Hire_ System Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334828"
- },
- {
-  "company": "Qualcomm",
   "title": "WLAN- Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334036"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "2027 Campus Hire_ System Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446721334828"
  },
  {
   "company": "Robinhood",

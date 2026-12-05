@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-05 08:09 UTC",
-  "count": 74,
+  "updated": "2026-12-05 09:07 UTC",
+  "count": 76,
   "stretch": 47,
-  "new": 121,
-  "sources_ok": 142,
-  "sources_failed": 76
+  "new": 123,
+  "sources_ok": 157,
+  "sources_failed": 61
  },
  "jobs": [
   {
@@ -366,6 +366,27 @@
    "sort_date": "2026-08-31"
   },
   {
+   "id": "NVIDIA::/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
+   "company": "NVIDIA",
+   "title": "Front-End Integration Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
+   "posted": "2026-08-27",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-08-27"
+  },
+  {
    "id": "Plane::09c61871-310a-4f2d-b622-755ee9275ea5",
    "company": "Plane",
    "title": "Software Engineer, Frontend (React)",
@@ -569,6 +590,27 @@
    "loc_kind": "Abroad (check visa)",
    "min_years": 2,
    "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-11-05"
+  },
+  {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-05",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
    "entry": false,
    "stretch": false,
    "first_seen": "2026-12-04",
@@ -933,27 +975,6 @@
    "sort_date": "2026-08-14"
   },
   {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/185273",
-   "company": "Goldman Sachs",
-   "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
-   "location": "Bengaluru·India | ·Associate",
-   "url": "https://higher.gs.com/roles/185273",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-12-04"
-  },
-  {
    "id": "Oracle::352828",
    "company": "Oracle",
    "title": "Application Solution Developer 1",
@@ -971,6 +992,27 @@
    "entry": true,
    "stretch": false,
    "first_seen": "2026-12-05",
+   "is_new": true,
+   "sort_date": "2026-12-04"
+  },
+  {
+   "id": "Goldman Sachs::https://higher.gs.com/roles/185273",
+   "company": "Goldman Sachs",
+   "title": "Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru",
+   "location": "Bengaluru·India | ·Associate",
+   "url": "https://higher.gs.com/roles/185273",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-12-04"
   },
@@ -2479,8 +2521,8 @@
    "category": "Backend",
    "loc_kind": "Bangalore",
    "min_years": 3,
-   "fit": "Entry-level match",
-   "entry": true,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
    "stretch": true,
    "first_seen": "2026-12-04",
    "is_new": true,
@@ -2558,45 +2600,15 @@
    "jobs": 0
   },
   {
-   "company": "Adobe",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "jobs": 0
-  },
-  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
    "jobs": 0
   },
   {
-   "company": "Autodesk",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs",
-   "jobs": 0
-  },
-  {
    "company": "Automattic",
    "ok": false,
    "info": "no board found for slugs ['automattic']",
-   "jobs": 0
-  },
-  {
-   "company": "BlackRock",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
-   "jobs": 0
-  },
-  {
-   "company": "Broadcom",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-   "jobs": 0
-  },
-  {
-   "company": "BrowserStack",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs",
    "jobs": 0
   },
   {
@@ -2672,12 +2684,6 @@
    "jobs": 0
   },
   {
-   "company": "Disney",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-   "jobs": 0
-  },
-  {
    "company": "Doist",
    "ok": false,
    "info": "no board found for slugs ['doist']",
@@ -2699,12 +2705,6 @@
    "company": "Eightfold AI",
    "ok": false,
    "info": "no board found for slugs ['eightfoldai', 'eightfold']",
-   "jobs": 0
-  },
-  {
-   "company": "Fidelity",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
    "jobs": 0
   },
   {
@@ -2746,7 +2746,7 @@
   {
    "company": "HP",
    "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "info": "HTTP 502 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
    "jobs": 0
   },
   {
@@ -2765,12 +2765,6 @@
    "company": "Innovaccer",
    "ok": false,
    "info": "no board found for slugs ['innovaccer']",
-   "jobs": 0
-  },
-  {
-   "company": "Intel",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
    "jobs": 0
   },
   {
@@ -2828,33 +2822,9 @@
    "jobs": 0
   },
   {
-   "company": "Mastercard",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
-   "jobs": 0
-  },
-  {
    "company": "MoEngage",
    "ok": false,
    "info": "no board found for slugs ['moengage']",
-   "jobs": 0
-  },
-  {
-   "company": "Morgan Stanley",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-   "jobs": 0
-  },
-  {
-   "company": "Motorola Solutions",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
-   "jobs": 0
-  },
-  {
-   "company": "NVIDIA",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
    "jobs": 0
   },
   {
@@ -2960,18 +2930,6 @@
    "jobs": 0
   },
   {
-   "company": "Target",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs",
-   "jobs": 0
-  },
-  {
-   "company": "Thomson Reuters",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs",
-   "jobs": 0
-  },
-  {
    "company": "Udaan",
    "ok": false,
    "info": "no board found for slugs ['udaan']",
@@ -3002,9 +2960,9 @@
    "jobs": 0
   },
   {
-   "company": "Workday",
-   "ok": false,
-   "info": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+   "company": "Adobe",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
@@ -3092,6 +3050,18 @@
    "jobs": 1
   },
   {
+   "company": "Autodesk",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
+   "company": "BlackRock",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
    "company": "Booking.com",
    "ok": true,
    "info": "jibe",
@@ -3107,6 +3077,18 @@
    "company": "Brex",
    "ok": true,
    "info": "greenhouse:brex",
+   "jobs": 0
+  },
+  {
+   "company": "Broadcom",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
+   "company": "BrowserStack",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
@@ -3206,6 +3188,12 @@
    "jobs": 0
   },
   {
+   "company": "Disney",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
    "company": "Drivetrain",
    "ok": true,
    "info": "lever:drivetrain",
@@ -3240,6 +3228,12 @@
    "ok": true,
    "info": "browser",
    "jobs": 1
+  },
+  {
+   "company": "Fidelity",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
   },
   {
    "company": "Figma",
@@ -3350,6 +3344,12 @@
    "jobs": 0
   },
   {
+   "company": "Intel",
+   "ok": true,
+   "info": "workday",
+   "jobs": 1
+  },
+  {
    "company": "Intercom",
    "ok": true,
    "info": "greenhouse:intercom",
@@ -3389,6 +3389,12 @@
    "company": "Lyft",
    "ok": true,
    "info": "greenhouse:lyft",
+   "jobs": 0
+  },
+  {
+   "company": "Mastercard",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
@@ -3452,6 +3458,18 @@
    "jobs": 0
   },
   {
+   "company": "Morgan Stanley",
+   "ok": true,
+   "info": "workday",
+   "jobs": 1
+  },
+  {
+   "company": "Motorola Solutions",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
    "company": "Mozilla",
    "ok": true,
    "info": "greenhouse:mozilla",
@@ -3462,6 +3480,12 @@
    "ok": true,
    "info": "greenhouse:n26",
    "jobs": 0
+  },
+  {
+   "company": "NVIDIA",
+   "ok": true,
+   "info": "workday",
+   "jobs": 6
   },
   {
    "company": "Navi",
@@ -3734,6 +3758,12 @@
    "jobs": 18
   },
   {
+   "company": "Target",
+   "ok": true,
+   "info": "workday",
+   "jobs": 0
+  },
+  {
    "company": "Tekion",
    "ok": true,
    "info": "ashby:tekion",
@@ -3743,6 +3773,12 @@
    "company": "Temporal",
    "ok": true,
    "info": "ashby:temporal",
+   "jobs": 0
+  },
+  {
+   "company": "Thomson Reuters",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
@@ -3821,6 +3857,12 @@
    "company": "Wise",
    "ok": true,
    "info": "greenhouse:wise",
+   "jobs": 0
+  },
+  {
+   "company": "Workday",
+   "ok": true,
+   "info": "workday",
    "jobs": 0
   },
   {
