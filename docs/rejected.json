@@ -16,16 +16,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
  },
  {
   "company": "Affirm",
@@ -72,16 +72,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
@@ -201,13 +201,6 @@
   "location": "",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
- },
- {
-  "company": "Beam (YC)",
-  "title": "Distributed Systems Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer"
  },
  {
   "company": "Besimple Ai (YC)",
@@ -546,13 +539,6 @@
   "url": "https://boards.greenhouse.io/figma/jobs/5691911004?gh_jid=5691911004"
  },
  {
-  "company": "Flair Labs (YC)",
-  "title": "Founding Infrastructure Engineer - Flair Labs",
-  "location": "Remote (from posting) India",
-  "why": "asks 5+ years",
-  "url": "https://www.ycombinator.com/companies/flair-labs/jobs/0X4W8Kx-founding-infrastructure-engineer-flair-labs"
- },
- {
   "company": "Glean",
   "title": "Software Engineer, Backend",
   "location": "Bangalore, India",
@@ -590,23 +576,30 @@
  {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
-  "title": "Software Development Engineer- Frontend",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1"
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
-  "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+  "title": "Backend Developer ( Go Lang)",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "HP",
@@ -614,13 +607,6 @@
   "location": "Bengaluru, Karnataka, India",
   "why": "not a software title",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -674,8 +660,8 @@
  {
   "company": "Maritime Fusion (YC)",
   "title": "Remote Handling Engineer",
-  "location": "Remote (from posting) India",
-  "why": "asks 6+ years",
+  "location": "Remote (from posting)",
+  "why": "location",
   "url": "https://www.ycombinator.com/companies/maritime-fusion/jobs/ElWg2rK-remote-handling-engineer"
  },
  {
@@ -719,13 +705,6 @@
   "location": "Bengaluru",
   "why": "asks 8+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
- },
- {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -960,17 +939,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "WLAN- Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334036"
- },
- {
-  "company": "Qualcomm",
   "title": "2027 Campus Hire_ System Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334828"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "WLAN- Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446721334036"
  },
  {
   "company": "Robinhood",
@@ -1023,17 +1002,17 @@
  },
  {
   "company": "Signoz (YC)",
-  "title": "Exceptional Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
+  "title": "Growth Engineer, Open Source",
+  "location": "Bengaluru (from posting)",
+  "why": "not a software title",
+  "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
  },
  {
   "company": "Signoz (YC)",
-  "title": "Growth Engineer, Open Source",
-  "location": "Remote (from posting) India",
+  "title": "Exceptional Engineer",
+  "location": "Bengaluru (from posting)",
   "why": "not a software title",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
+  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
  },
  {
   "company": "Snowflake",
@@ -1041,13 +1020,6 @@
   "location": "US-CA-Menlo Park / United States (Remote)",
   "why": "asks 4+ years",
   "url": "https://jobs.ashbyhq.com/snowflake/a51a1e30-94ec-4550-b39f-90ef328dfa87"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",
@@ -1227,8 +1199,8 @@
  {
   "company": "Voltic (YC)",
   "title": "Asymmetric Upside Engineering",
-  "location": "Remote (from posting) India",
-  "why": "not a software title",
+  "location": "Remote (from posting)",
+  "why": "location",
   "url": "https://www.ycombinator.com/companies/voltic/jobs/TZ0KKRI-asymmetric-upside-engineering"
  },
  {
@@ -1248,16 +1220,16 @@
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
  },
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
  },
  {
   "company": "Zscaler",
