@@ -357,7 +357,6 @@ companies:
   - {name: "Zipy", tier: startup, source: auto, slugs: [zipy]}
   - {name: "Floworks", tier: startup, source: auto, slugs: [floworks]}
   - {name: "Supermemory", tier: startup, source: auto, slugs: [supermemory]}
-  - {name: "Composio Labs", tier: startup, source: auto, slugs: [composio]}
   - {name: "Mem0", tier: startup, source: auto, slugs: [mem0,embedchain]}
   - {name: "Unify Apps", tier: startup, source: auto, slugs: [unifyapps]}
   - {name: "Gushwork", tier: startup, source: auto, slugs: [gushwork]}

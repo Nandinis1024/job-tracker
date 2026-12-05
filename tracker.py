@@ -73,6 +73,8 @@ def _request(url, data=None, headers=None, method=None, timeout=25, retries=3, r
                 continue
         except Exception as e:  # timeouts, bad JSON, DNS, ...
             last = FetchError(f"{type(e).__name__}: {e} for {url}")
+            if isinstance(e, urllib.error.URLError) and "Name or service not known" in str(e):
+                break  # domain doesn't exist: no point retrying
         time.sleep(1.5 * (attempt + 1))
     raise last
 
