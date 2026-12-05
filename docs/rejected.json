@@ -70,11 +70,39 @@
   "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba"
  },
  {
+  "company": "American Express",
+  "title": "Associate-Tech Ops Engineering",
+  "location": "Bengaluru, KA, India",
+  "why": "not a software title",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016825"
+ },
+ {
+  "company": "American Express",
+  "title": "Associate-Tech Ops Engineering",
+  "location": "Bengaluru, KA, India",
+  "why": "not a software title",
+  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016820"
+ },
+ {
   "company": "Apna",
   "title": "Full Stack Developer",
   "location": "Bengaluru, Karnataka, India",
   "why": "old (2026-03-18)",
   "url": "https://apply.workable.com/apna/j/5883933961/"
+ },
+ {
+  "company": "Booking.com",
+  "title": "Convergent Mediation Engineer (Evergreen)",
+  "location": "Bangalore, India",
+  "why": "asks 5+ years",
+  "url": "https://jobs.booking.com/booking/jobs/30416"
+ },
+ {
+  "company": "Booking.com",
+  "title": "Release & Change Engineer",
+  "location": "Bangalore, India",
+  "why": "asks 7+ years",
+  "url": "https://jobs.booking.com/booking/jobs/29610"
  },
  {
   "company": "Bosch",
@@ -434,34 +462,6 @@
   "url": "https://higher.gs.com/roles/167078"
  },
  {
-  "company": "HP",
-  "title": "Agentic AI Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 10+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
- },
- {
-  "company": "HP",
-  "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
   "company": "Hevo Data",
   "title": "Business System Engineer",
   "location": "Bangalore, India",
@@ -474,13 +474,6 @@
   "location": "Bangalore, India",
   "why": "old (2026-07-27)",
   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
- },
- {
-  "company": "Intel",
-  "title": "System Debug Software Engineer",
-  "location": "India, Bangalore",
-  "why": "asks 5+ years",
-  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184"
  },
  {
   "company": "Intercom",
@@ -530,34 +523,6 @@
   "location": "Bengaluru",
   "why": "asks 8+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
- },
- {
-  "company": "NVIDIA",
-  "title": "CAD Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1"
- },
- {
-  "company": "NVIDIA",
-  "title": "Chip Power Estimation Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Okta",
@@ -1010,16 +975,16 @@
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
  },
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
  },
  {
   "company": "Zscaler",
