@@ -524,11 +524,63 @@ def src_bamboohr(c):
     return out
 
 
+def src_jibe(c):
+    """Jibe-powered career sites (Booking.com ...): /api/jobs JSON."""
+    base, out = c["base"], []
+    for page in range(1, 11):
+        q = urllib.parse.urlencode({"location": c.get("location", "Bengaluru"), "page": page, "internal": "false", "sortBy": "posted_date", "descending": "true"})
+        d = get_json(f"{base}/api/jobs?{q}")
+        items = d.get("jobs", []) or []
+        for it in items:
+            j = it.get("data", it)
+            loc = j.get("full_location") or ", ".join(x for x in [j.get("city"), j.get("country")] if x)
+            slug = j.get("slug") or j.get("req_id")
+            out.append(job(c["name"], j.get("title"), loc, f"{base}/{c.get('site', 'booking')}/jobs/{slug}",
+                           posted=iso_to_date(j.get("posted_date") or j.get("create_date")),
+                           description=strip_html(j.get("description") or "") + " " + strip_html(j.get("qualifications") or ""),
+                           remote="remote" in loc.lower(), jid=slug, source="jibe"))
+        if len(items) < 10:
+            break
+    return out
+
+
+def src_json_list(c):
+    """Generic JSON job list (e.g. Juspay). Guesses field names; url_template uses {id}."""
+    d = get_json(c["api"])
+    def find_list(x):
+        if isinstance(x, list) and x and isinstance(x[0], dict):
+            return x
+        if isinstance(x, dict):
+            for v in x.values():
+                r = find_list(v)
+                if r:
+                    return r
+        return None
+    items = find_list(d) or []
+    pick = lambda o, keys: next((o[k] for k in keys if isinstance(o.get(k), (str, int)) and str(o.get(k)).strip()), "")
+    out = []
+    for o in items:
+        title = pick(o, ["title", "jobTitle", "job_title", "name", "designation", "position", "role"])
+        loc = o.get("location") or o.get("locations") or o.get("city") or o.get("jobLocation") or ""
+        if isinstance(loc, list):
+            loc = " / ".join(x if isinstance(x, str) else str(x.get("name") or x.get("city") or "") for x in loc)
+        elif isinstance(loc, dict):
+            loc = str(loc.get("name") or loc.get("city") or "")
+        jid = pick(o, ["id", "_id", "jobId", "job_id", "slug", "uuid"])
+        url = pick(o, ["url", "jobUrl", "applyUrl", "apply_url", "link"]) or c["url_template"].format(id=jid)
+        desc = strip_html(str(pick(o, ["description", "jobDescription", "job_description", "details"])))
+        out.append(job(c["name"], str(title), str(loc), url, posted=iso_to_date(pick(o, ["createdAt", "created_at", "postedAt", "posted_date", "updatedAt"])),
+                       description=desc, remote="remote" in str(loc).lower(), jid=jid, source="career site JSON"))
+    if not out:
+        raise FetchError("no jobs in JSON (format changed?)")
+    return out
+
+
 SOURCES = {
     "greenhouse": src_greenhouse, "lever": src_lever, "ashby": src_ashby,
     "smartrecruiters": src_smartrecruiters, "workday": src_workday, "eightfold": src_eightfold,
     "oracle_hcm": src_oracle_hcm, "amazon": src_amazon, "uber": src_uber, "atlassian": src_atlassian, "google": src_google,
-    "workable": src_workable, "bamboohr": src_bamboohr,
+    "workable": src_workable, "bamboohr": src_bamboohr, "jibe": src_jibe, "json_list": src_json_list,
 }
 AUTO_ORDER = ["greenhouse", "lever", "ashby", "smartrecruiters", "workable", "bamboohr"]
 

@@ -102,8 +102,14 @@ def _one_company(ctx, c, make_job, prefilter):
                 page.wait_for_load_state("networkidle", timeout=15000)
             except Exception:
                 pass
-            _scroll(page)
-            for item in _collect_links(page, link_re):
+            found = []
+            for _ in range(6):            # pages that load jobs late: keep checking ~15s
+                _scroll(page, 2)
+                found = _collect_links(page, link_re)
+                if found:
+                    break
+                page.wait_for_timeout(2500)
+            for item in found:
                 if item[0] not in {l[0] for l in links}:
                     links.append(item)
         if not links:

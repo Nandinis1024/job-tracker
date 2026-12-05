@@ -55,6 +55,11 @@ companies:
   - {name: ServiceNow,        tier: mnc, source: smartrecruiters, slug: ServiceNow}
   - {name: Bosch,             tier: mnc, source: smartrecruiters, slug: BoschGroup}
   - {name: JPMorgan Chase,    tier: mnc, source: oracle_hcm, host: jpmc.fa.oraclecloud.com, site: CX_1001}
+  - {name: Uber,              tier: mnc, source: oracle_hcm, host: iaziqy.fa.ocs.oraclecloud.com, site: UberCareers}
+  - {name: American Express,  tier: mnc, source: oracle_hcm, host: egug.fa.us2.oraclecloud.com, site: CX_1}
+  - {name: BrowserStack,      tier: india_big, source: workday, hosts: [browserstack.wd3], tenant: browserstack, site: External}
+  - {name: Booking.com,       tier: mnc, source: jibe, base: 'https://jobs.booking.com', site: booking, location: Bengaluru}
+  - {name: Juspay,            tier: india_big, source: json_list, api: 'https://joinus.juspay.in/api/careerJobOpening?limit=1000&isGlobal=true', url_template: 'https://juspay.io/careers/{id}'}
   - {name: Oracle,            tier: mnc, source: oracle_hcm, host: eeho.fa.us2.oraclecloud.com, site: CX_45001}
   - {name: Salesforce,        tier: mnc, source: workday, hosts: [salesforce.wd12], tenant: salesforce, site: External_Career_Site}
   - {name: Adobe,             tier: mnc, source: workday, hosts: [adobe.wd5], tenant: adobe, site: external_experienced}
@@ -239,22 +244,14 @@ companies:
 
   # ============ Official career pages read with a real browser ===============
   # (these companies have no public job feed). `link` = regex for job URLs.
-  - {name: JioStar (Disney+ Hotstar), tier: mnc, source: browser, url: 'https://jobs.lever.co/jiostar?location=Bengaluru', link: 'jobs\.lever\.co/jiostar/[0-9a-f-]{36}$'}
-  - {name: PhonePe,      tier: india_big, source: browser, url: ['https://job-boards.greenhouse.io/phonepe', 'https://job-boards.greenhouse.io/phonepe?page=2', 'https://job-boards.greenhouse.io/phonepe?page=3'], link: '/phonepe/jobs/\d+'}
-  - {name: Postman,      tier: mnc, source: browser, url: ['https://job-boards.greenhouse.io/postman', 'https://job-boards.greenhouse.io/postman?page=2'], link: '/postman/jobs/\d+'}
-  - {name: Apple,        tier: mnc, source: browser, url: 'https://jobs.apple.com/en-in/search?location=bangalore-BLR&team=software-and-services-SFTWR', link: '/details/\d+', location_hint: 'Bengaluru'}
-  - {name: Meta,         tier: mnc, source: browser, url: 'https://www.metacareers.com/jobs?offices[0]=Bangalore%2C%20India', link: 'metacareers\.com/jobs/\d+', location_hint: 'Bengaluru'}
+  - {name: Apple,        tier: mnc, source: browser, url: 'https://jobs.apple.com/en-in/search?location=india-INDC&team=software-and-services-SFTWR', link: '/details/\d+'}
+  - {name: Meta,         tier: mnc, source: browser, url: 'https://www.metacareers.com/jobsearch/?offices[0]=Bangalore%2C%20India', link: '/profile/job_details/\d+'}
+  - {name: Cisco,        tier: mnc, source: browser, url: ['https://careers.cisco.com/global/en/search-results?keywords=software%20engineer&location=Bangalore', 'https://careers.cisco.com/global/en/search-results?keywords=new%20grad&location=India'], link: '/global/en/job/'}
+  - {name: SAP Labs,     tier: mnc, source: browser, url: ['https://jobs.sap.com/en/jobs/?search=developer&location=Bangalore', 'https://jobs.sap.com/en/jobs/?search=software%20engineer&location=Bangalore'], link: '/en/jobs/\d{9,}/'}
+  - {name: Swiggy,       tier: india_big, source: browser, url: 'https://careers.swiggy.in/explore-jobs', link: '(job|position|opening)[^/]*/[^/]+'}
+  - {name: Flipkart,     tier: india_big, source: browser, url: 'https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f', link: 'turbohire\.co/.*(job|Job)'}
   - {name: Intuit,       tier: mnc, source: browser, url: ['https://jobs.intuit.com/search-jobs/software%20engineer%201', 'https://jobs.intuit.com/search-jobs/software%20engineer'], link: '/job/bengaluru/[^/]+/27595/\d+', location_hint: 'Bengaluru'}
   - {name: Goldman Sachs,tier: mnc, source: browser, url: 'https://higher.gs.com/results?LOCATION=Bengaluru&page=1&sort=POSTED_DATE', link: 'higher\.gs\.com/roles/\d+', location_hint: 'Bengaluru'}
-  - {name: Cisco,        tier: mnc, source: browser, url: ['https://jobs.cisco.com/jobs/SearchJobs/software%20engineer%20bangalore?listFilterMode=1', 'https://jobs.cisco.com/jobs/SearchJobs/new%20grad%20bangalore?listFilterMode=1'], link: '/jobs/ProjectDetail/[^/]+/\d+'}
-  - {name: Uber,         tier: mnc, source: browser, url: 'https://www.uber.com/us/en/careers/list/?query=software%20engineer&location=IND-Karnataka-Bangalore', link: '/careers/list/\d+', location_hint: 'Bengaluru'}
-  - {name: American Express, tier: mnc, source: browser, url: 'https://careers.americanexpress.com/en/sites/CX_1/jobs?location=Bengaluru%2C+KA%2C+India', link: '/sites/CX_1/job/\d+'}
   - {name: Expedia Group,tier: mnc, source: browser, url: 'https://careers.expediagroup.com/jobs/?filter%5Bcountry%5D=India&filter%5Bstate%5D=Bangalore', link: '/job/[^/]+/bangalore[^/]*/R-\d+', location_hint: 'Bengaluru'}
-  - {name: SAP Labs,     tier: mnc, source: browser, url: 'https://jobs.sap.com/search/?q=developer&locationsearch=Bangalore', link: '/job/Bangalore-[^/]+/\d+', location_hint: 'Bengaluru'}
   - {name: Wells Fargo,  tier: mnc, source: browser, url: 'https://www.wellsfargojobs.com/en/jobs/?search=software&location=Bengaluru', link: '/en/jobs/r-\d+/'}
-  - {name: Dell,         tier: mnc, source: browser, url: 'https://jobs.dell.com/en/search-jobs/software/Bengaluru%2C%20Karnataka', link: '/job/bengaluru/[^/]+/375/\d+', location_hint: 'Bengaluru'}
   - {name: Lowe's India, tier: mnc, source: browser, url: 'https://talent.lowes.com/in/en/search-results?keywords=software%20engineer', link: '/in/en/job/'}
-  - {name: Booking.com,  tier: mnc, source: browser, url: 'https://jobs.booking.com/booking/jobs?location=Bengaluru', link: '/booking/jobs/\d+'}
-  - {name: Toast,        tier: mnc, source: browser, url: 'https://careers.toasttab.com/jobs?location=Bengaluru', link: '/jobs/[^/?]+-[0-9a-f]{8}-'}
-  - {name: Swiggy,       tier: india_big, source: browser, url: 'https://careers.swiggy.com/#/careers', link: '(mynexthire|/careers/.+/\d+|jobId=)'}
-  - {name: Flipkart,     tier: india_big, source: browser, url: 'https://www.flipkartcareers.com/#!/joblist', link: '#!/job(view|details)?/'}
