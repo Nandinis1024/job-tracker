@@ -75,6 +75,7 @@
     <input type="search" id="q" placeholder="Search company, title, location…">
     <label class="tog"><input type="checkbox" id="onlyNew"> New only</label>
     <label class="tog"><input type="checkbox" id="onlyEntry"> Entry-level tag only</label>
+    <label class="tog"><input type="checkbox" id="onlyFounding"> Founding roles</label>
     <label class="tog"><input type="checkbox" id="byDate"> Sort by date only</label>
     <label class="tog"><input type="checkbox" id="showStretch"> Show stretch (3 yrs)</label>
   </div>
@@ -93,7 +94,7 @@
 const DATA = /*__DATA__*/null;
 const ORDER = ["Frontend","Full-stack","Software Engineer (general)","Backend"];
 const TIER = {mnc:"MNC",india_big:"Indian unicorn",startup:"Startup",remote_global:"Global remote"};
-const st = {cat:"", tier:"", loc:"", q:"", onlyNew:false, onlyEntry:false, byDate:false, showStretch:false};
+const st = {cat:"", tier:"", loc:"", q:"", onlyNew:false, onlyEntry:false, onlyFounding:false, byDate:false, showStretch:false};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -107,13 +108,14 @@ function filtered(){
                : st.loc === "abroad" ? j.loc_kind.startsWith("Abroad")
                : st.loc === "noabroad" ? !j.loc_kind.startsWith("Abroad")
                : !j.loc_kind.startsWith("Remote") && !j.loc_kind.startsWith("Abroad"))) &&
-    (!st.onlyNew || j.is_new) && (!st.onlyEntry || j.entry) &&
+    (!st.onlyNew || j.is_new) && (!st.onlyEntry || j.entry) && (!st.onlyFounding || j.founding) &&
     (!q || (j.company + " " + j.title + " " + j.location).toLowerCase().includes(q)));
 }
 
 function row(j){
-  const fit = j.entry ? `<span class="tag entry">Entry-level</span>` :
-              j.min_years == null ? `<span class="tag check">Check exp.</span>` : `<span class="tag${j.stretch?" check":""}">${j.min_years}+ yrs${j.stretch?" · stretch":""}</span>`;
+  const lvl = (j.founding ? `<span class="tag entry">Founding</span> ` : "") + (j.level2 ? `<span class="tag">SDE-2</span> ` : "");
+  const fit = lvl + (j.entry ? `<span class="tag entry">Entry-level</span>` :
+              j.min_years == null ? `<span class="tag check">Check exp.</span>` : `<span class="tag${j.stretch?" check":""}">${j.min_years}+ yrs${j.stretch?" · stretch":""}</span>`);
   const date = j.posted ? j.posted : `seen ${j.first_seen}`;
   return `<tr>
     <td class="co">${esc(j.company)}<span class="tier">${TIER[j.tier]||""}</span></td>
@@ -154,7 +156,7 @@ function init(){
   $("tier").onchange = e => { st.tier = e.target.value; render(); };
   $("loc").onchange = e => { st.loc = e.target.value; render(); };
   $("q").oninput = e => { st.q = e.target.value; render(); };
-  ["onlyNew","onlyEntry","byDate","showStretch"].forEach(k => $(k).onchange = e => { st[k] = e.target.checked; render(); });
+  ["onlyNew","onlyEntry","onlyFounding","byDate","showStretch"].forEach(k => $(k).onchange = e => { st[k] = e.target.checked; render(); });
   $("manual").innerHTML = DATA.manual.map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
   const bad = DATA.health.filter(h => !h.ok);
   $("healthSum").textContent = `Sources: ${m.sources_ok} working, ${bad.length} failed this run`;

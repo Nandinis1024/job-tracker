@@ -148,15 +148,22 @@ seniority_exclude:
   - '\bVP\b'
   - 'distinguished'
   - 'fellow'
-  - '\bII\b'
   - '\bIII\b'
   - '\bIV\b'
-  - '\b(SDE|SWE|engineer|developer)[\s-]*(2|3|4)\b'
+  - '\b(SDE|SWE|engineer|developer)[\s-]*(3|4)\b'
   - '\bL[4-9]\b'
   - '\bE[4-9]\b'
   - '\bP[3-9]\b'
   - 'expert'
   - 'specialist'
+
+# SDE-2 level titles. Dropped everywhere EXCEPT for the company tiers listed in
+# level2_ok_tiers (startups), where SDE-2 roles are kept and tagged "SDE-2".
+level2_patterns: ['\bII\b', '\b(SDE|SWE|engineer|developer)[\s-]*2\b', 'mid[\s-]?level', 'intermediate']
+level2_ok_tiers: [startup, india_big, remote_global]
+# Experience limits for those tiers (SDE-2 usually asks 2-4 years)
+level2_max_years: 3
+level2_stretch_years: 4
 
 # Titles that signal entry level (get the "Entry-level match" tag)
 entry_level_hints: ['\bI\b', '\b(SDE|SWE|engineer|developer)[\s-]*1\b', 'junior', '\bjr\b', 'associate (software|engineer|developer|sde)', 'new grad', 'graduate', 'early career', 'entry', 'fresher', 'university', 'campus', '\bAMTS\b', 'trainee', '\bL3\b', '\bE3\b', 'class of 202']

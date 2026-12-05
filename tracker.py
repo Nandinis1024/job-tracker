@@ -626,6 +626,8 @@ def build_filters(cfg):
     f["india"] = rx(["india", "\\bIND\\b", "hyderabad", "pune", "chennai", "mumbai", "gurgaon", "gurugram", "noida", "delhi", "kolkata", "ahmedabad"])
     f["cats"] = [(name, rx(words)) for name, words in cfg["categories"]]
     f["general_ok"] = rx(cfg.get("general_must_match") or ["."])
+    f["level2"] = rx(cfg.get("level2_patterns") or ["(?!x)x"])
+    f["level2_tiers"] = set(cfg.get("level2_ok_tiers") or [])
     return f
 
 
@@ -689,6 +691,8 @@ def classify(title, desc, F):
 def prefilter(j, F):
     t = j["title"]
     if not t or not F["eng"].search(t) or F["exclude"].search(t) or F["senior"].search(t):
+        return False
+    if F["level2"].search(t) and j.get("tier") not in F["level2_tiers"]:
         return False
     return True
 
@@ -814,7 +818,9 @@ def run(fetcher=None):
         if j["id"] in ids:
             continue
         yrs = min_years(j["description"])
-        stretch_max = cfg.get("stretch_years", max_years)
+        startup_tier = j.get("tier") in F["level2_tiers"]
+        j_max = cfg.get("level2_max_years", max_years) if startup_tier else max_years
+        stretch_max = cfg.get("level2_stretch_years" if startup_tier else "stretch_years", j_max)
         if yrs is not None and yrs > stretch_max:
             rej(j, f"asks {yrs}+ years"); continue
         if j["posted"] and j["posted"] < cutoff:
@@ -830,9 +836,11 @@ def run(fetcher=None):
             "category": cat,
             "loc_kind": loc_kind,
             "min_years": yrs,
-            "fit": "Entry-level match" if entry else ("Check experience" if yrs is None else f"{yrs}+ yrs" + (" (stretch)" if yrs > max_years else "")),
+            "fit": ("SDE-2 · " if F["level2"].search(j["title"]) else "") + ("Entry-level match" if entry else ("Check experience" if yrs is None else f"{yrs}+ yrs" + (" (stretch)" if yrs > j_max else ""))),
             "entry": entry,
-            "stretch": yrs is not None and yrs > max_years,
+            "stretch": yrs is not None and yrs > j_max,
+            "level2": bool(F["level2"].search(j["title"])),
+            "founding": "founding" in j["title"].lower(),
             "first_seen": first_seen,
             "is_new": first_seen >= (NOW - timedelta(days=cfg.get("new_badge_days", 2))).date().isoformat(),
             "sort_date": j["posted"] or first_seen,

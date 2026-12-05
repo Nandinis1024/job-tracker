@@ -242,6 +242,132 @@ companies:
   - {name: Coinswitch,    tier: india_big, source: auto, slugs: [coinswitch]}
   - {name: Kuku FM,       tier: startup, source: auto, slugs: [kukufm, kuku]}
 
+  # ========== More Indian startups (frontend / SDE-1 / SDE-2 / founding) ==========
+  - {name: "Smallest.ai", tier: startup, source: auto, slugs: [smallestai,smallest]}
+  - {name: "Emergent", tier: startup, source: auto, slugs: [emergent,emergentlabs]}
+  - {name: "Lyzr", tier: startup, source: auto, slugs: [lyzr]}
+  - {name: "Bolna", tier: startup, source: auto, slugs: [bolna]}
+  - {name: "Giga ML", tier: startup, source: auto, slugs: [gigaml,giga]}
+  - {name: "Nurix AI", tier: startup, source: auto, slugs: [nurix,nurixai]}
+  - {name: "Atomicwork", tier: startup, source: auto, slugs: [atomicwork]}
+  - {name: "Zluri", tier: startup, source: auto, slugs: [zluri]}
+  - {name: "Sprinto", tier: startup, source: auto, slugs: [sprinto]}
+  - {name: "Scrut Automation", tier: startup, source: auto, slugs: [scrut,scrutautomation]}
+  - {name: "SigNoz", tier: startup, source: auto, slugs: [signoz]}
+  - {name: "Middleware", tier: startup, source: auto, slugs: [middleware,middlewareio]}
+  - {name: "ToolJet", tier: startup, source: auto, slugs: [tooljet]}
+  - {name: "Requestly", tier: startup, source: auto, slugs: [requestly]}
+  - {name: "100ms", tier: startup, source: auto, slugs: [100ms,hundredms]}
+  - {name: "InVideo", tier: startup, source: auto, slugs: [invideo]}
+  - {name: "Ultrahuman", tier: startup, source: auto, slugs: [ultrahuman]}
+  - {name: "STAGE", tier: startup, source: auto, slugs: [stage,stageott]}
+  - {name: "Seekho", tier: startup, source: auto, slugs: [seekho]}
+  - {name: "Bitespeed", tier: startup, source: auto, slugs: [bitespeed]}
+  - {name: "Shiprocket", tier: startup, source: auto, slugs: [shiprocket]}
+  - {name: "GoKwik", tier: startup, source: auto, slugs: [gokwik]}
+  - {name: "Simpl", tier: startup, source: auto, slugs: [simpl,getsimpl]}
+  - {name: "Open Financial", tier: startup, source: auto, slugs: [open,openfinancial,bankopen]}
+  - {name: "Fampay", tier: startup, source: auto, slugs: [fampay]}
+  - {name: "KreditBee", tier: startup, source: auto, slugs: [kreditbee]}
+  - {name: "Wint Wealth", tier: startup, source: auto, slugs: [wintwealth,wint]}
+  - {name: "Stable Money", tier: startup, source: auto, slugs: [stablemoney]}
+  - {name: "Scapia", tier: startup, source: auto, slugs: [scapia]}
+  - {name: "Kiwi", tier: startup, source: auto, slugs: [kiwi,gokiwi]}
+  - {name: "OneCard", tier: startup, source: auto, slugs: [onecard,fplt]}
+  - {name: "Uni Cards", tier: startup, source: auto, slugs: [uni,unicards]}
+  - {name: "Dhan", tier: startup, source: auto, slugs: [dhan,raisesecurities]}
+  - {name: "INDmoney", tier: startup, source: auto, slugs: [indmoney]}
+  - {name: "Upstox", tier: startup, source: auto, slugs: [upstox]}
+  - {name: "Signzy", tier: startup, source: auto, slugs: [signzy]}
+  - {name: "IDfy", tier: startup, source: auto, slugs: [idfy]}
+  - {name: "HyperVerge", tier: startup, source: auto, slugs: [hyperverge]}
+  - {name: "Perfios", tier: startup, source: auto, slugs: [perfios]}
+  - {name: "Credgenics", tier: startup, source: auto, slugs: [credgenics]}
+  - {name: "Decentro", tier: startup, source: auto, slugs: [decentro]}
+  - {name: "M2P Fintech", tier: startup, source: auto, slugs: [m2p,m2pfintech]}
+  - {name: "Onsurity", tier: startup, source: auto, slugs: [onsurity]}
+  - {name: "Even Healthcare", tier: startup, source: auto, slugs: [even,evenhealthcare]}
+  - {name: "Eka Care", tier: startup, source: auto, slugs: [ekacare,eka]}
+  - {name: "HealthifyMe", tier: startup, source: auto, slugs: [healthifyme,healthify]}
+  - {name: "Qure.ai", tier: startup, source: auto, slugs: [qureai,qure]}
+  - {name: "Practo", tier: startup, source: auto, slugs: [practo]}
+  - {name: "Cult.fit", tier: startup, source: auto, slugs: [curefit,cultfit]}
+  - {name: "NoBroker", tier: startup, source: auto, slugs: [nobroker]}
+  - {name: "Livspace", tier: startup, source: auto, slugs: [livspace]}
+  - {name: "HomeLane", tier: startup, source: auto, slugs: [homelane]}
+  - {name: "CarDekho", tier: startup, source: auto, slugs: [cardekho,girnarsoft]}
+  - {name: "Park+", tier: startup, source: auto, slugs: [parkplus,park]}
+  - {name: "Yulu", tier: startup, source: auto, slugs: [yulu]}
+  - {name: "Porter", tier: startup, source: auto, slugs: [porter,theporter]}
+  - {name: "Shadowfax", tier: startup, source: auto, slugs: [shadowfax]}
+  - {name: "Leap Scholar", tier: startup, source: auto, slugs: [leap,leapscholar]}
+  - {name: "Newton School", tier: startup, source: auto, slugs: [newtonschool,newton]}
+  - {name: "Masai School", tier: startup, source: auto, slugs: [masai,masaischool]}
+  - {name: "Teachmint", tier: startup, source: auto, slugs: [teachmint]}
+  - {name: "Classplus", tier: startup, source: auto, slugs: [classplus]}
+  - {name: "Toddle", tier: startup, source: auto, slugs: [toddle,toddleapp]}
+  - {name: "Unstop", tier: startup, source: auto, slugs: [unstop]}
+  - {name: "Testbook", tier: startup, source: auto, slugs: [testbook]}
+  - {name: "Physics Wallah", tier: startup, source: auto, slugs: [physicswallah,pw]}
+  - {name: "Eruditus", tier: startup, source: auto, slugs: [eruditus]}
+  - {name: "Leena AI", tier: startup, source: auto, slugs: [leenaai,leena]}
+  - {name: "Yellow.ai", tier: startup, source: auto, slugs: [yellowai,yellow]}
+  - {name: "Haptik", tier: startup, source: auto, slugs: [haptik]}
+  - {name: "Exotel", tier: startup, source: auto, slugs: [exotel]}
+  - {name: "Tracxn", tier: startup, source: auto, slugs: [tracxn]}
+  - {name: "Kapture CX", tier: startup, source: auto, slugs: [kapture,kapturecx]}
+  - {name: "Spendflo", tier: startup, source: auto, slugs: [spendflo]}
+  - {name: "Zenduty", tier: startup, source: auto, slugs: [zenduty]}
+  - {name: "Gan.ai", tier: startup, source: auto, slugs: [ganai,gan]}
+  - {name: "Rupeek", tier: startup, source: auto, slugs: [rupeek]}
+  - {name: "Zolve", tier: startup, source: auto, slugs: [zolve]}
+  - {name: "Nykaa", tier: startup, source: auto, slugs: [nykaa]}
+  - {name: "Mamaearth / Honasa", tier: startup, source: auto, slugs: [honasa,mamaearth]}
+  - {name: "boAt", tier: startup, source: auto, slugs: [boat,imaginemarketing]}
+  - {name: "Country Delight", tier: startup, source: auto, slugs: [countrydelight]}
+  - {name: "DealShare", tier: startup, source: auto, slugs: [dealshare]}
+  - {name: "CityMall", tier: startup, source: auto, slugs: [citymall]}
+  - {name: "Jumbotail", tier: startup, source: auto, slugs: [jumbotail]}
+  - {name: "BigBasket", tier: startup, source: auto, slugs: [bigbasket]}
+  - {name: "Blinkit", tier: startup, source: auto, slugs: [blinkit]}
+  - {name: "Delhivery", tier: startup, source: auto, slugs: [delhivery]}
+  - {name: "Ather Energy", tier: startup, source: auto, slugs: [atherenergy,ather]}
+  - {name: "Ola / Krutrim", tier: startup, source: auto, slugs: [olakrutrim,krutrim,ola]}
+  - {name: "Rephrase.ai", tier: startup, source: auto, slugs: [rephrase]}
+  - {name: "Neodocs", tier: startup, source: auto, slugs: [neodocs]}
+  - {name: "Zania", tier: startup, source: auto, slugs: [zania]}
+  - {name: "Spry", tier: startup, source: auto, slugs: [spry,sprytherapy]}
+  - {name: "Vapi", tier: startup, source: auto, slugs: [vapi]}
+  - {name: "Rippling India", tier: startup, source: auto, slugs: [rippling]}
+  - {name: "Atlys", tier: startup, source: auto, slugs: [atlys]}
+  - {name: "Fello", tier: startup, source: auto, slugs: [fello]}
+  - {name: "Pixis", tier: startup, source: auto, slugs: [pixis]}
+  - {name: "Mokobara", tier: startup, source: auto, slugs: [mokobara]}
+  - {name: "Sugar Cosmetics", tier: startup, source: auto, slugs: [sugarcosmetics]}
+  - {name: "Vahan", tier: startup, source: auto, slugs: [vahan]}
+  - {name: "Truefoundry", tier: startup, source: auto, slugs: [truefoundry]}
+  - {name: "Portkey", tier: startup, source: auto, slugs: [portkey,portkeyai]}
+  - {name: "Maxim AI", tier: startup, source: auto, slugs: [maxim,getmaxim]}
+  - {name: "Dodo Payments", tier: startup, source: auto, slugs: [dodopayments,dodo]}
+  - {name: "Hyperline", tier: startup, source: auto, slugs: [hyperline]}
+  - {name: "Juspay Hyperswitch", tier: startup, source: auto, slugs: [hyperswitch]}
+  - {name: "Superjoin", tier: startup, source: auto, slugs: [superjoin]}
+  - {name: "Peppo", tier: startup, source: auto, slugs: [peppo]}
+  - {name: "Reo.dev", tier: startup, source: auto, slugs: [reodev,reo]}
+  - {name: "Zipy", tier: startup, source: auto, slugs: [zipy]}
+  - {name: "Floworks", tier: startup, source: auto, slugs: [floworks]}
+  - {name: "Supermemory", tier: startup, source: auto, slugs: [supermemory]}
+  - {name: "Composio Labs", tier: startup, source: auto, slugs: [composio]}
+  - {name: "Mem0", tier: startup, source: auto, slugs: [mem0,embedchain]}
+  - {name: "Unify Apps", tier: startup, source: auto, slugs: [unifyapps]}
+  - {name: "Gushwork", tier: startup, source: auto, slugs: [gushwork]}
+  - {name: "Pepper Content", tier: startup, source: auto, slugs: [peppercontent,pepper]}
+  - {name: "Uplers", tier: startup, source: auto, slugs: [uplers]}
+
+  # ========== Y Combinator startups (YC's public job board: ycombinator.com/jobs) ==========
+  - {name: "YC startups (India)", tier: startup, source: browser, url: ['https://www.ycombinator.com/jobs/role/software-engineer/india', 'https://www.ycombinator.com/jobs/role/frontend-engineer/india', 'https://www.ycombinator.com/jobs/role/full-stack-engineer/india'], link: 'ycombinator\.com/companies/[^/]+/jobs/[A-Za-z0-9-]+', company_from_url: true, max_details: 40}
+  - {name: "YC startups (remote)", tier: startup, source: browser, url: ['https://www.ycombinator.com/jobs/role/frontend-engineer/remote', 'https://www.ycombinator.com/jobs/role/full-stack-engineer/remote'], link: 'ycombinator\.com/companies/[^/]+/jobs/[A-Za-z0-9-]+', company_from_url: true, max_details: 40}
+
   # ============ Official career pages read with a real browser ===============
   # (these companies have no public job feed). `link` = regex for job URLs.
   - {name: Apple,        tier: mnc, source: browser, url: 'https://jobs.apple.com/en-in/search?location=india-INDC&team=software-and-services-SFTWR', link: '/details/\d+'}

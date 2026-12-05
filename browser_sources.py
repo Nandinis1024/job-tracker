@@ -118,13 +118,18 @@ def _one_company(ctx, c, make_job, prefilter):
         candidates = []
         for href, lines in links:
             title, extra = _title_from(lines, href)
-            j = make_job(c["name"], title, extra or c.get("location_hint", ""), href, jid=href, source="career page (browser)")
+            cname = c["name"]
+            if c.get("company_from_url"):
+                m = re.search(r"/companies/([^/]+)/", href)
+                if m:
+                    cname = m.group(1).replace("-", " ").title() + " (YC)"
+            j = make_job(cname, title, extra or c.get("location_hint", ""), href, jid=href, source="career page (browser)")
             j["tier"] = c.get("tier", "")
             if prefilter(j):
                 candidates.append(j)
 
         out = []
-        for j in candidates[:MAX_DETAILS]:
+        for j in candidates[:c.get("max_details", MAX_DETAILS)]:
             try:
                 page.goto(j["url"], wait_until="domcontentloaded", timeout=PAGE_TIMEOUT)
                 page.wait_for_timeout(1500)
