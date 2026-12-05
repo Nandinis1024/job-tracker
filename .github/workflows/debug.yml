@@ -2,18 +2,22 @@ name: Debug sources
 on:
   workflow_dispatch:
     inputs:
+      script:
+        description: "script"
+        required: false
+        default: "tools/browser_debug.py"
       args:
-        description: "which checks"
+        description: "args"
         required: false
         default: ""
 jobs:
   debug:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
-      - run: python tools/debug.py ${{ github.event.inputs.args }}
+      - run: pip install pyyaml playwright
+      - run: python ${{ github.event.inputs.script }} ${{ github.event.inputs.args }}
