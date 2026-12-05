@@ -159,7 +159,7 @@ seniority_exclude:
   - 'specialist'
 
 # Titles that signal entry level (get the "Entry-level match" tag)
-entry_level_hints: ['\bI\b', '\b(SDE|SWE|engineer|developer)[\s-]*1\b', 'junior', '\bjr\b', 'associate', 'new grad', 'graduate', 'early career', 'entry', 'fresher', 'university', 'campus', '\bAMTS\b', 'trainee', '\bL3\b', '\bE3\b', 'class of 202']
+entry_level_hints: ['\bI\b', '\b(SDE|SWE|engineer|developer)[\s-]*1\b', 'junior', '\bjr\b', 'associate (software|engineer|developer|sde)', 'new grad', 'graduate', 'early career', 'entry', 'fresher', 'university', 'campus', '\bAMTS\b', 'trainee', '\bL3\b', '\bE3\b', 'class of 202']
 
 # Skip a job if its description asks for MORE than this many years
 # (e.g. "3+ years experience" is dropped when this is 2).
