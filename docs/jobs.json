@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-06 08:54 UTC",
-  "count": 93,
-  "stretch": 51,
-  "new": 144,
+  "updated": "2026-12-06 21:18 UTC",
+  "count": 94,
+  "stretch": 52,
+  "new": 146,
   "sources_ok": 183,
   "sources_failed": 156
  },
@@ -1067,11 +1067,11 @@
    "sort_date": "2026-10-02"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1090,11 +1090,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1617,6 +1617,29 @@
    "first_seen": "2026-12-04",
    "is_new": true,
    "sort_date": "2026-11-12"
+  },
+  {
+   "id": "Stripe::8130876",
+   "company": "Stripe",
+   "title": "Software Engineer, New Grad",
+   "location": "Bangalore | IN-Bengaluru",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "posted": "2026-10-28",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-06",
+   "is_new": true,
+   "sort_date": "2026-10-28"
   },
   {
    "id": "GitLab::8916232002",
@@ -2215,6 +2238,29 @@
    "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-11-12"
+  },
+  {
+   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
+   "company": "HP",
+   "title": "Software Development Engineer- Frontend",
+   "location": "Bengaluru, Karnataka, India / Sant Cugat del Valles, Barcelona, Spain",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
+   "posted": "2026-11-09",
+   "posted_label": "Posted 27 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": true,
+   "sort_date": "2026-11-09"
   },
   {
    "id": "Snowflake::b3fab313-f31f-44b6-8c32-222084f93259",
@@ -5162,7 +5208,7 @@
    "company": "Stripe",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 20
+   "jobs": 21
   },
   {
    "company": "SumUp",
