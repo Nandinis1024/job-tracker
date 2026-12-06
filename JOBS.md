@@ -1,5 +1,5 @@
-# Job tracker — 95 openings (147 new)
-_Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 93 openings (144 new)
+_Updated 2026-12-06 08:54 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -33,8 +33,8 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
-| 🆕 | Entangl (YC) | [Full Stack Engineer](https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer) | Bengaluru (from posting) | Check experience | seen 2026-12-05 |
-| 🆕 | Maintouch (YC) | [Full-Stack Engineer (Remote)](https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote) | Bengaluru (from posting) | 2+ yrs | seen 2026-12-05 |
+| 🆕 | Entangl (YC) | [Full Stack Engineer](https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer) | Remote (from posting) | Check experience | seen 2026-12-05 |
+| 🆕 | Maintouch (YC) | [Full-Stack Engineer (Remote)](https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote) | Remote (from posting) | 2+ yrs | seen 2026-12-05 |
 | 🆕 | Atlassian | [Full Stack Software Engineer](https://www.atlassian.com/company/careers/details/25566) | Canada -     Canada / Remote - Remote | Entry-level match | seen 2026-12-04 |
 | 🆕 | Reddit | [Full-Stack Software Engineer, Signals](https://job-boards.greenhouse.io/reddit/jobs/8415139) | Remote - United States / San Francisco | Check experience | 2026-12-02 |
 | 🆕 | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US / Remote Canada, Remote US | Entry-level match | 2026-12-01 |
@@ -48,18 +48,17 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 | 🆕 | OpenAI | [Full Stack Software Engineer, Dots for Companies](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) | San Francisco / United States (Remote) | Check experience | 2026-11-17 |
 | 🆕 | OpenAI | [Full Stack Software Engineer, ChatGPT Finances](https://jobs.ashbyhq.com/openai/26cfb873-f30a-4a13-b7b6-52833ea48ec9) | San Francisco / United States (Remote) | Check experience | 2026-11-13 |
 | 🆕 | Elastic | [Full Stack Technical Developer](https://jobs.elastic.co/jobs?gh_jid=8281841&gh_jid=8281841) | Costa Rica | 2+ yrs | 2026-11-05 |
-| 🆕 | Morgan Stanley | [Full Stack Java Developer](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825) | New York, New York, United States of America | Check experience | 2026-11-05 |
 | 🆕 | OpenAI | [Founding Full Stack Software Engineer, Consulting](https://jobs.ashbyhq.com/openai/80c40695-5cd7-4206-96b6-873158a8e696) | San Francisco / United States (Remote) | Check experience | 2026-11-05 |
 | 🆕 | GitLab | [Intermediate Fullstack Engineer, Subscription Lifecycle](https://job-boards.greenhouse.io/gitlab/jobs/8922249002) | Remote, Canada; Remote, United States / United States of Ame | SDE-2 · Check experience | 2026-11-03 |
 | 🆕 | Apna | [Full Stack Software Developer](https://apply.workable.com/apna/j/B5820BBA78/) | Bengaluru, Karnataka, India | Check experience | 2026-10-27 |
 | 🆕 | OpenAI | [Full Stack Software Engineer, Monetization Platform](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67) | San Francisco / New York City / United States (Remote) | Check experience | 2026-10-23 |
 | 🆕 | OpenAI | [Software Engineer, Full Stack — Dots](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445) | New York City / United States (Remote) | Check experience | 2026-10-16 |
-| 🆕 | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada / Remote Canada, Remote US | Entry-level match | 2026-10-15 |
 | 🆕 | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US / Remote Canada, Remote US | Entry-level match | 2026-10-15 |
+| 🆕 | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada / Remote Canada, Remote US | Entry-level match | 2026-10-15 |
 | 🆕 | Asana | [Fullstack Engineer](https://www.asana.com/jobs/apply/8264089?gh_jid=8264089) | Warsaw | Check experience | 2026-10-08 |
 | 🆕 | Spotify | [Full Stack Engineer - Music](https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650) | New York, NY (Remote) | Check experience | 2026-10-02 |
-| 🆕 | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214618) | N/A / US | 2+ yrs | 2026-09-28 |
 | 🆕 | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214616) | N/A / Canada Locations | 2+ yrs | 2026-09-28 |
+| 🆕 | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214618) | N/A / US | 2+ yrs | 2026-09-28 |
 | 🆕 | HighLevel | [Software Development Engineer II (Fullstack) - Contacts](https://jobs.lever.co/gohighlevel/254ef24c-ff4b-42c9-8b43-603e55e650a3) | India (Remote) | SDE-2 · 3+ yrs | 2026-09-16 |
 | 🆕 | OpenAI | [Full Stack Software Engineer, Product Explorations](https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91) | San Francisco / United States (Remote) | Check experience | 2026-09-03 |
 | 🆕 | OpenAI | [Product Engineer, Cyber](https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a) | San Francisco / United States (Remote) | Check experience | 2026-09-02 |
@@ -72,7 +71,6 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
-| 🆕 | Spenmo (YC) | [Software Engineer](https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer) | Bengaluru (from posting) | 3+ yrs | seen 2026-12-05 |
 | 🆕 | Oracle | [Application Solution Developer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828) | BENGALURU, KARNATAKA, India | Entry-level match | 2026-12-04 |
 | 🆕 | Goldman Sachs | [Global Banking & Markets - Software Engineer - Systematic Market Making - Analyst/ Associate - Bengaluru](https://higher.gs.com/roles/185273) | Bengaluru·India / ·Associate | Check experience | seen 2026-12-04 |
 | 🆕 | Supabase | [Software Engineer, Observability - Logging (Japan, Singapore)](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) | Remote, APAC | Check experience | 2026-12-04 |
@@ -87,6 +85,7 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 | 🆕 | Rubrik | [Software Engineer](https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847) | bangalore / Bangalore, India Office | Check experience | 2026-11-16 |
 | 🆕 | Qualcomm | [Associate Engineer](https://careers.qualcomm.com/careers/job/446721997186) | Bangalore, India | Entry-level match | 2026-11-12 |
 | 🆕 | Bosch | [HMI Developer - EPS1](https://jobs.smartrecruiters.com/BoschGroup/744000161220364-hmi-developer-eps1) | bangalore, , India | Check experience | 2026-11-12 |
+| 🆕 | Intel | [System Debug Software Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184) | India, Bangalore | Check experience | 2026-11-12 |
 | 🆕 | GitLab | [Software Engineer, Delivery : Release](https://job-boards.greenhouse.io/gitlab/jobs/8916232002) | Bangalore, India | Check experience | 2026-10-28 |
 | 🆕 | Smallest.ai | [Software Engineer - Systems and Reliablity](https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b) | Bengaluru / India | Check experience | 2026-10-22 |
 | 🆕 | Supabase | [Software Engineer - Turso](https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259) | Remote, Global | Check experience | 2026-10-21 |
@@ -105,7 +104,6 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
-| 🆕 | Beam (YC) | [Distributed Systems Engineer](https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer) | Bengaluru (from posting) | 3+ yrs | seen 2026-12-05 |
 | 🆕 | Lowe's India | [Software Engineer_Java_Springboot_Microservices_Kafka](https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka) | Bengaluru (from posting) | 2+ yrs | seen 2026-12-04 |
 | 🆕 | Sarvam AI | [Backend Engineer - API Team](https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b) | Bengaluru / India | Check experience | 2026-12-03 |
 | 🆕 | Lyzr | [Core Platform Engineer – Platform – India](https://jobs.ashbyhq.com/lyzr/e0a202b1-4845-4bcc-8738-b9123fdd7641) | India (Remote) | Check experience | 2026-11-25 |
@@ -122,9 +120,8 @@ _Updated 2026-12-05 21:18 UTC · official career sites only · sorted Frontend �
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
 | 🆕 | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8939938002?gh_jid=8939938002) | San Francisco, California, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
-| 🆕 | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8928935002?gh_jid=8928935002) | New York, New York, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
 | 🆕 | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8939939002?gh_jid=8939939002) | Seattle, Washington, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
-| 🆕 | HP | [Software Development Engineer- Frontend](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1) | Bengaluru, Karnataka, India / Sant Cugat del Valles, Barcelo | 3+ yrs (stretch) | 2026-11-09 |
+| 🆕 | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8928935002?gh_jid=8928935002) | New York, New York, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
 | 🆕 | Snowflake | [Frontend Software Engineer– Cortex AI Apps](https://jobs.ashbyhq.com/snowflake/b3fab313-f31f-44b6-8c32-222084f93259) | US-CA-Menlo Park / United States | 3+ yrs (stretch) | 2026-09-29 |
 | 🆕 | Reddit | [Frontend Engineer, Ads](https://job-boards.greenhouse.io/reddit/jobs/8194576) | Remote - United States | 3+ yrs (stretch) | 2026-09-11 |
 | 🆕 | Bosch | [Full stack Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000160794268-full-stack-engineer) | bengaluru, , India | 3+ yrs (stretch) | 2026-11-10 |
