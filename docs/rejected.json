@@ -16,23 +16,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote US | Remote Canada, Remote US",
-  "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
- },
- {
-  "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Ads Platform)",
   "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "title": "Software Engineer II, Fullstack (Ads Platform)",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
  },
  {
   "company": "Affirm",
@@ -40,6 +33,13 @@
   "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (App Experience)",
+  "location": "Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
@@ -196,6 +196,13 @@
   "url": "https://apply.workable.com/apna/j/5883933961/"
  },
  {
+  "company": "Apple",
+  "title": "Software Engineer - Experimentation Platform",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.apple.com/en-in/details/200696858-1052/software-engineer-experimentation-platform?team=SFTWR"
+ },
+ {
   "company": "Autoace (YC)",
   "title": "Software Engineer (Full-Stack)",
   "location": "",
@@ -222,13 +229,6 @@
   "location": "Bangalore, India",
   "why": "asks 5+ years",
   "url": "https://jobs.booking.com/booking/jobs/30416"
- },
- {
-  "company": "Booking.com",
-  "title": "Release & Change Engineer",
-  "location": "Bangalore, India",
-  "why": "asks 7+ years",
-  "url": "https://jobs.booking.com/booking/jobs/29610"
  },
  {
   "company": "Bosch",
@@ -292,6 +292,13 @@
   "location": "hosur road bangalore, , India",
   "why": "asks 6+ years",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000143436818-microsoft-application-developer-c-"
+ },
+ {
+  "company": "Bosch",
+  "title": "Calibration Engineer - Gasoline Systems Virtualization",
+  "location": "bangalore, , India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165685478-calibration-engineer-gasoline-systems-virtualization"
  },
  {
   "company": "Bosch",
@@ -532,13 +539,6 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
-  "company": "Expedia Group",
-  "title": "Oracle Cloud EPM TRCS Engineer",
-  "location": "India - Bangalore | Technology",
-  "why": "asks 7+ years",
-  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
- },
- {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -589,17 +589,10 @@
  },
  {
   "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
- },
- {
-  "company": "HP",
-  "title": "Backend Developer ( Go Lang)",
-  "location": "Bengaluru, Karnataka, India",
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
   "why": "asks 4+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857"
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
@@ -610,17 +603,10 @@
  },
  {
   "company": "HP",
-  "title": "Software System Engineer",
+  "title": "Database Engineering SME, Global Database Administration",
   "location": "2 Locations",
   "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "Hevo Data",
-  "title": "Business System Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://jobs.lever.co/hevodata/95ab9f01-3671-4073-9990-4418aecb24e7"
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "Hevo Data",
@@ -644,6 +630,13 @@
   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8073988"
  },
  {
+  "company": "Intel",
+  "title": "System Debug Software Engineer",
+  "location": "India, Bangalore",
+  "why": "asks 5+ years",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184"
+ },
+ {
   "company": "Intercom",
   "title": "Product Engineer",
   "location": "Berlin, Germany",
@@ -660,8 +653,8 @@
  {
   "company": "Maritime Fusion (YC)",
   "title": "Remote Handling Engineer",
-  "location": "Remote (from posting) India",
-  "why": "asks 6+ years",
+  "location": "Remote (from posting)",
+  "why": "location",
   "url": "https://www.ycombinator.com/companies/maritime-fusion/jobs/ElWg2rK-remote-handling-engineer"
  },
  {
@@ -707,27 +700,6 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
- },
- {
   "company": "NVIDIA",
   "title": "CAD Engineer",
   "location": "India, Bengaluru",
@@ -740,6 +712,20 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Okta",
@@ -946,17 +932,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "2027 Campus Hire_ System Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334828"
- },
- {
-  "company": "Qualcomm",
   "title": "WLAN- Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334036"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "2027 Campus Hire_ System Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446721334828"
  },
  {
   "company": "Robinhood",
@@ -1213,8 +1199,8 @@
  {
   "company": "Voltic (YC)",
   "title": "Asymmetric Upside Engineering",
-  "location": "Remote (from posting) India",
-  "why": "not a software title",
+  "location": "Remote (from posting)",
+  "why": "location",
   "url": "https://www.ycombinator.com/companies/voltic/jobs/TZ0KKRI-asymmetric-upside-engineering"
  },
  {
@@ -1234,16 +1220,16 @@
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
  },
  {
   "company": "Zscaler",
   "title": "Escalation Engineer - ZIA/ZPA",
-  "location": "Bangalore, IND; Mohali, IND | Office - Mohali, India",
+  "location": "Bangalore, IND; Mohali, IND | Office - Bangalore, India",
   "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5123489007"
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5210010007"
  },
  {
   "company": "Zscaler",

@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-06 21:18 UTC",
-  "count": 94,
-  "stretch": 52,
-  "new": 146,
-  "sources_ok": 183,
-  "sources_failed": 156
+  "updated": "2026-12-07 09:52 UTC",
+  "count": 96,
+  "stretch": 53,
+  "new": 28,
+  "sources_ok": 182,
+  "sources_failed": 157
  },
  "jobs": [
   {
@@ -28,7 +28,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -51,31 +51,8 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "PayPal::274923420765",
-   "company": "PayPal",
-   "title": "Software Engineer, Web",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923420765",
-   "posted": "2026-11-25",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Robinhood::8355577",
@@ -97,7 +74,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-25"
   },
   {
@@ -120,7 +97,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-11"
   },
   {
@@ -143,7 +120,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-11"
   },
   {
@@ -166,7 +143,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-10"
   },
   {
@@ -189,7 +166,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-09"
   },
   {
@@ -212,7 +189,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-09"
   },
   {
@@ -235,7 +212,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-27"
   },
   {
@@ -258,7 +235,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-27"
   },
   {
@@ -281,7 +258,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-26"
   },
   {
@@ -350,7 +327,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-14"
   },
   {
@@ -373,7 +350,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-08"
   },
   {
@@ -396,7 +373,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-01"
   },
   {
@@ -442,7 +419,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-17"
   },
   {
@@ -465,31 +442,8 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-31"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
-   "company": "NVIDIA",
-   "title": "Front-End Integration Engineer",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228",
-   "posted": "2026-08-27",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-08-27"
   },
   {
    "id": "Plane::09c61871-310a-4f2d-b622-755ee9275ea5",
@@ -511,8 +465,31 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Apna::3CC1BC19CF",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
@@ -580,7 +557,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -603,7 +580,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-02"
   },
   {
@@ -626,7 +603,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-01"
   },
   {
@@ -649,7 +626,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-01"
   },
   {
@@ -718,7 +695,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-24"
   },
   {
@@ -741,7 +718,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-20"
   },
   {
@@ -810,7 +787,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-17"
   },
   {
@@ -833,8 +810,31 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-13"
+  },
+  {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-07",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-07"
   },
   {
    "id": "Elastic::8281841",
@@ -856,7 +856,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-05"
   },
   {
@@ -879,7 +879,7 @@
    "level2": false,
    "founding": true,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-05"
   },
   {
@@ -902,7 +902,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-03"
   },
   {
@@ -925,7 +925,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-27"
   },
   {
@@ -948,7 +948,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-23"
   },
   {
@@ -971,31 +971,8 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-16"
-  },
-  {
-   "id": "Affirm::8017340003",
-   "company": "Affirm",
-   "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote US | Remote Canada, Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-   "posted": "2026-10-15",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-10-15"
   },
   {
    "id": "Affirm::8017342003",
@@ -1017,7 +994,30 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
+   "sort_date": "2026-10-15"
+  },
+  {
+   "id": "Affirm::8017340003",
+   "company": "Affirm",
+   "title": "Software Engineer I, Fullstack (Search)",
+   "location": "Remote US | Remote Canada, Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
+   "posted": "2026-10-15",
+   "posted_label": null,
+   "remote": true,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
    "sort_date": "2026-10-15"
   },
   {
@@ -1040,7 +1040,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-08"
   },
   {
@@ -1063,7 +1063,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-02"
   },
   {
@@ -1086,7 +1086,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-28"
   },
   {
@@ -1109,7 +1109,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-28"
   },
   {
@@ -1155,7 +1155,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-03"
   },
   {
@@ -1178,7 +1178,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-02"
   },
   {
@@ -1201,7 +1201,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-01"
   },
   {
@@ -1224,7 +1224,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-18"
   },
   {
@@ -1247,7 +1247,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-17"
   },
   {
@@ -1270,8 +1270,54 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Apna::3EA6F83977",
+   "company": "Apna",
+   "title": "Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
+  },
+  {
+   "id": "Fidelity::/job/Bangalore-Karnataka/Software-Engineer_2134765-1",
+   "company": "Fidelity",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka",
+   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Software-Engineer_2134765-1",
+   "posted": "2026-12-07",
+   "posted_label": "Posted Today",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Oracle::352828",
@@ -1316,7 +1362,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -1339,7 +1385,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -1362,7 +1408,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-03"
   },
   {
@@ -1385,7 +1431,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-03"
   },
   {
@@ -1408,7 +1454,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-03"
   },
   {
@@ -1431,7 +1477,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-01"
   },
   {
@@ -1454,7 +1500,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-01"
   },
   {
@@ -1477,7 +1523,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-25"
   },
   {
@@ -1500,7 +1546,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-18"
   },
   {
@@ -1523,7 +1569,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-16"
   },
   {
@@ -1546,7 +1592,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-16"
   },
   {
@@ -1569,7 +1615,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-12"
   },
   {
@@ -1592,30 +1638,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Intel::/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-   "company": "Intel",
-   "title": "System Debug Software Engineer",
-   "location": "India, Bangalore",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
-   "posted": "2026-11-12",
-   "posted_label": "Posted 24 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-12"
   },
   {
@@ -1661,7 +1684,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-28"
   },
   {
@@ -1707,7 +1730,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-21"
   },
   {
@@ -1730,7 +1753,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-06"
   },
   {
@@ -1776,7 +1799,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-29"
   },
   {
@@ -1799,7 +1822,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-18"
   },
   {
@@ -1822,7 +1845,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-17"
   },
   {
@@ -1868,7 +1891,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-11"
   },
   {
@@ -1891,7 +1914,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-11"
   },
   {
@@ -1914,7 +1937,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-24"
   },
   {
@@ -1941,6 +1964,29 @@
    "sort_date": "2026-08-24"
   },
   {
+   "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/",
+   "company": "SAP Labs",
+   "title": "AI Backend Engineer",
+   "location": "Bengaluru (from posting)",
+   "url": "https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka",
    "company": "Lowe's India",
    "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
@@ -1960,7 +2006,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -1983,7 +2029,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-03"
   },
   {
@@ -2008,6 +2054,29 @@
    "first_seen": "2026-12-05",
    "is_new": true,
    "sort_date": "2026-11-25"
+  },
+  {
+   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
+   "company": "HP",
+   "title": "Backend Developer ( Go Lang)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
+   "posted": "2026-11-07",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-07"
   },
   {
    "id": "Sarvam AI::fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
@@ -2052,7 +2121,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-24"
   },
   {
@@ -2075,7 +2144,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-16"
   },
   {
@@ -2098,31 +2167,8 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-13"
-  },
-  {
-   "id": "HighLevel::13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "company": "HighLevel",
-   "title": "Software Development Engineer - Backend",
-   "location": "India (Remote)",
-   "url": "https://jobs.lever.co/gohighlevel/13c8402f-8cf0-4b09-b666-43e71b8b525e",
-   "posted": "2026-09-09",
-   "posted_label": null,
-   "remote": true,
-   "source": "Lever",
-   "tier": "remote_global",
-   "category": "Backend",
-   "loc_kind": "Remote (India OK)",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-09-09"
   },
   {
    "id": "Supabase::4eb14408-51e6-4c58-812a-3782d5c0b045",
@@ -2144,7 +2190,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-02"
   },
   {
@@ -2167,15 +2213,15 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-01"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2194,11 +2240,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2240,29 +2286,6 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
-   "company": "HP",
-   "title": "Software Development Engineer- Frontend",
-   "location": "Bengaluru, Karnataka, India / Sant Cugat del Valles, Barcelona, Spain",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Development-Engineer--Frontend_3170250-1",
-   "posted": "2026-11-09",
-   "posted_label": "Posted 27 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": true,
-   "sort_date": "2026-11-09"
-  },
-  {
    "id": "Snowflake::b3fab313-f31f-44b6-8c32-222084f93259",
    "company": "Snowflake",
    "title": "Frontend Software Engineer– Cortex AI Apps",
@@ -2282,7 +2305,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-29"
   },
   {
@@ -2305,8 +2328,31 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-11"
+  },
+  {
+   "id": "100ms::72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+   "company": "100ms",
+   "title": "Product Engineer – Live Video(100ms.live)",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/100ms/72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Lever",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": 4,
+   "fit": "4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Bosch::744000160794268",
@@ -2328,7 +2374,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-10"
   },
   {
@@ -2351,7 +2397,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-09"
   },
   {
@@ -2374,7 +2420,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-23"
   },
   {
@@ -2401,6 +2447,29 @@
    "sort_date": "2026-08-18"
   },
   {
+   "id": "Apple::https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV",
+   "company": "Apple",
+   "title": "Software Engineer - Finance Data and Technology (FDT)",
+   "location": "Bengaluru (from posting)",
+   "url": "https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": true,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Amazon::10621187",
    "company": "Amazon",
    "title": "Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)",
@@ -2420,7 +2489,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -2443,7 +2512,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -2466,7 +2535,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-02"
   },
   {
@@ -2489,7 +2558,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-02"
   },
   {
@@ -2499,7 +2568,7 @@
    "location": "India, Bengaluru / India, Pune",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
    "posted": "2026-11-25",
-   "posted_label": "Posted 11 Days Ago",
+   "posted_label": "Posted 12 Days Ago",
    "remote": false,
    "source": "Workday",
    "tier": "mnc",
@@ -2512,7 +2581,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-25"
   },
   {
@@ -2535,7 +2604,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-24"
   },
   {
@@ -2558,7 +2627,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-23"
   },
   {
@@ -2581,7 +2650,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-18"
   },
   {
@@ -2604,7 +2673,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-16"
   },
   {
@@ -2627,7 +2696,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-13"
   },
   {
@@ -2650,7 +2719,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-13"
   },
   {
@@ -2673,7 +2742,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-10"
   },
   {
@@ -2696,7 +2765,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-03"
   },
   {
@@ -2719,7 +2788,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-03"
   },
   {
@@ -2742,7 +2811,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-28"
   },
   {
@@ -2765,7 +2834,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-27"
   },
   {
@@ -2788,7 +2857,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-26"
   },
   {
@@ -2811,7 +2880,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-26"
   },
   {
@@ -2834,7 +2903,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-26"
   },
   {
@@ -2857,7 +2926,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-23"
   },
   {
@@ -2880,7 +2949,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-23"
   },
   {
@@ -2903,7 +2972,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-14"
   },
   {
@@ -2926,7 +2995,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-12"
   },
   {
@@ -2949,7 +3018,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-10"
   },
   {
@@ -2972,7 +3041,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-07"
   },
   {
@@ -2995,7 +3064,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-07"
   },
   {
@@ -3018,7 +3087,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-07"
   },
   {
@@ -3041,7 +3110,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-07"
   },
   {
@@ -3064,7 +3133,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-07"
   },
   {
@@ -3087,7 +3156,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-06"
   },
   {
@@ -3110,7 +3179,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-02"
   },
   {
@@ -3133,7 +3202,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-30"
   },
   {
@@ -3156,7 +3225,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-28"
   },
   {
@@ -3179,7 +3248,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-24"
   },
   {
@@ -3202,7 +3271,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-23"
   },
   {
@@ -3225,7 +3294,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-18"
   },
   {
@@ -3248,7 +3317,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-06"
   },
   {
@@ -3271,7 +3340,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-24"
   },
   {
@@ -3294,7 +3363,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-14"
   },
   {
@@ -3317,7 +3386,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-04"
   },
   {
@@ -3340,7 +3409,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-18"
   },
   {
@@ -3363,7 +3432,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-04",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-18"
   }
  ],
@@ -3594,6 +3663,12 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -4308,7 +4383,7 @@
    "company": "100ms",
    "ok": true,
    "info": "lever:100ms",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Adobe",
@@ -4368,13 +4443,13 @@
    "company": "Apna",
    "ok": true,
    "info": "workable:apna",
-   "jobs": 2
+   "jobs": 4
   },
   {
    "company": "Apple",
    "ok": true,
    "info": "browser",
-   "jobs": 0
+   "jobs": 2
   },
   {
    "company": "Asana",
@@ -4428,13 +4503,13 @@
    "company": "Booking.com",
    "ok": true,
    "info": "jibe",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 26
+   "jobs": 27
   },
   {
    "company": "Brex",
@@ -4599,12 +4674,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
-   "jobs": 1
-  },
-  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4614,7 +4683,7 @@
    "company": "Fidelity",
    "ok": true,
    "info": "workday",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Figma",
@@ -4704,7 +4773,7 @@
    "company": "HP",
    "ok": true,
    "info": "workday",
-   "jobs": 6
+   "jobs": 5
   },
   {
    "company": "Harness",
@@ -4722,13 +4791,13 @@
    "company": "Hevo Data",
    "ok": true,
    "info": "lever:hevodata",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "HighLevel",
    "ok": true,
    "info": "lever",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "InMobi / Glance",
@@ -4902,7 +4971,7 @@
    "company": "NVIDIA",
    "ok": true,
    "info": "workday",
-   "jobs": 6
+   "jobs": 5
   },
   {
    "company": "Navi",
@@ -4986,7 +5055,7 @@
    "company": "PayPal",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Perplexity",
@@ -5100,7 +5169,7 @@
    "company": "SAP Labs",
    "ok": true,
    "info": "browser",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "STAGE",
