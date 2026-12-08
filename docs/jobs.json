@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-07 09:52 UTC",
+  "updated": "2026-12-08 02:59 UTC",
   "count": 96,
   "stretch": 53,
-  "new": 28,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "new": 9,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -281,7 +281,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-14"
   },
   {
@@ -304,7 +304,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-14"
   },
   {
@@ -396,7 +396,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-17"
   },
   {
@@ -446,6 +446,29 @@
    "sort_date": "2026-08-31"
   },
   {
+   "id": "GitLab::8698330002",
+   "company": "GitLab",
+   "title": "Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "location": "Remote, Canada",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+   "posted": "2026-08-20",
+   "posted_label": null,
+   "remote": true,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-08",
+   "is_new": true,
+   "sort_date": "2026-08-20"
+  },
+  {
    "id": "Plane::09c61871-310a-4f2d-b622-755ee9275ea5",
    "company": "Plane",
    "title": "Software Engineer, Frontend (React)",
@@ -467,6 +490,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
+   "company": "Finni Health (YC)",
+   "title": "Full-Stack Software Developer 2",
+   "location": "Remote (from posting)",
+   "url": "https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": 1,
+   "fit": "SDE-2 · Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-08",
+   "is_new": true,
+   "sort_date": "2026-12-08"
   },
   {
    "id": "Apna::3CC1BC19CF",
@@ -511,7 +557,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-05"
   },
   {
@@ -534,7 +580,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-05"
   },
   {
@@ -649,7 +695,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-27"
   },
   {
@@ -672,7 +718,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-27"
   },
   {
@@ -741,7 +787,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-19"
   },
   {
@@ -764,7 +810,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-18"
   },
   {
@@ -819,7 +865,7 @@
    "title": "Full Stack Java Developer",
    "location": "New York, New York, United States of America",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-07",
+   "posted": "2026-11-08",
    "posted_label": "Posted 30+ Days Ago",
    "remote": false,
    "source": "Workday",
@@ -834,7 +880,7 @@
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-11-07"
+   "sort_date": "2026-11-08"
   },
   {
    "id": "Elastic::8281841",
@@ -1067,11 +1113,11 @@
    "sort_date": "2026-10-02"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1090,11 +1136,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1132,7 +1178,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-16"
   },
   {
@@ -1274,6 +1320,29 @@
    "sort_date": "2026-08-14"
   },
   {
+   "id": "Uber::303669",
+   "company": "Uber",
+   "title": "Applications Developer I",
+   "location": "Bengaluru, Karnataka, India / India",
+   "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/303669",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Oracle HCM",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-08",
+   "is_new": true,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Apna::3EA6F83977",
    "company": "Apna",
    "title": "Software Developer",
@@ -1295,52 +1364,6 @@
    "first_seen": "2026-12-07",
    "is_new": true,
    "sort_date": "2026-12-07"
-  },
-  {
-   "id": "Fidelity::/job/Bangalore-Karnataka/Software-Engineer_2134765-1",
-   "company": "Fidelity",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka",
-   "url": "https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Bangalore-Karnataka/Software-Engineer_2134765-1",
-   "posted": "2026-12-07",
-   "posted_label": "Posted Today",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-07",
-   "is_new": true,
-   "sort_date": "2026-12-07"
-  },
-  {
-   "id": "Oracle::352828",
-   "company": "Oracle",
-   "title": "Application Solution Developer 1",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-   "posted": "2026-12-04",
-   "posted_label": null,
-   "remote": false,
-   "source": "Oracle HCM",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 0,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": true,
-   "sort_date": "2026-12-04"
   },
   {
    "id": "Goldman Sachs::https://higher.gs.com/roles/185273",
@@ -1707,7 +1730,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-22"
   },
   {
@@ -1776,7 +1799,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-01"
   },
   {
@@ -1868,7 +1891,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-09-17"
   },
   {
@@ -1960,7 +1983,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-24"
   },
   {
@@ -1987,27 +2010,27 @@
    "sort_date": "2026-12-07"
   },
   {
-   "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka",
-   "company": "Lowe's India",
-   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+   "id": "Beam (YC)::https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
+   "company": "Beam (YC)",
+   "title": "Distributed Systems Engineer",
    "location": "Bengaluru (from posting)",
-   "url": "https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka",
+   "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
    "posted": null,
    "posted_label": null,
    "remote": false,
    "source": "career page (browser)",
-   "tier": "mnc",
+   "tier": "startup",
    "category": "Backend",
    "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
+   "min_years": 3,
+   "fit": "3+ yrs",
    "entry": false,
    "stretch": false,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-05",
    "is_new": false,
-   "sort_date": "2026-12-04"
+   "sort_date": "2026-12-05"
   },
   {
    "id": "Sarvam AI::f46a00ea-a25b-478d-92b9-7a2deb129f5b",
@@ -2052,31 +2075,8 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
-   "sort_date": "2026-11-25"
-  },
-  {
-   "id": "HP::/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
-   "company": "HP",
-   "title": "Backend Developer ( Go Lang)",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Application-Engineer_3165857",
-   "posted": "2026-11-07",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-11-07"
+   "sort_date": "2026-11-25"
   },
   {
    "id": "Sarvam AI::fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
@@ -2098,7 +2098,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-29"
   },
   {
@@ -2236,30 +2236,7 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
-   "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Brex::8939938002",
-   "company": "Brex",
-   "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
-   "posted": "2026-11-12",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": 4,
-   "fit": "SDE-2 · 4+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": true,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-11-12"
   },
   {
@@ -2282,7 +2259,30 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
+   "sort_date": "2026-11-12"
+  },
+  {
+   "id": "Brex::8939938002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": false,
    "sort_date": "2026-11-12"
   },
   {
@@ -2443,7 +2443,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-08-18"
   },
   {
@@ -3666,12 +3666,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": false,
-   "info": "RuntimeError: no job links found on page (site layout may have changed)",
-   "jobs": 0
-  },
-  {
    "company": "Fello",
    "ok": false,
    "info": "no board found for slugs ['fello']",
@@ -4449,7 +4443,7 @@
    "company": "Apple",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Asana",
@@ -4674,6 +4668,12 @@
    "jobs": 0
   },
   {
+   "company": "Expedia Group",
+   "ok": true,
+   "info": "browser",
+   "jobs": 1
+  },
+  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4683,7 +4683,7 @@
    "company": "Fidelity",
    "ok": true,
    "info": "workday",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Figma",
@@ -4725,7 +4725,7 @@
    "company": "GitLab",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 2
+   "jobs": 3
   },
   {
    "company": "Glean",
@@ -4737,7 +4737,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "Google",
@@ -4773,7 +4773,7 @@
    "company": "HP",
    "ok": true,
    "info": "workday",
-   "jobs": 5
+   "jobs": 4
   },
   {
    "company": "Harness",
@@ -4863,7 +4863,7 @@
    "company": "Lowe's India",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Lyft",
@@ -4905,7 +4905,7 @@
    "company": "Meta",
    "ok": true,
    "info": "browser",
-   "jobs": 0
+   "jobs": 2
   },
   {
    "company": "Microsoft",
@@ -5043,7 +5043,7 @@
    "company": "Oracle",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Outmarket AI",
@@ -5343,7 +5343,7 @@
    "company": "Uber",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Unacademy",
@@ -5433,7 +5433,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 8
+   "jobs": 9
   },
   {
    "company": "Zania",
