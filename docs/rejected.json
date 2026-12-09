@@ -16,16 +16,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
  },
  {
   "company": "Affirm",
@@ -44,16 +44,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
  },
  {
   "company": "Affirm",
@@ -574,11 +574,32 @@
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005"
  },
  {
+  "company": "Goldman Sachs",
+  "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
+  "location": "Bengaluru·India | ·Associate",
+  "why": "asks 6+ years",
+  "url": "https://higher.gs.com/roles/185889"
+ },
+ {
+  "company": "HP",
+  "title": "Agentic AI Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 10+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
+ },
+ {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "HP",
@@ -586,20 +607,6 @@
   "location": "2 Locations",
   "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
-  "title": "Agentic AI Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -674,16 +681,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -700,25 +707,11 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "NVIDIA",
-  "title": "System Software Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -735,11 +728,18 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
  },
  {
-  "company": "Nucleo (YC)",
-  "title": "AI Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/nucleo/jobs/SqQtFek-ai-engineer"
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Okta",
