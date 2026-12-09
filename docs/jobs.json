@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-08 02:59 UTC",
-  "count": 96,
-  "stretch": 53,
-  "new": 9,
+  "updated": "2026-12-09 00:07 UTC",
+  "count": 100,
+  "stretch": 52,
+  "new": 16,
   "sources_ok": 183,
   "sources_failed": 156
  },
@@ -865,7 +865,7 @@
    "title": "Full Stack Java Developer",
    "location": "New York, New York, United States of America",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-08",
+   "posted": "2026-11-09",
    "posted_label": "Posted 30+ Days Ago",
    "remote": false,
    "source": "Workday",
@@ -880,7 +880,7 @@
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-11-08"
+   "sort_date": "2026-11-09"
   },
   {
    "id": "Elastic::8281841",
@@ -1067,6 +1067,29 @@
    "sort_date": "2026-10-15"
   },
   {
+   "id": "Adyen::8105757",
+   "company": "Adyen",
+   "title": "Software Engineer (Full-Stack)",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8105757",
+   "posted": "2026-10-09",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-10-09"
+  },
+  {
    "id": "Asana::8264089",
    "company": "Asana",
    "title": "Fullstack Engineer",
@@ -1088,29 +1111,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-10-08"
-  },
-  {
-   "id": "Spotify::9899871a-4307-4367-9f74-039569d7a650",
-   "company": "Spotify",
-   "title": "Full Stack Engineer - Music",
-   "location": "New York, NY (Remote)",
-   "url": "https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650",
-   "posted": "2026-10-02",
-   "posted_label": null,
-   "remote": true,
-   "source": "Lever",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-02"
   },
   {
    "id": "Stripe::8214616",
@@ -1320,6 +1320,121 @@
    "sort_date": "2026-08-14"
   },
   {
+   "id": "Goldman Sachs::https://higher.gs.com/roles/189478",
+   "company": "Goldman Sachs",
+   "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru·India | ·Associate",
+   "url": "https://higher.gs.com/roles/189478",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 1,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-09"
+  },
+  {
+   "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02706730/Software-Engineer",
+   "company": "Lowe's India",
+   "title": "Software Engineer",
+   "location": "Bengaluru (from posting)",
+   "url": "https://talent.lowes.com/in/en/job/JR-02706730/Software-Engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-09"
+  },
+  {
+   "id": "Amazon::10623018",
+   "company": "Amazon",
+   "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
+   "posted": "2026-12-08",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-08"
+  },
+  {
+   "id": "Microsoft::1970393557051010",
+   "company": "Microsoft",
+   "title": "Software Engineer",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051010",
+   "posted": "2026-12-08",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-08"
+  },
+  {
+   "id": "Microsoft::1970393557113347",
+   "company": "Microsoft",
+   "title": "Software Engineering",
+   "location": "India, Multiple Locations, Multiple Locations / India, Karnataka, Bangalore / India, Telangana, Hyderabad",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113347",
+   "posted": "2026-12-08",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-08"
+  },
+  {
    "id": "Uber::303669",
    "company": "Uber",
    "title": "Applications Developer I",
@@ -1481,29 +1596,6 @@
    "sort_date": "2026-12-03"
   },
   {
-   "id": "Microsoft::1970393557108813",
-   "company": "Microsoft",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations / India, Telangana, Hyderabad / India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557108813",
-   "posted": "2026-12-01",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-01"
-  },
-  {
    "id": "Supabase::d0d03493-8266-4cbc-ae78-cef4195e171d",
    "company": "Supabase",
    "title": "Software Engineer - Pipelines",
@@ -1619,6 +1711,29 @@
    "sort_date": "2026-11-16"
   },
   {
+   "id": "Intel::/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
+   "company": "Intel",
+   "title": "System Debug Software Engineer",
+   "location": "India, Bangalore",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/System-Debug-Software-Engineer_JR0289184",
+   "posted": "2026-11-13",
+   "posted_label": "Posted 26 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-13"
+  },
+  {
    "id": "Qualcomm::446721997186",
    "company": "Qualcomm",
    "title": "Associate Engineer",
@@ -1684,7 +1799,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-06",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-28"
   },
   {
@@ -2010,32 +2125,9 @@
    "sort_date": "2026-12-07"
   },
   {
-   "id": "Beam (YC)::https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
-   "company": "Beam (YC)",
-   "title": "Distributed Systems Engineer",
-   "location": "Bengaluru (from posting)",
-   "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-12-05"
-  },
-  {
    "id": "Sarvam AI::f46a00ea-a25b-478d-92b9-7a2deb129f5b",
    "company": "Sarvam AI",
-   "title": "Backend Engineer - API Team",
+   "title": "Software Development Engineer 2, API",
    "location": "Bengaluru / India",
    "url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
    "posted": "2026-12-03",
@@ -2046,10 +2138,10 @@
    "category": "Backend",
    "loc_kind": "Bangalore",
    "min_years": null,
-   "fit": "Check experience",
+   "fit": "SDE-2 · Check experience",
    "entry": false,
    "stretch": false,
-   "level2": false,
+   "level2": true,
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
@@ -2081,7 +2173,7 @@
   {
    "id": "Sarvam AI::fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
    "company": "Sarvam AI",
-   "title": "SDE2 - API Platform",
+   "title": "Software Development Engineer 2, API Platform",
    "location": "Bengaluru / India",
    "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
    "posted": "2026-10-29",
@@ -2150,7 +2242,7 @@
   {
    "id": "Sarvam AI::0371342b-5cb8-487b-9310-4d0eb5b37f47",
    "company": "Sarvam AI",
-   "title": "Software Engineer - Model API Platform",
+   "title": "Software Development Engineer 2, Model API Platform",
    "location": "Bengaluru / India",
    "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
    "posted": "2026-10-13",
@@ -2161,10 +2253,10 @@
    "category": "Backend",
    "loc_kind": "Bangalore",
    "min_years": null,
-   "fit": "Check experience",
+   "fit": "SDE-2 · Check experience",
    "entry": false,
    "stretch": false,
-   "level2": false,
+   "level2": true,
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
@@ -2447,6 +2539,52 @@
    "sort_date": "2026-08-18"
   },
   {
+   "id": "Amazon::10622990",
+   "company": "Amazon",
+   "title": "Software Development Engineer, Vendor Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience",
+   "posted": "2026-12-08",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-08"
+  },
+  {
+   "id": "Amazon::10623362",
+   "company": "Amazon",
+   "title": "Software Development Engineer, Amazon",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon",
+   "posted": "2026-12-08",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": true,
+   "sort_date": "2026-12-08"
+  },
+  {
    "id": "Apple::https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV",
    "company": "Apple",
    "title": "Software Engineer - Finance Data and Technology (FDT)",
@@ -2560,29 +2698,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 12 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -3181,52 +3296,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-10-02"
-  },
-  {
-   "id": "Databricks::8829029002",
-   "company": "Databricks",
-   "title": "Software Engineer (Infrastructure)",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-   "posted": "2026-09-30",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-30"
-  },
-  {
-   "id": "Amazon::10561925",
-   "company": "Amazon",
-   "title": "Software Engineer, Selection Monitoring, Selection Monitoring",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10561925/software-engineer-selection-monitoring-selection-monitoring",
-   "posted": "2026-09-28",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-28"
   },
   {
    "id": "Amazon::10558895",
@@ -4389,7 +4458,7 @@
    "company": "Adyen",
    "ok": true,
    "info": "greenhouse:adyen",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Affirm",
@@ -4425,7 +4494,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 48
+   "jobs": 51
   },
   {
    "company": "American Express",
@@ -4503,7 +4572,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 27
+   "jobs": 26
   },
   {
    "company": "Brex",
@@ -4593,7 +4662,7 @@
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Datadog",
@@ -4737,7 +4806,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 3
+   "jobs": 4
   },
   {
    "company": "Google",
@@ -4821,7 +4890,7 @@
    "company": "Intercom",
    "ok": true,
    "info": "greenhouse:intercom",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Intuit",
@@ -4863,7 +4932,7 @@
    "company": "Lowe's India",
    "ok": true,
    "info": "browser",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Lyft",
@@ -4911,7 +4980,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Mindtickle",
@@ -4935,7 +5004,7 @@
    "company": "MongoDB",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 4
+   "jobs": 5
   },
   {
    "company": "Monzo",
@@ -5037,7 +5106,7 @@
    "company": "OpenAI",
    "ok": true,
    "info": "ashby:openai",
-   "jobs": 31
+   "jobs": 30
   },
   {
    "company": "Oracle",
@@ -5109,7 +5178,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Ramp",
@@ -5253,7 +5322,7 @@
    "company": "Spotify",
    "ok": true,
    "info": "lever:spotify",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Squarespace",
@@ -5289,7 +5358,7 @@
    "company": "Supabase",
    "ok": true,
    "info": "ashby:supabase",
-   "jobs": 18
+   "jobs": 17
   },
   {
    "company": "Target",
@@ -5433,7 +5502,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Zania",
@@ -5463,7 +5532,7 @@
    "company": "Zscaler",
    "ok": true,
    "info": "greenhouse:zscaler",
-   "jobs": 5
+   "jobs": 3
   },
   {
    "company": "n8n",
