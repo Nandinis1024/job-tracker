@@ -16,23 +16,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote US | Remote Canada, Remote US",
-  "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
- },
- {
-  "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Ads Platform)",
   "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "title": "Software Engineer II, Fullstack (Ads Platform)",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
  },
  {
   "company": "Affirm",
@@ -40,6 +33,13 @@
   "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (App Experience)",
+  "location": "Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
@@ -72,23 +72,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
-  "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
- },
- {
-  "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Repayment UX)",
   "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-  "location": "Remote US",
+  "title": "Software Engineer II, Fullstack (Repayment UX)",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
@@ -96,6 +89,13 @@
   "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+  "location": "Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
  },
  {
   "company": "Affirm",
@@ -596,17 +596,17 @@
  },
  {
   "company": "HP",
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
   "why": "asks 5+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
-  "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "Hevo Data",
@@ -1209,6 +1209,13 @@
   "location": "Remote (from posting)",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/voltic/jobs/TZ0KKRI-asymmetric-upside-engineering"
+ },
+ {
+  "company": "Wasmer (YC)",
+  "title": "Compiler Engineer (Rust)",
+  "location": "Remote (from posting) India",
+  "why": "asks 6+ years",
+  "url": "https://www.ycombinator.com/companies/wasmer/jobs/YbPs8x9eR-compiler-engineer-rust"
  },
  {
   "company": "Zscaler",

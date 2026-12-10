@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-09 12:48 UTC",
-  "count": 94,
+  "updated": "2026-12-10 04:11 UTC",
+  "count": 97,
   "stretch": 50,
-  "new": 16,
+  "new": 13,
   "sources_ok": 183,
   "sources_failed": 156
  },
@@ -448,7 +448,7 @@
   {
    "id": "GitLab::8698330002",
    "company": "GitLab",
-   "title": "Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",
+   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
    "location": "Remote, Canada",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
    "posted": "2026-08-20",
@@ -490,6 +490,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-08-14"
+  },
+  {
+   "id": "Atlassian::31101",
+   "company": "Atlassian",
+   "title": "Full Stack Software Engineer (Multiple Positions)",
+   "location": "San Francisco - United States -   San Francisco, California 94104 United States / Remote - Remote",
+   "url": "https://www.atlassian.com/company/careers/details/31101",
+   "posted": null,
+   "posted_label": null,
+   "remote": true,
+   "source": "atlassian.com",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-10",
+   "is_new": true,
+   "sort_date": "2026-12-10"
   },
   {
    "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
@@ -534,7 +557,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-07"
   },
   {
@@ -998,11 +1021,11 @@
    "sort_date": "2026-10-16"
   },
   {
-   "id": "Affirm::8017340003",
+   "id": "Affirm::8017342003",
    "company": "Affirm",
    "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote US | Remote Canada, Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
+   "location": "Remote Canada | Remote Canada, Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
    "posted": "2026-10-15",
    "posted_label": null,
    "remote": true,
@@ -1021,11 +1044,11 @@
    "sort_date": "2026-10-15"
   },
   {
-   "id": "Affirm::8017342003",
+   "id": "Affirm::8017340003",
    "company": "Affirm",
    "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote Canada | Remote Canada, Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
+   "location": "Remote US | Remote Canada, Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
    "posted": "2026-10-15",
    "posted_label": null,
    "remote": true,
@@ -1090,11 +1113,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1113,11 +1136,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1431,8 +1454,31 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-07"
+  },
+  {
+   "id": "Oracle::352946",
+   "company": "Oracle",
+   "title": "Software Developer Engineer",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352946",
+   "posted": "2026-12-05",
+   "posted_label": null,
+   "remote": false,
+   "source": "Oracle HCM",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-10",
+   "is_new": true,
+   "sort_date": "2026-12-05"
   },
   {
    "id": "Supabase::58bdebab-b544-41df-8c25-de6c7ba60723",
@@ -1918,6 +1964,29 @@
    "sort_date": "2026-09-17"
   },
   {
+   "id": "Qualcomm::446721052756",
+   "company": "Qualcomm",
+   "title": "XR Software Engineer (All Levels - Multiple Positions)",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721052756",
+   "posted": "2026-09-11",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-09-11"
+  },
+  {
    "id": "AiPrise::3763c791-a387-4078-9ca4-00cbfbf9b1a6",
    "company": "AiPrise",
    "title": "Software Engineer I (Bangalore, India)",
@@ -1983,7 +2052,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-07"
   },
   {
@@ -2171,11 +2240,11 @@
    "sort_date": "2026-09-01"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2194,11 +2263,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2305,7 +2374,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-07"
   },
   {
@@ -2466,7 +2535,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-07",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-07"
   },
   {
@@ -4352,7 +4421,7 @@
    "company": "Atlassian",
    "ok": true,
    "info": "atlassian",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Atlys",
@@ -4928,7 +4997,7 @@
    "company": "Oracle",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Outmarket AI",
@@ -4994,7 +5063,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 8
+   "jobs": 9
   },
   {
    "company": "Ramp",
@@ -5318,7 +5387,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Zania",
