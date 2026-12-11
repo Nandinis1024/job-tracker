@@ -16,16 +16,23 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Ads Platform)",
+  "location": "Remote US | Remote Canada, Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (Ads Platform)",
   "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Ads Platform)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "title": "Software Engineer II, Fullstack (App Experience)",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
@@ -36,10 +43,10 @@
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003"
  },
  {
   "company": "Affirm",
@@ -72,23 +79,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
-  "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
- },
- {
-  "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Repayment UX)",
   "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-  "location": "Remote Canada | Remote US",
+  "title": "Software Engineer II, Fullstack (Repayment UX)",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
@@ -96,6 +96,13 @@
   "location": "Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+  "location": "Remote Canada | Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003"
  },
  {
   "company": "Affirm",
@@ -196,25 +203,11 @@
   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016820"
  },
  {
-  "company": "Apna",
-  "title": "Full Stack Developer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "old (2026-03-18)",
-  "url": "https://apply.workable.com/apna/j/5883933961/"
- },
- {
   "company": "Autoace (YC)",
   "title": "Software Engineer (Full-Stack)",
   "location": "",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
- },
- {
-  "company": "Beam (YC)",
-  "title": "Distributed Systems Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer"
  },
  {
   "company": "Besimple Ai (YC)",
@@ -505,10 +498,17 @@
  },
  {
   "company": "Databricks",
-  "title": "Software Engineer, Web Products",
-  "location": "Mountain View, California",
-  "why": "asks 4+ years",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635225002"
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "location": "Bengaluru, India | Karnataka, India",
+  "why": "asks 6+ years",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
+ },
+ {
+  "company": "Databricks",
+  "title": "Evergreen - AI Engineer, AI FDE",
+  "location": "Mumbai, India | Karnataka, India",
+  "why": "not a software title",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
  },
  {
   "company": "Drivetrain",
@@ -530,13 +530,6 @@
   "location": "United States (Remote)",
   "why": "old (2025-04-05)",
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
- },
- {
-  "company": "Expedia Group",
-  "title": "Oracle Cloud EPM TRCS Engineer",
-  "location": "India - Bangalore | Technology",
-  "why": "asks 7+ years",
-  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
  },
  {
   "company": "Figma",
@@ -582,30 +575,30 @@
  },
  {
   "company": "HP",
-  "title": "Agentic AI Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 10+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Agentic AI Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "not a software title",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
  },
  {
   "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
+  "why": "not a software title",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
@@ -621,13 +614,6 @@
   "location": "Bangalore, India",
   "why": "old (2026-07-27)",
   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a"
- },
- {
-  "company": "InMobi / Glance",
-  "title": "SDE II - AI",
-  "location": "Bangalore",
-  "why": "old (2026-07-20)",
-  "url": "https://job-boards.greenhouse.io/inmobi/jobs/8073988"
  },
  {
   "company": "Linear",
@@ -681,16 +667,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
@@ -707,11 +693,25 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+  "company": "NVIDIA",
+  "title": "System Software Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -726,20 +726,6 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Okta",
@@ -987,6 +973,13 @@
   "url": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682"
  },
  {
+  "company": "SAP Labs",
+  "title": "AI Backend Engineer",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/"
+ },
+ {
   "company": "Sarvam AI",
   "title": "Platform Engineer, AI Infrastructure",
   "location": "Bengaluru / Chennai / India",
@@ -1009,17 +1002,17 @@
  },
  {
   "company": "Signoz (YC)",
-  "title": "Exceptional Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
+  "title": "Growth Engineer, Open Source",
+  "location": "Bengaluru (from posting)",
+  "why": "not a software title",
+  "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
  },
  {
   "company": "Signoz (YC)",
-  "title": "Growth Engineer, Open Source",
-  "location": "Remote (from posting) India",
+  "title": "Exceptional Engineer",
+  "location": "Bengaluru (from posting)",
   "why": "not a software title",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
+  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
  },
  {
   "company": "Snowflake",
@@ -1027,13 +1020,6 @@
   "location": "US-CA-Menlo Park / United States (Remote)",
   "why": "asks 4+ years",
   "url": "https://jobs.ashbyhq.com/snowflake/a51a1e30-94ec-4550-b39f-90ef328dfa87"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",
