@@ -189,25 +189,25 @@
   "url": "https://www.amazon.jobs/en/jobs/10486982/software-development-engineer-fba"
  },
  {
-  "company": "American Express",
-  "title": "Associate-Tech Ops Engineering",
-  "location": "Bengaluru, KA, India",
-  "why": "not a software title",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016825"
- },
- {
-  "company": "American Express",
-  "title": "Associate-Tech Ops Engineering",
-  "location": "Bengaluru, KA, India",
-  "why": "not a software title",
-  "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016820"
- },
- {
   "company": "Autoace (YC)",
   "title": "Software Engineer (Full-Stack)",
   "location": "",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
+ },
+ {
+  "company": "Autostep (YC)",
+  "title": "SWE/AI Engineer/FDE Contractor",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
+ },
+ {
+  "company": "Beam (YC)",
+  "title": "Distributed Systems Engineer",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer"
  },
  {
   "company": "Besimple Ai (YC)",
@@ -222,13 +222,6 @@
   "location": "Bangalore, India",
   "why": "asks 5+ years",
   "url": "https://jobs.booking.com/booking/jobs/30416"
- },
- {
-  "company": "Bosch",
-  "title": "Python_Fullstack_And_Cloud_Developer",
-  "location": "bangalore, , India",
-  "why": "asks 4+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160790108-python-fullstack-and-cloud-developer"
  },
  {
   "company": "Bosch",
@@ -532,6 +525,13 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
+ },
+ {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -576,9 +576,16 @@
  {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "HP",
@@ -586,20 +593,6 @@
   "location": "2 Locations",
   "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
-  "title": "Agentic AI Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Agentic-AI-Engineer_3164655-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -667,16 +660,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -732,7 +725,7 @@
   "title": "Demo Engineering Developer",
   "location": "Bengaluru, India",
   "why": "asks 5+ years",
-  "url": "https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182"
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182"
  },
  {
   "company": "OpenAI",
@@ -932,17 +925,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "WLAN- Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334036"
- },
- {
-  "company": "Qualcomm",
   "title": "2027 Campus Hire_ System Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721334828"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "WLAN- Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446721334036"
  },
  {
   "company": "Robinhood",
@@ -971,13 +964,6 @@
   "location": "Remote",
   "why": "old (2026-03-23)",
   "url": "https://careers.roblox.com/jobs/7736682?gh_jid=7736682"
- },
- {
-  "company": "SAP Labs",
-  "title": "AI Backend Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/"
  },
  {
   "company": "Sarvam AI",
@@ -1188,13 +1174,6 @@
   "location": "Hybrid - San Francisco, New York City | Office - New York Ci",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004"
- },
- {
-  "company": "Voltic (YC)",
-  "title": "Asymmetric Upside Engineering",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/voltic/jobs/TZ0KKRI-asymmetric-upside-engineering"
  },
  {
   "company": "Wasmer (YC)",

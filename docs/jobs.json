@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-11 06:38 UTC",
-  "count": 95,
-  "stretch": 48,
-  "new": 12,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "updated": "2026-12-12 06:35 UTC",
+  "count": 97,
+  "stretch": 47,
+  "new": 9,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -446,10 +446,56 @@
    "sort_date": "2026-08-14"
   },
   {
+   "id": "Youshift (YC)::https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
+   "company": "Youshift (YC)",
+   "title": "Product Engineer (ES)",
+   "location": "Remote (from posting)",
+   "url": "https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Abroad remote (check eligibility)",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "sort_date": "2026-12-12"
+  },
+  {
+   "id": "Deliveroo::8476426",
+   "company": "Deliveroo",
+   "title": "Software Engineer II - Full-Stack (User Data & Service team)",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8476426",
+   "posted": "2026-12-11",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "SDE-2 · Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "sort_date": "2026-12-11"
+  },
+  {
    "id": "Inlet 2 (YC)::https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer",
    "company": "Inlet 2 (YC)",
    "title": "Founding Engineer",
-   "location": "Bengaluru (from posting)",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer",
    "posted": null,
    "posted_label": null,
@@ -457,7 +503,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Bangalore",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": null,
    "fit": "Check experience",
    "entry": false,
@@ -495,7 +541,7 @@
    "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
    "company": "Finni Health (YC)",
    "title": "Full-Stack Software Developer 2",
-   "location": "Bengaluru (from posting)",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
    "posted": null,
    "posted_label": null,
@@ -503,7 +549,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Bangalore",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": 1,
    "fit": "SDE-2 · Entry-level match",
    "entry": true,
@@ -541,7 +587,7 @@
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "company": "Entangl (YC)",
    "title": "Full Stack Engineer",
-   "location": "Bengaluru (from posting)",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "posted": null,
    "posted_label": null,
@@ -549,7 +595,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Bangalore",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": null,
    "fit": "Check experience",
    "entry": false,
@@ -564,7 +610,7 @@
    "id": "Maintouch (YC)::https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
    "company": "Maintouch (YC)",
    "title": "Full-Stack Engineer (Remote)",
-   "location": "Bengaluru (from posting)",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
    "posted": null,
    "posted_label": null,
@@ -572,7 +618,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Bangalore",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": 2,
    "fit": "2+ yrs",
    "entry": false,
@@ -819,7 +865,7 @@
    "title": "Full Stack Java Developer",
    "location": "New York, New York, United States of America",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-11",
+   "posted": "2026-11-12",
    "posted_label": "Posted 30+ Days Ago",
    "remote": false,
    "source": "Workday",
@@ -834,7 +880,7 @@
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-11-11"
+   "sort_date": "2026-11-12"
   },
   {
    "id": "Elastic::8281841",
@@ -998,11 +1044,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1021,11 +1067,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1205,16 +1251,39 @@
    "sort_date": "2026-08-14"
   },
   {
-   "id": "Autostep (YC)::https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor",
-   "company": "Autostep (YC)",
-   "title": "SWE/AI Engineer/FDE Contractor",
-   "location": "Bengaluru (from posting)",
-   "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor",
-   "posted": null,
+   "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
+   "company": "Clerk",
+   "title": "Developer Success Engineer",
+   "location": "Remote or In-Office in San Francisco / United States",
+   "url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
+   "posted": "2026-12-11",
+   "posted_label": null,
+   "remote": true,
+   "source": "Ashby",
+   "tier": "remote_global",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "sort_date": "2026-12-11"
+  },
+  {
+   "id": "Microsoft::1970393556913319",
+   "company": "Microsoft",
+   "title": "Software Engineer",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
+   "posted": "2026-12-11",
    "posted_label": null,
    "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
+   "source": "Eightfold",
+   "tier": "mnc",
    "category": "Software Engineer (general)",
    "loc_kind": "Bangalore",
    "min_years": null,
@@ -1223,8 +1292,8 @@
    "stretch": false,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-11",
-   "is_new": true,
+   "first_seen": "2026-12-04",
+   "is_new": false,
    "sort_date": "2026-12-11"
   },
   {
@@ -1274,29 +1343,6 @@
    "sort_date": "2026-12-10"
   },
   {
-   "id": "Twilio::8003041",
-   "company": "Twilio",
-   "title": "Software Engineer (L2), Applied Search",
-   "location": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
-   "posted": "2026-12-10",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Remote (India OK)",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-11",
-   "is_new": true,
-   "sort_date": "2026-12-10"
-  },
-  {
    "id": "Amazon::10623018",
    "company": "Amazon",
    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
@@ -1316,7 +1362,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-08"
   },
   {
@@ -1339,7 +1385,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-08"
   },
   {
@@ -1362,7 +1408,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-08"
   },
   {
@@ -1987,27 +2033,27 @@
    "sort_date": "2026-08-24"
   },
   {
-   "id": "Beam (YC)::https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
-   "company": "Beam (YC)",
-   "title": "Distributed Systems Engineer",
+   "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/",
+   "company": "SAP Labs",
+   "title": "AI Backend Engineer",
    "location": "Bengaluru (from posting)",
-   "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
+   "url": "https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/",
    "posted": null,
    "posted_label": null,
    "remote": false,
    "source": "career page (browser)",
-   "tier": "startup",
+   "tier": "mnc",
    "category": "Backend",
    "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs",
+   "min_years": null,
+   "fit": "Check experience",
    "entry": false,
    "stretch": false,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-07",
    "is_new": false,
-   "sort_date": "2026-12-05"
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Sarvam AI::f46a00ea-a25b-478d-92b9-7a2deb129f5b",
@@ -2194,11 +2240,11 @@
    "sort_date": "2026-09-01"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2217,11 +2263,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2424,6 +2470,29 @@
    "sort_date": "2026-08-18"
   },
   {
+   "id": "Amazon::10590906",
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech",
+   "posted": "2026-12-11",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-12",
+   "is_new": true,
+   "sort_date": "2026-12-11"
+  },
+  {
    "id": "Amazon::10622990",
    "company": "Amazon",
    "title": "Software Development Engineer, Vendor Experience",
@@ -2443,7 +2512,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-08"
   },
   {
@@ -2466,7 +2535,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-09",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-08"
   },
   {
@@ -3045,29 +3114,6 @@
    "sort_date": "2026-10-07"
   },
   {
-   "id": "Amazon::10570699",
-   "company": "Amazon",
-   "title": "Software Development Engineer, AWS DynamoDB",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10570699/software-development-engineer-aws-dynamodb",
-   "posted": "2026-10-06",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-06"
-  },
-  {
    "id": "Amazon::10568413",
    "company": "Amazon",
    "title": "Software Development Engineer, Amazon Flex",
@@ -3158,29 +3204,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-23"
-  },
-  {
-   "id": "Amazon::10553122",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Buyer Fraud Prevention",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10553122/software-development-engineer-buyer-fraud-prevention",
-   "posted": "2026-09-18",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-18"
   },
   {
    "id": "Amazon::10530754",
@@ -3525,12 +3548,6 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
-   "jobs": 0
-  },
-  {
-   "company": "Expedia Group",
-   "ok": false,
-   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -4293,13 +4310,13 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "company": "American Express",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 3
+   "jobs": 1
   },
   {
    "company": "Apna",
@@ -4371,7 +4388,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 26
+   "jobs": 25
   },
   {
    "company": "Brex",
@@ -4419,7 +4436,7 @@
    "company": "Clerk",
    "ok": true,
    "info": "ashby:clerk",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Cloudflare",
@@ -4473,7 +4490,7 @@
    "company": "Deliveroo",
    "ok": true,
    "info": "greenhouse:deliveroo",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "DevRev",
@@ -4534,6 +4551,12 @@
    "ok": true,
    "info": "ashby:even",
    "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": true,
+   "info": "browser",
+   "jobs": 1
   },
   {
    "company": "Fampay",
@@ -4635,7 +4658,7 @@
    "company": "HP",
    "ok": true,
    "info": "workday",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "Harness",
@@ -4773,7 +4796,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 3
   },
   {
    "company": "Mindtickle",
@@ -5199,7 +5222,7 @@
    "company": "Twilio",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Uber",
