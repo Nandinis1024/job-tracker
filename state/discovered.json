@@ -187,18 +187,6 @@
   "bamboohr",
   "zepto"
  ],
- "CrewAI": [
-  "workable",
-  "crewai"
- ],
- "Writesonic": [
-  "workable",
-  "writesonic"
- ],
- "Apna": [
-  "workable",
-  "apna"
- ],
  "Figma": [
   "greenhouse",
   "figma"
@@ -474,5 +462,9 @@
  "Gushwork": [
   "lever",
   "gushwork"
+ ],
+ "Mem0": [
+  "ashby",
+  "mem0"
  ]
 }
