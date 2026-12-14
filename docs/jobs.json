@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-13 05:15 UTC",
-  "count": 93,
-  "stretch": 46,
-  "new": 8,
-  "sources_ok": 181,
-  "sources_failed": 158
+  "updated": "2026-12-14 04:25 UTC",
+  "count": 95,
+  "stretch": 47,
+  "new": 6,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -426,7 +426,7 @@
    "id": "Youshift (YC)::https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
    "company": "Youshift (YC)",
    "title": "Product Engineer (ES)",
-   "location": "Remote (from posting) India",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
    "posted": null,
    "posted_label": null,
@@ -434,7 +434,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": 2,
    "fit": "2+ yrs",
    "entry": false,
@@ -472,7 +472,7 @@
    "id": "Inlet 2 (YC)::https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer",
    "company": "Inlet 2 (YC)",
    "title": "Founding Engineer",
-   "location": "Remote (from posting) India",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer",
    "posted": null,
    "posted_label": null,
@@ -480,7 +480,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": null,
    "fit": "Check experience",
    "entry": false,
@@ -488,7 +488,7 @@
    "level2": false,
    "founding": true,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-11"
   },
   {
@@ -518,7 +518,7 @@
    "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
    "company": "Finni Health (YC)",
    "title": "Full-Stack Software Developer 2",
-   "location": "Remote (from posting) India",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
    "posted": null,
    "posted_label": null,
@@ -526,7 +526,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": 1,
    "fit": "SDE-2 · Entry-level match",
    "entry": true,
@@ -538,10 +538,33 @@
    "sort_date": "2026-12-08"
   },
   {
+   "id": "Apna::3CC1BC19CF",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "company": "Entangl (YC)",
    "title": "Full Stack Engineer",
-   "location": "Remote (from posting) India",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "posted": null,
    "posted_label": null,
@@ -549,7 +572,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": null,
    "fit": "Check experience",
    "entry": false,
@@ -564,7 +587,7 @@
    "id": "Maintouch (YC)::https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
    "company": "Maintouch (YC)",
    "title": "Full-Stack Engineer (Remote)",
-   "location": "Remote (from posting) India",
+   "location": "Remote (from posting)",
    "url": "https://www.ycombinator.com/companies/maintouch/jobs/fpMAJok-full-stack-engineer-remote",
    "posted": null,
    "posted_label": null,
@@ -572,7 +595,7 @@
    "source": "career page (browser)",
    "tier": "startup",
    "category": "Full-stack",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Abroad remote (check eligibility)",
    "min_years": 2,
    "fit": "2+ yrs",
    "entry": false,
@@ -791,29 +814,6 @@
    "sort_date": "2026-11-17"
   },
   {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-13",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-13"
-  },
-  {
    "id": "OpenAI::26cfb873-f30a-4a13-b7b6-52833ea48ec9",
    "company": "OpenAI",
    "title": "Full Stack Software Engineer, ChatGPT Finances",
@@ -906,6 +906,29 @@
    "sort_date": "2026-11-03"
   },
   {
+   "id": "Apna::B5820BBA78",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
+   "posted": "2026-10-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-10-27"
+  },
+  {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
    "company": "OpenAI",
    "title": "Full Stack Software Engineer, Monetization Platform",
@@ -975,11 +998,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -998,11 +1021,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1159,27 +1182,27 @@
    "sort_date": "2026-08-17"
   },
   {
-   "id": "Autostep (YC)::https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor",
-   "company": "Autostep (YC)",
-   "title": "SWE/AI Engineer/FDE Contractor",
-   "location": "Remote (from posting) India",
-   "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor",
-   "posted": null,
+   "id": "Bosch::744000166829988",
+   "company": "Bosch",
+   "title": "EAD2-JD003 Drive Software Developer",
+   "location": "hosur road bangalore, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829988-ead2-jd003-drive-software-developer",
+   "posted": "2026-12-13",
    "posted_label": null,
    "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
+   "source": "SmartRecruiters",
+   "tier": "mnc",
    "category": "Software Engineer (general)",
-   "loc_kind": "Remote (India OK)",
+   "loc_kind": "Bangalore",
    "min_years": null,
    "fit": "Check experience",
    "entry": false,
    "stretch": false,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-11",
+   "first_seen": "2026-12-14",
    "is_new": true,
-   "sort_date": "2026-12-11"
+   "sort_date": "2026-12-13"
   },
   {
    "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
@@ -1247,7 +1270,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-10"
   },
   {
@@ -1270,7 +1293,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-11",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-10"
   },
   {
@@ -1289,29 +1312,6 @@
    "min_years": null,
    "fit": "Entry-level match",
    "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "sort_date": "2026-12-08"
-  },
-  {
-   "id": "Microsoft::1970393557051010",
-   "company": "Microsoft",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051010",
-   "posted": "2026-12-08",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
    "stretch": false,
    "level2": false,
    "founding": false,
@@ -1366,6 +1366,29 @@
    "sort_date": "2026-12-07"
   },
   {
+   "id": "Apna::3EA6F83977",
+   "company": "Apna",
+   "title": "Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Oracle::352946",
    "company": "Oracle",
    "title": "Software Developer Engineer",
@@ -1385,6 +1408,29 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-10",
+   "is_new": false,
+   "sort_date": "2026-12-05"
+  },
+  {
+   "id": "Spenmo (YC)::https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "company": "Spenmo (YC)",
+   "title": "Software Engineer",
+   "location": "Remote (from posting) India",
+   "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 3,
+   "fit": "3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-12-05"
   },
@@ -1918,6 +1964,29 @@
    "sort_date": "2026-08-24"
   },
   {
+   "id": "Bosch::744000166828398",
+   "company": "Bosch",
+   "title": "Backend Developer (FastAPI, Python, AWS, MongoDB)",
+   "location": "bengaluru, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398-backend-developer-fastapi-python-aws-mongodb-",
+   "posted": "2026-12-13",
+   "posted_label": null,
+   "remote": false,
+   "source": "SmartRecruiters",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-14",
+   "is_new": true,
+   "sort_date": "2026-12-13"
+  },
+  {
    "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000165676359/ai-backend-engineer/",
    "company": "SAP Labs",
    "title": "AI Backend Engineer",
@@ -1939,29 +2008,6 @@
    "first_seen": "2026-12-07",
    "is_new": false,
    "sort_date": "2026-12-07"
-  },
-  {
-   "id": "Beam (YC)::https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
-   "company": "Beam (YC)",
-   "title": "Distributed Systems Engineer",
-   "location": "Remote (from posting) India",
-   "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
-   "category": "Backend",
-   "loc_kind": "Remote (India OK)",
-   "min_years": 3,
-   "fit": "3+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-12-05"
   },
   {
    "id": "Sarvam AI::f46a00ea-a25b-478d-92b9-7a2deb129f5b",
@@ -2148,11 +2194,11 @@
    "sort_date": "2026-09-01"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2194,11 +2240,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2537,6 +2583,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
+  },
+  {
+   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru / India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 18 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -3214,12 +3283,6 @@
    "jobs": 0
   },
   {
-   "company": "Apna",
-   "ok": false,
-   "info": "no board found for slugs ['apna', 'apnatime']",
-   "jobs": 0
-  },
-  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -3337,12 +3400,6 @@
    "company": "Credgenics",
    "ok": false,
    "info": "no board found for slugs ['credgenics']",
-   "jobs": 0
-  },
-  {
-   "company": "CrewAI",
-   "ok": false,
-   "info": "no board found for slugs ['crewai']",
    "jobs": 0
   },
   {
@@ -4216,6 +4273,12 @@
    "jobs": 1
   },
   {
+   "company": "Apna",
+   "ok": true,
+   "info": "workable:apna",
+   "jobs": 3
+  },
+  {
    "company": "Apple",
    "ok": true,
    "info": "browser",
@@ -4279,7 +4342,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 25
+   "jobs": 27
   },
   {
    "company": "Brex",
@@ -4357,6 +4420,12 @@
    "company": "Convex",
    "ok": true,
    "info": "ashby:convex-dev",
+   "jobs": 0
+  },
+  {
+   "company": "CrewAI",
+   "ok": true,
+   "info": "workable:crewai",
    "jobs": 0
   },
   {
@@ -4687,7 +4756,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 3
+   "jobs": 2
   },
   {
    "company": "Mindtickle",
@@ -5197,7 +5266,7 @@
    "company": "YC startups (India)",
    "ok": true,
    "info": "browser",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "YC startups (remote)",
