@@ -23,16 +23,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote US",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
@@ -44,16 +44,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
  },
  {
   "company": "Affirm",
@@ -72,23 +72,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
-  "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
- },
- {
-  "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Repayment UX)",
   "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
-  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-  "location": "Remote US",
+  "title": "Software Engineer II, Fullstack (Repayment UX)",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
@@ -96,6 +89,13 @@
   "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+  "location": "Remote US",
+  "why": "asks 5+ years",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
  },
  {
   "company": "Affirm",
@@ -176,6 +176,13 @@
  },
  {
   "company": "Amazon",
+  "title": "Software Development Engineer, Amazon Fulfilment Tech",
+  "location": "Bengaluru, Karnataka, IND",
+  "why": "old (2026-08-12)",
+  "url": "https://www.amazon.jobs/en/jobs/10499857/software-development-engineer-amazon-fulfilment-tech"
+ },
+ {
+  "company": "Amazon",
   "title": "Software dev engineer, WWGST Workforce management",
   "location": "Bengaluru, Karnataka, IND",
   "why": "old (2026-08-14)",
@@ -187,6 +194,13 @@
   "location": "Bengaluru, Karnataka, India",
   "why": "old (2026-03-18)",
   "url": "https://apply.workable.com/apna/j/5883933961/"
+ },
+ {
+  "company": "Apple",
+  "title": "Frontend Engineer, BPR",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR"
  },
  {
   "company": "Apple",
@@ -215,13 +229,6 @@
   "location": "Remote (from posting)",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
- },
- {
-  "company": "Beam (YC)",
-  "title": "Distributed Systems Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/beam/jobs/lwlKfNI-distributed-systems-engineer"
  },
  {
   "company": "Besimple Ai (YC)",
@@ -567,6 +574,20 @@
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005"
  },
  {
+  "company": "Goldman Sachs",
+  "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
+  "location": "Bengaluru·India | ·Associate",
+  "why": "not a software title",
+  "url": "https://higher.gs.com/roles/190966"
+ },
+ {
+  "company": "Goldman Sachs",
+  "title": "GBM - Public Dept-Bengaluru-Analyst-Quantitative Engineering",
+  "location": "Bengaluru·India | ·Analyst",
+  "why": "not a software title",
+  "url": "https://higher.gs.com/roles/190413"
+ },
+ {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
   "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
@@ -607,13 +628,6 @@
   "location": "North America / United States (Remote)",
   "why": "old (2026-06-09)",
   "url": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b"
- },
- {
-  "company": "Maritime Fusion (YC)",
-  "title": "Remote Handling Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/maritime-fusion/jobs/ElWg2rK-remote-handling-engineer"
  },
  {
   "company": "Mederva (YC)",
@@ -677,13 +691,6 @@
   "location": "New York, New York, United States of America",
   "why": "asks 5+ years",
   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
- },
- {
-  "company": "NVIDIA",
-  "title": "System Software Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
  },
  {
   "company": "NVIDIA",
@@ -918,6 +925,13 @@
  },
  {
   "company": "Qualcomm",
+  "title": "DFT Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722116480"
+ },
+ {
+  "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
@@ -1006,20 +1020,6 @@
   "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
- },
- {
-  "company": "Snowflake",
-  "title": "Fullstack Engineer - Marketplace",
-  "location": "US-CA-Menlo Park / United States (Remote)",
-  "why": "asks 4+ years",
-  "url": "https://jobs.ashbyhq.com/snowflake/a51a1e30-94ec-4550-b39f-90ef328dfa87"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",
