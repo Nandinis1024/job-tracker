@@ -23,16 +23,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote US",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
@@ -72,16 +72,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
@@ -110,13 +110,6 @@
   "location": "Remote - Bangalore, India | Bangalore, India (Office)",
   "why": "not a software title",
   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, Device OS",
-  "location": "Bengaluru, Karnataka, IND",
-  "why": "asks 4+ years",
-  "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os"
  },
  {
   "company": "Amazon",
@@ -366,7 +359,7 @@
  {
   "company": "Canonical",
   "title": "Web Developer",
-  "location": "Home based - EMEA | Home Based - Worldwide",
+  "location": "Home based - Worldwide | Home Based - Worldwide",
   "why": "old (2021-03-05)",
   "url": "https://job-boards.greenhouse.io/canonical/jobs/2804965"
  },
@@ -490,6 +483,13 @@
   "url": "https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491"
  },
  {
+  "company": "Cyble (YC)",
+  "title": "CTO / SVP of Engineering",
+  "location": "Bengaluru (from posting)",
+  "why": "asks 15+ years",
+  "url": "https://www.ycombinator.com/companies/cyble/jobs/nd6SoAb-cto-svp-of-engineering"
+ },
+ {
   "company": "Databricks",
   "title": "AI Engineer, AI FDE",
   "location": "Bengaluru, India | Karnataka, India",
@@ -584,7 +584,7 @@
   "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
+  "why": "asks 5+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
@@ -628,13 +628,6 @@
   "location": "Bangalore, India | Software Engineering | Engineering",
   "why": "asks 12+ years",
   "url": "https://www.metacareers.com/profile/job_details/1661314105605589"
- },
- {
-  "company": "Meta",
-  "title": "Full Stack Engineer, WhatsApp",
-  "location": "Bangalore, India | Software Engineering | Engineering",
-  "why": "asks 8+ years",
-  "url": "https://www.metacareers.com/profile/job_details/1132443246177105"
  },
  {
   "company": "Mindtickle",
@@ -687,10 +680,10 @@
  },
  {
   "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
+  "title": "System Software Engineer",
   "location": "2 Locations",
   "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
  },
  {
   "company": "NVIDIA",
@@ -705,6 +698,20 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer - EDA Infrastructure",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -938,20 +945,6 @@
   "url": "https://careers.qualcomm.com/careers/job/446720256997"
  },
  {
-  "company": "Qualcomm",
-  "title": "2027 Campus Hire_ System Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334828"
- },
- {
-  "company": "Qualcomm",
-  "title": "WLAN- Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334036"
- },
- {
   "company": "Robinhood",
   "title": "Software Engineer, Full Stack, Government Products",
   "location": "Menlo Park, CA; New York, NY | Menlo Park, CA, New York, NY",
@@ -1104,6 +1097,13 @@
   "location": "N/A | Canada Locations",
   "why": "old (2025-12-10)",
   "url": "https://stripe.com/jobs/search?gh_jid=7436086"
+ },
+ {
+  "company": "Stripe",
+  "title": "Full Stack Engineer, Enterprise & Ecosystem",
+  "location": "N/A | US",
+  "why": "old (2026-08-17)",
+  "url": "https://stripe.com/jobs/search?gh_jid=8118929"
  },
  {
   "company": "Supabase",

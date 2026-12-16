@@ -1,13 +1,36 @@
 {
  "meta": {
-  "updated": "2026-12-15 10:50 UTC",
-  "count": 90,
+  "updated": "2026-12-16 06:34 UTC",
+  "count": 88,
   "stretch": 51,
-  "new": 11,
-  "sources_ok": 183,
-  "sources_failed": 156
+  "new": 12,
+  "sources_ok": 184,
+  "sources_failed": 155
  },
  "jobs": [
+  {
+   "id": "Roblox::8430269",
+   "company": "Roblox",
+   "title": "[2027] Frontend Software Engineer, Early Career",
+   "location": "San Mateo, CA, United States",
+   "url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+   "posted": "2026-12-15",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-16",
+   "is_new": true,
+   "sort_date": "2026-12-15"
+  },
   {
    "id": "Stripe::8289422",
    "company": "Stripe",
@@ -862,7 +885,7 @@
   {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
    "company": "OpenAI",
-   "title": "Full Stack Software Engineer, Monetization Platform",
+   "title": "Full Stack Software Engineer, Growth Pricing",
    "location": "San Francisco / New York City / United States (Remote)",
    "url": "https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67",
    "posted": "2026-10-23",
@@ -929,11 +952,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -952,11 +975,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1090,27 +1113,27 @@
    "sort_date": "2026-08-18"
   },
   {
-   "id": "Stripe::8118929",
-   "company": "Stripe",
-   "title": "Full Stack Engineer, Enterprise & Ecosystem",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8118929",
-   "posted": "2026-08-17",
+   "id": "Bosch::744000167187116",
+   "company": "Bosch",
+   "title": "EAD2-JD003 Drive Software Developer",
+   "location": "hosur road bangalore, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116-ead2-jd003-drive-software-developer",
+   "posted": "2026-12-15",
    "posted_label": null,
    "remote": false,
-   "source": "Greenhouse",
+   "source": "SmartRecruiters",
    "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": 2,
-   "fit": "2+ yrs",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
    "entry": false,
    "stretch": false,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-08-17"
+   "first_seen": "2026-12-16",
+   "is_new": true,
+   "sort_date": "2026-12-15"
   },
   {
    "id": "Bosch::744000167114330",
@@ -1642,29 +1665,6 @@
    "sort_date": "2026-10-28"
   },
   {
-   "id": "GitLab::8916232002",
-   "company": "GitLab",
-   "title": "Software Engineer, Delivery : Release",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
-   "posted": "2026-10-28",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-28"
-  },
-  {
    "id": "Smallest.ai::f0879803-4119-4278-bcfc-4f0b25df943b",
    "company": "Smallest.ai",
    "title": "Software Engineer - Systems and Reliablity",
@@ -1895,52 +1895,6 @@
    "sort_date": "2026-12-15"
   },
   {
-   "id": "PayPal::274923892377",
-   "company": "PayPal",
-   "title": "Software Engineer - Backend",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923892377",
-   "posted": "2026-12-14",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-15",
-   "is_new": true,
-   "sort_date": "2026-12-14"
-  },
-  {
-   "id": "PayPal::274923892379",
-   "company": "PayPal",
-   "title": "Software Engineer - Back End",
-   "location": "Bangalore, Karnataka, India / Chennai, Tamil Nadu, India",
-   "url": "https://paypal.eightfold.ai/careers/job/274923892379",
-   "posted": "2026-12-14",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-15",
-   "is_new": true,
-   "sort_date": "2026-12-14"
-  },
-  {
    "id": "Lyzr::e0a202b1-4845-4bcc-8738-b9123fdd7641",
    "company": "Lyzr",
    "title": "Core Platform Engineer – Platform – India",
@@ -2079,11 +2033,34 @@
    "sort_date": "2026-09-02"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Bosch::744000167359359",
+   "company": "Bosch",
+   "title": "SW_TypeScript_NodeJS_Developer_ECT",
+   "location": "bangalore, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359-sw-typescript-nodejs-developer-ect",
+   "posted": "2026-12-16",
+   "posted_label": null,
+   "remote": false,
+   "source": "SmartRecruiters",
+   "tier": "mnc",
+   "category": "Frontend",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-16",
+   "is_new": true,
+   "sort_date": "2026-12-16"
+  },
+  {
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2125,11 +2102,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2537,29 +2514,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 20 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -3914,12 +3868,6 @@
    "jobs": 0
   },
   {
-   "company": "Scrut Automation",
-   "ok": false,
-   "info": "no board found for slugs ['scrut', 'scrutautomation']",
-   "jobs": 0
-  },
-  {
    "company": "Seekho",
    "ok": false,
    "info": "no board found for slugs ['seekho']",
@@ -4241,7 +4189,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "company": "American Express",
@@ -4319,7 +4267,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 25
+   "jobs": 27
   },
   {
    "company": "Brex",
@@ -4541,7 +4489,7 @@
    "company": "GitLab",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 3
+   "jobs": 2
   },
   {
    "company": "Glean",
@@ -4727,7 +4675,7 @@
    "company": "Meta",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Microsoft",
@@ -4793,7 +4741,7 @@
    "company": "NVIDIA",
    "ok": true,
    "info": "workday",
-   "jobs": 5
+   "jobs": 6
   },
   {
    "company": "Navi",
@@ -4877,7 +4825,7 @@
    "company": "PayPal",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 0
   },
   {
    "company": "Perplexity",
@@ -4931,7 +4879,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 10
+   "jobs": 8
   },
   {
    "company": "Ramp",
@@ -4979,7 +4927,7 @@
    "company": "Roblox",
    "ok": true,
    "info": "greenhouse:roblox",
-   "jobs": 3
+   "jobs": 4
   },
   {
    "company": "Rubrik",
@@ -5027,6 +4975,12 @@
    "company": "Scaler / InterviewBit",
    "ok": true,
    "info": "ashby:scaler",
+   "jobs": 0
+  },
+  {
+   "company": "Scrut Automation",
+   "ok": true,
+   "info": "bamboohr:scrutautomation",
    "jobs": 0
   },
   {
@@ -5249,7 +5203,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 10
+   "jobs": 11
   },
   {
    "company": "Zania",
