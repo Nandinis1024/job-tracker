@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-17 07:20 UTC",
-  "count": 88,
+  "updated": "2026-12-17 18:27 UTC",
+  "count": 91,
   "stretch": 53,
-  "new": 18,
-  "sources_ok": 181,
-  "sources_failed": 158
+  "new": 19,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -446,29 +446,6 @@
    "sort_date": "2026-08-20"
   },
   {
-   "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000167591079/ai-full-stack-developer/",
-   "company": "SAP Labs",
-   "title": "AI & Full Stack Developer",
-   "location": "Bengaluru (from posting)",
-   "url": "https://jobs.sap.com/en/jobs/744000167591079/ai-full-stack-developer/",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-17",
-   "is_new": true,
-   "sort_date": "2026-12-17"
-  },
-  {
    "id": "Youshift (YC)::https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
    "company": "Youshift (YC)",
    "title": "Product Engineer (ES)",
@@ -538,29 +515,6 @@
    "sort_date": "2026-12-11"
   },
   {
-   "id": "Atlassian::31101",
-   "company": "Atlassian",
-   "title": "Full Stack Software Engineer (Multiple Positions)",
-   "location": "San Francisco - United States -   San Francisco, California 94104 United States / Remote - Remote",
-   "url": "https://www.atlassian.com/company/careers/details/31101",
-   "posted": null,
-   "posted_label": null,
-   "remote": true,
-   "source": "atlassian.com",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-10",
-   "is_new": false,
-   "sort_date": "2026-12-10"
-  },
-  {
    "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
    "company": "Finni Health (YC)",
    "title": "Full-Stack Software Developer 2",
@@ -582,6 +536,29 @@
    "first_seen": "2026-12-08",
    "is_new": false,
    "sort_date": "2026-12-08"
+  },
+  {
+   "id": "Apna::3CC1BC19CF",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Reddit::8415139",
@@ -883,6 +860,29 @@
    "sort_date": "2026-11-03"
   },
   {
+   "id": "Apna::B5820BBA78",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
+   "posted": "2026-10-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-10-27"
+  },
+  {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
    "company": "OpenAI",
    "title": "Full Stack Software Engineer, Growth Pricing",
@@ -1088,6 +1088,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-01"
+  },
+  {
+   "id": "American Express::26017692",
+   "company": "American Express",
+   "title": "AI Engineer I",
+   "location": "Bengaluru, KA, India",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692",
+   "posted": "2026-12-17",
+   "posted_label": null,
+   "remote": false,
+   "source": "Oracle HCM",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-17",
+   "is_new": true,
+   "sort_date": "2026-12-17"
   },
   {
    "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02707710/IND-Associate-Software-Engineer",
@@ -1433,6 +1456,29 @@
    "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-08"
+  },
+  {
+   "id": "Apna::3EA6F83977",
+   "company": "Apna",
+   "title": "Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Oracle::352946",
@@ -1893,6 +1939,29 @@
    "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-08-24"
+  },
+  {
+   "id": "Smallest.ai::ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+   "company": "Smallest.ai",
+   "title": "Backend Engineer - Payments",
+   "location": "Bengaluru / India",
+   "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+   "posted": "2026-12-17",
+   "posted_label": null,
+   "remote": false,
+   "source": "Ashby",
+   "tier": "startup",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-17",
+   "is_new": true,
+   "sort_date": "2026-12-17"
   },
   {
    "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000167090959/java-backend-developer-ai/",
@@ -2562,6 +2631,29 @@
    "sort_date": "2026-12-02"
   },
   {
+   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru / India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 22 Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-25"
+  },
+  {
    "id": "Amazon::10612911",
    "company": "Amazon",
    "title": "Software Development Engineer, Finance Technology, FinTech TAX",
@@ -3160,29 +3252,6 @@
    "sort_date": "2026-09-06"
   },
   {
-   "id": "Amazon::10512590",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Vendor Experience",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10512590/software-development-engineer-vendor-experience",
-   "posted": "2026-08-24",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-08-24"
-  },
-  {
    "id": "Goldman Sachs::https://higher.gs.com/roles/169324",
    "company": "Goldman Sachs",
    "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
@@ -3260,12 +3329,6 @@
    "jobs": 0
   },
   {
-   "company": "Apna",
-   "ok": false,
-   "info": "no board found for slugs ['apna', 'apnatime']",
-   "jobs": 0
-  },
-  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -3305,6 +3368,12 @@
    "company": "Blinkit",
    "ok": false,
    "info": "no board found for slugs ['blinkit']",
+   "jobs": 0
+  },
+  {
+   "company": "Booking.com",
+   "ok": false,
+   "info": "URLError: <urlopen error timed out> for https://jobs.booking.com/api/jobs?location=Bengaluru&page=1&internal=false&sortBy=posted_date&descending=true",
    "jobs": 0
   },
   {
@@ -3383,12 +3452,6 @@
    "company": "Credgenics",
    "ok": false,
    "info": "no board found for slugs ['credgenics']",
-   "jobs": 0
-  },
-  {
-   "company": "CrewAI",
-   "ok": false,
-   "info": "no board found for slugs ['crewai']",
    "jobs": 0
   },
   {
@@ -3932,12 +3995,6 @@
    "jobs": 0
   },
   {
-   "company": "Seekho",
-   "ok": false,
-   "info": "no board found for slugs ['seekho']",
-   "jobs": 0
-  },
-  {
    "company": "Setu",
    "ok": false,
    "info": "no board found for slugs ['setu']",
@@ -4253,13 +4310,19 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 50
+   "jobs": 49
   },
   {
    "company": "American Express",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 1
+   "jobs": 2
+  },
+  {
+   "company": "Apna",
+   "ok": true,
+   "info": "workable:apna",
+   "jobs": 4
   },
   {
    "company": "Apple",
@@ -4289,7 +4352,7 @@
    "company": "Atlassian",
    "ok": true,
    "info": "atlassian",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Atlys",
@@ -4314,12 +4377,6 @@
    "ok": true,
    "info": "ashby:bolna",
    "jobs": 2
-  },
-  {
-   "company": "Booking.com",
-   "ok": true,
-   "info": "jibe",
-   "jobs": 1
   },
   {
    "company": "Bosch",
@@ -4403,6 +4460,12 @@
    "company": "Convex",
    "ok": true,
    "info": "ashby:convex-dev",
+   "jobs": 0
+  },
+  {
+   "company": "CrewAI",
+   "ok": true,
+   "info": "workable:crewai",
    "jobs": 0
   },
   {
@@ -4721,7 +4784,7 @@
    "company": "Meta",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Microsoft",
@@ -4925,7 +4988,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Ramp",
@@ -4985,7 +5048,7 @@
    "company": "SAP Labs",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "STAGE",
@@ -5030,6 +5093,12 @@
    "jobs": 0
   },
   {
+   "company": "Seekho",
+   "ok": true,
+   "info": "workable:seekho",
+   "jobs": 0
+  },
+  {
    "company": "Sentry",
    "ok": true,
    "info": "ashby:sentry",
@@ -5057,7 +5126,7 @@
    "company": "Smallest.ai",
    "ok": true,
    "info": "ashby:smallest",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Snowflake",

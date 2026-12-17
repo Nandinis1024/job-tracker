@@ -1,5 +1,5 @@
-# Job tracker — 88 openings (18 new)
-_Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 91 openings (19 new)
+_Updated 2026-12-17 18:27 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -30,12 +30,11 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
-| 🆕 | SAP Labs | [AI & Full Stack Developer](https://jobs.sap.com/en/jobs/744000167591079/ai-full-stack-developer/) | Bengaluru (from posting) | 2+ yrs | seen 2026-12-17 |
 |  | Youshift (YC) | [Product Engineer (ES)](https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es) | Remote (from posting) | 2+ yrs | seen 2026-12-12 |
 |  | Deliveroo | [Software Engineer II - Full-Stack (User Data & Service team)](https://job-boards.greenhouse.io/deliveroo/jobs/8476426) | London, United Kingdom - Deliveroo | SDE-2 · Check experience | 2026-12-11 |
 |  | Inlet 2 (YC) | [Founding Engineer](https://www.ycombinator.com/companies/inlet-2/jobs/5vq9L5e-founding-engineer) | Remote (from posting) | Check experience | seen 2026-12-11 |
-|  | Atlassian | [Full Stack Software Engineer (Multiple Positions)](https://www.atlassian.com/company/careers/details/31101) | San Francisco - United States -   San Francisco, California  | Check experience | seen 2026-12-10 |
 |  | Finni Health (YC) | [Full-Stack Software Developer 2](https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2) | Remote (from posting) | SDE-2 · Entry-level match | seen 2026-12-08 |
+|  | Apna | [Full Stack Software Developer](https://apply.workable.com/apna/j/3CC1BC19CF/) | Bengaluru, Karnataka, India | Check experience | 2026-12-07 |
 |  | Reddit | [Full-Stack Software Engineer, Signals](https://job-boards.greenhouse.io/reddit/jobs/8415139) | Remote - United States / San Francisco | Check experience | 2026-12-02 |
 |  | Qualcomm | [Databricks Full Stack AI Developer](https://careers.qualcomm.com/careers/job/446720751091) | Hyderabad, Telangāna, India / Bangalore, India | Check experience | 2026-12-01 |
 |  | Bolna | [Product Engineer, Backend](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) | Bengaluru / India | 2+ yrs | 2026-11-27 |
@@ -49,6 +48,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 |  | Elastic | [Full Stack Technical Developer](https://jobs.elastic.co/jobs?gh_jid=8281841&gh_jid=8281841) | Costa Rica | 2+ yrs | 2026-11-05 |
 |  | OpenAI | [Founding Full Stack Software Engineer, Consulting](https://jobs.ashbyhq.com/openai/80c40695-5cd7-4206-96b6-873158a8e696) | San Francisco / United States (Remote) | Check experience | 2026-11-05 |
 |  | GitLab | [Intermediate Fullstack Engineer, Subscription Lifecycle](https://job-boards.greenhouse.io/gitlab/jobs/8922249002) | Remote, Canada; Remote, United States / United States of Ame | SDE-2 · Check experience | 2026-11-03 |
+|  | Apna | [Full Stack Software Developer](https://apply.workable.com/apna/j/B5820BBA78/) | Bengaluru, Karnataka, India | Check experience | 2026-10-27 |
 |  | OpenAI | [Full Stack Software Engineer, Growth Pricing](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67) | San Francisco / New York City / United States (Remote) | Check experience | 2026-10-23 |
 |  | OpenAI | [Software Engineer, Full Stack — Dots](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445) | New York City / United States (Remote) | Check experience | 2026-10-16 |
 |  | Asana | [Fullstack Engineer](https://www.asana.com/jobs/apply/8264089?gh_jid=8264089) | Warsaw | Check experience | 2026-10-08 |
@@ -63,6 +63,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
+| 🆕 | American Express | [AI Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017692) | Bengaluru, KA, India | Entry-level match | 2026-12-17 |
 | 🆕 | Lowe's India | [IND_Associate Software Engineer](https://talent.lowes.com/in/en/job/JR-02707710/IND-Associate-Software-Engineer) | Bengaluru (from posting) | Entry-level match | seen 2026-12-16 |
 |  | Oracle | [Application Solution Developer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828) | BENGALURU, KARNATAKA, India | Entry-level match | 2026-12-16 |
 | 🆕 | Goldman Sachs | [GBM - Public Dept-Bengaluru-Analyst-Software Engineering](https://higher.gs.com/roles/191100) | Bengaluru·India / ·Analyst | 2+ yrs | seen 2026-12-16 |
@@ -78,6 +79,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 |  | Supabase | [Software Engineer - Spark (APAC)](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) | Remote, APAC | Check experience | 2026-12-10 |
 |  | Amazon | [Software Dev Engineer I, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | Entry-level match | 2026-12-08 |
 |  | Microsoft | [Software Engineering](https://apply.careers.microsoft.com/careers/job/1970393557113347) | India, Multiple Locations, Multiple Locations / India, Karna | Check experience | 2026-12-08 |
+|  | Apna | [Software Developer](https://apply.workable.com/apna/j/3EA6F83977/) | Bengaluru, Karnataka, India | Check experience | 2026-12-07 |
 |  | Oracle | [Software Developer Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352946) | BENGALURU, KARNATAKA, India | Check experience | 2026-12-05 |
 |  | Supabase | [Software Engineer, Observability - Logging (Japan, Singapore)](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) | Remote, APAC | Check experience | 2026-12-04 |
 |  | Qualcomm | [Associate Engineer](https://careers.qualcomm.com/careers/job/446722449458) | Bangalore, India | Entry-level match | 2026-12-03 |
@@ -103,6 +105,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
+| 🆕 | Smallest.ai | [Backend Engineer - Payments](https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c) | Bengaluru / India | 3+ yrs | 2026-12-17 |
 | 🆕 | SAP Labs | [Java Backend Developer (AI)](https://jobs.sap.com/en/jobs/744000167090959/java-backend-developer-ai/) | Bengaluru (from posting) | Check experience | seen 2026-12-15 |
 |  | Lyzr | [Core Platform Engineer – Platform – India](https://jobs.ashbyhq.com/lyzr/e0a202b1-4845-4bcc-8738-b9123fdd7641) | India (Remote) | Check experience | 2026-11-25 |
 |  | Sarvam AI | [Software Development Engineer 2, API Platform](https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693) | Bengaluru / India | SDE-2 · Check experience | 2026-10-29 |
@@ -137,6 +140,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)](https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-04 |
 |  | Amazon | [Software Development Engineer, Just Walk Out](https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-02 |
 |  | Amazon | [Software Development Engineer, Buyer Fraud Prevention](https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-02 |
+|  | NVIDIA | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru / India, Pune | 3+ yrs (stretch) | 2026-11-25 |
 |  | Amazon | [Software Development Engineer, Finance Technology, FinTech TAX](https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-24 |
 |  | Amazon | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-23 |
 |  | Amazon | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
@@ -163,7 +167,6 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Alexa for Shopping](https://www.amazon.jobs/en/jobs/10558895/software-development-engineer-alexa-for-shopping) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-24 |
 |  | Amazon | [Software Development Engineer, Tax Engine Services](https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-23 |
 |  | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10530754/software-development-engineer) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-06 |
-|  | Amazon | [Software Development Engineer, Vendor Experience](https://www.amazon.jobs/en/jobs/10512590/software-development-engineer-vendor-experience) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-08-24 |
 |  | Goldman Sachs | [Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate](https://higher.gs.com/roles/169324) | Bengaluru·India / ·Associate | 3+ yrs (stretch) | seen 2026-12-04 |
 |  | Amazon | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
 |  | Bosch | [AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)](https://jobs.smartrecruiters.com/BoschGroup/744000162220979-ai-backend-software-engineer-intellectual-property-rights-python-fastapi-genai-) | bengaluru, , India | 3+ yrs (stretch) | 2026-11-18 |
@@ -171,7 +174,6 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 ## Sources that failed this run
 
 - Acko: no board found for slugs ['acko']
-- Apna: no board found for slugs ['apna', 'apnatime']
 - Appsmith: no board found for slugs ['appsmith']
 - Ather Energy: no board found for slugs ['atherenergy', 'ather']
 - Atomicwork: no board found for slugs ['atomicwork']
@@ -179,6 +181,7 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 - BigBasket: no board found for slugs ['bigbasket']
 - Bitespeed: no board found for slugs ['bitespeed']
 - Blinkit: no board found for slugs ['blinkit']
+- Booking.com: URLError: <urlopen error timed out> for https://jobs.booking.com/api/jobs?location=Bengaluru&page=1&internal=false&sortBy=posted_date&descending=true
 - Builder.io: no board found for slugs ['builderio', 'builder']
 - Cal.com: no board found for slugs ['cal', 'calcom']
 - Canva: no board found for slugs ['canva', 'Canva']
@@ -192,7 +195,6 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 - Confluent: no board found for slugs ['confluent']
 - Country Delight: no board found for slugs ['countrydelight']
 - Credgenics: no board found for slugs ['credgenics']
-- CrewAI: no board found for slugs ['crewai']
 - Cult.fit: no board found for slugs ['curefit', 'cultfit']
 - Cursor (Anysphere): no board found for slugs ['anysphere', 'cursor']
 - Darwinbox: no board found for slugs ['darwinbox']
@@ -283,7 +285,6 @@ _Updated 2026-12-17 07:20 UTC · official career sites only · sorted Frontend �
 - Rocketlane: no board found for slugs ['rocketlane']
 - Rupeek: no board found for slugs ['rupeek']
 - Scapia: no board found for slugs ['scapia']
-- Seekho: no board found for slugs ['seekho']
 - Setu: no board found for slugs ['setu']
 - Shadowfax: no board found for slugs ['shadowfax']
 - ShareChat: no board found for slugs ['sharechat', 'mohalla']

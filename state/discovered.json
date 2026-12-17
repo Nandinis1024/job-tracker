@@ -470,5 +470,17 @@
  "Scrut Automation": [
   "bamboohr",
   "scrutautomation"
+ ],
+ "CrewAI": [
+  "workable",
+  "crewai"
+ ],
+ "Apna": [
+  "workable",
+  "apna"
+ ],
+ "Seekho": [
+  "workable",
+  "seekho"
  ]
 }
