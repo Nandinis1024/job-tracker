@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-16 21:45 UTC",
-  "count": 91,
-  "stretch": 55,
-  "new": 17,
-  "sources_ok": 183,
-  "sources_failed": 156
+  "updated": "2026-12-17 07:20 UTC",
+  "count": 88,
+  "stretch": 53,
+  "new": 18,
+  "sources_ok": 181,
+  "sources_failed": 158
  },
  "jobs": [
   {
@@ -446,6 +446,29 @@
    "sort_date": "2026-08-20"
   },
   {
+   "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000167591079/ai-full-stack-developer/",
+   "company": "SAP Labs",
+   "title": "AI & Full Stack Developer",
+   "location": "Bengaluru (from posting)",
+   "url": "https://jobs.sap.com/en/jobs/744000167591079/ai-full-stack-developer/",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-17",
+   "is_new": true,
+   "sort_date": "2026-12-17"
+  },
+  {
    "id": "Youshift (YC)::https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
    "company": "Youshift (YC)",
    "title": "Product Engineer (ES)",
@@ -559,29 +582,6 @@
    "first_seen": "2026-12-08",
    "is_new": false,
    "sort_date": "2026-12-08"
-  },
-  {
-   "id": "Apna::3CC1BC19CF",
-   "company": "Apna",
-   "title": "Full Stack Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
-   "posted": "2026-12-07",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-07",
-   "is_new": false,
-   "sort_date": "2026-12-07"
   },
   {
    "id": "Reddit::8415139",
@@ -745,6 +745,29 @@
    "sort_date": "2026-11-18"
   },
   {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-17",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-17"
+  },
+  {
    "id": "OpenAI::7447dd43-9bf5-445f-bb8c-ba57756c8d04",
    "company": "OpenAI",
    "title": "Full Stack Software Engineer, Dots for Companies",
@@ -858,29 +881,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-03"
-  },
-  {
-   "id": "Apna::B5820BBA78",
-   "company": "Apna",
-   "title": "Full Stack Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
-   "posted": "2026-10-27",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-27"
   },
   {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
@@ -1088,29 +1088,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-01"
-  },
-  {
-   "id": "Plane::9abf509a-e3e6-4806-b457-ef31ed9adc7f",
-   "company": "Plane",
-   "title": "Software Engineer, Full Stack",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/plane/9abf509a-e3e6-4806-b457-ef31ed9adc7f",
-   "posted": "2026-08-18",
-   "posted_label": null,
-   "remote": false,
-   "source": "Ashby",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-08-18"
   },
   {
    "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02707710/IND-Associate-Software-Engineer",
@@ -1458,29 +1435,6 @@
    "sort_date": "2026-12-08"
   },
   {
-   "id": "Apna::3EA6F83977",
-   "company": "Apna",
-   "title": "Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
-   "posted": "2026-12-07",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-07",
-   "is_new": false,
-   "sort_date": "2026-12-07"
-  },
-  {
    "id": "Oracle::352946",
    "company": "Oracle",
    "title": "Software Developer Engineer",
@@ -1500,29 +1454,6 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-10",
-   "is_new": false,
-   "sort_date": "2026-12-05"
-  },
-  {
-   "id": "Spenmo (YC)::https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
-   "company": "Spenmo (YC)",
-   "title": "Software Engineer",
-   "location": "Remote (from posting) India",
-   "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Remote (India OK)",
-   "min_years": 3,
-   "fit": "3+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-12-05"
   },
@@ -2125,6 +2056,29 @@
    "sort_date": "2026-12-16"
   },
   {
+   "id": "Brex::8939939002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": false,
+   "sort_date": "2026-11-12"
+  },
+  {
    "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
@@ -2153,29 +2107,6 @@
    "title": "Software Engineer II, Frontend (Banking)",
    "location": "New York, New York, United States",
    "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
-   "posted": "2026-11-12",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": 4,
-   "fit": "SDE-2 · 4+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": true,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Brex::8939939002",
-   "company": "Brex",
-   "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2353,29 +2284,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-23"
-  },
-  {
-   "id": "Celonis::7885808003",
-   "company": "Celonis",
-   "title": "Full stack AI Engineer",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003",
-   "posted": "2026-08-18",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": 4,
-   "fit": "4+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-08-18"
   },
   {
    "id": "Amazon::10628486",
@@ -2652,29 +2560,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 21 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -3375,6 +3260,12 @@
    "jobs": 0
   },
   {
+   "company": "Apna",
+   "ok": false,
+   "info": "no board found for slugs ['apna', 'apnatime']",
+   "jobs": 0
+  },
+  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -3492,6 +3383,12 @@
    "company": "Credgenics",
    "ok": false,
    "info": "no board found for slugs ['credgenics']",
+   "jobs": 0
+  },
+  {
+   "company": "CrewAI",
+   "ok": false,
+   "info": "no board found for slugs ['crewai']",
    "jobs": 0
   },
   {
@@ -4365,12 +4262,6 @@
    "jobs": 1
   },
   {
-   "company": "Apna",
-   "ok": true,
-   "info": "workable:apna",
-   "jobs": 4
-  },
-  {
    "company": "Apple",
    "ok": true,
    "info": "browser",
@@ -4512,12 +4403,6 @@
    "company": "Convex",
    "ok": true,
    "info": "ashby:convex-dev",
-   "jobs": 0
-  },
-  {
-   "company": "CrewAI",
-   "ok": true,
-   "info": "workable:crewai",
    "jobs": 0
   },
   {
@@ -5100,7 +4985,7 @@
    "company": "SAP Labs",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "STAGE",
