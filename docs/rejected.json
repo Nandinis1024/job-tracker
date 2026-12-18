@@ -9,16 +9,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote US",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
@@ -30,16 +30,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
  },
  {
   "company": "Affirm",
@@ -58,16 +58,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
@@ -208,6 +208,13 @@
   "location": "",
   "why": "location",
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
+ },
+ {
+  "company": "Autostep (YC)",
+  "title": "SWE/AI Engineer/FDE Contractor",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
  },
  {
   "company": "Besimple Ai (YC)",
@@ -511,13 +518,6 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
-  "company": "Expedia Group",
-  "title": "Oracle Cloud EPM TRCS Engineer",
-  "location": "India - Bangalore | Technology",
-  "why": "asks 7+ years",
-  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
- },
- {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -625,9 +625,9 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
  },
  {
   "company": "MongoDB",
@@ -635,6 +635,13 @@
   "location": "Bengaluru",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
+  "location": "Gurugram | Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
@@ -649,13 +656,6 @@
   "location": "Bengaluru",
   "why": "asks 8+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
- },
- {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -691,6 +691,13 @@
   "location": "India, Bengaluru",
   "why": "old (2026-07-29)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+ },
+ {
+  "company": "Novelcare (YC)",
+  "title": "Software Engineer",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/novelcare/jobs/jaYqk7J-software-engineer"
  },
  {
   "company": "Okta",
@@ -897,17 +904,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "ISP Algorithm Development Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722633775"
- },
- {
-  "company": "Qualcomm",
   "title": "AI-Assisted ISP Development Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446722633786"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "ISP Algorithm Development Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722633775"
  },
  {
   "company": "Qualcomm",
@@ -921,14 +928,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
@@ -988,17 +995,24 @@
  },
  {
   "company": "Signoz (YC)",
+  "title": "Exceptional Engineer",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
+ },
+ {
+  "company": "Signoz (YC)",
   "title": "Growth Engineer, Open Source",
-  "location": "Bengaluru (from posting)",
+  "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
  },
  {
-  "company": "Signoz (YC)",
-  "title": "Exceptional Engineer",
-  "location": "Bengaluru (from posting)",
-  "why": "not a software title",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
+  "company": "Spenmo (YC)",
+  "title": "Software Engineer",
+  "location": "",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",
