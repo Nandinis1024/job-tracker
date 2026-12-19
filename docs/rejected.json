@@ -58,16 +58,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
@@ -518,11 +518,25 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
+ },
+ {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
   "why": "old (2025-11-01)",
   "url": "https://boards.greenhouse.io/figma/jobs/5691911004?gh_jid=5691911004"
+ },
+ {
+  "company": "GitLab",
+  "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+  "location": "Remote, Canada",
+  "why": "old (2026-08-20)",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002"
  },
  {
   "company": "Glean",
@@ -568,24 +582,24 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -656,6 +670,13 @@
   "location": "Bengaluru",
   "why": "asks 8+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
+ },
+ {
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -1006,13 +1027,6 @@
   "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",

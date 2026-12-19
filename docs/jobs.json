@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-18 18:08 UTC",
-  "count": 93,
+  "updated": "2026-12-19 06:14 UTC",
+  "count": 88,
   "stretch": 52,
-  "new": 14,
-  "sources_ok": 181,
-  "sources_failed": 158
+  "new": 6,
+  "sources_ok": 182,
+  "sources_failed": 157
  },
  "jobs": [
   {
@@ -28,7 +28,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-15"
   },
   {
@@ -285,29 +285,6 @@
    "sort_date": "2026-10-14"
   },
   {
-   "id": "Toast::8261282",
-   "company": "Toast",
-   "title": "GTM Engineer, Web",
-   "location": "Remote | Remote - USA",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8261282",
-   "posted": "2026-10-14",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-14"
-  },
-  {
    "id": "OpenAI::1f99d5d3-4512-4247-aaba-3133a3dabf5a",
    "company": "OpenAI",
    "title": "Frontend Software Engineer, ChatGPT Space",
@@ -329,29 +306,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-10-08"
-  },
-  {
-   "id": "OpenAI::5f6685ad-2fba-4e60-8982-fa142b33e194",
-   "company": "OpenAI",
-   "title": "Frontend Software Engineer, Codex App",
-   "location": "San Francisco / United States",
-   "url": "https://jobs.ashbyhq.com/openai/5f6685ad-2fba-4e60-8982-fa142b33e194",
-   "posted": "2026-10-01",
-   "posted_label": null,
-   "remote": false,
-   "source": "Ashby",
-   "tier": "remote_global",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-01"
   },
   {
    "id": "HighLevel::e5334935-0cf7-4c61-9a3e-77cf7eb1848f",
@@ -421,29 +375,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-08-31"
-  },
-  {
-   "id": "GitLab::8698330002",
-   "company": "GitLab",
-   "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
-   "location": "Remote, Canada",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
-   "posted": "2026-08-20",
-   "posted_label": null,
-   "remote": true,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Frontend",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-08",
-   "is_new": false,
-   "sort_date": "2026-08-20"
   },
   {
    "id": "Composio::c4795283-1766-4b5f-9079-eefe47ddb318",
@@ -764,29 +695,6 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-11-18"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-18",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-18"
   },
@@ -1247,7 +1155,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
@@ -1270,7 +1178,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
@@ -1293,7 +1201,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-15"
   },
   {
@@ -1389,29 +1297,6 @@
    "sort_date": "2026-12-11"
   },
   {
-   "id": "Microsoft::1970393556913319",
-   "company": "Microsoft",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
-   "posted": "2026-12-11",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-11"
-  },
-  {
    "id": "American Express::26017109",
    "company": "American Express",
    "title": "Dir-Software Engineering",
@@ -1481,29 +1366,6 @@
    "sort_date": "2026-12-08"
   },
   {
-   "id": "Microsoft::1970393557113347",
-   "company": "Microsoft",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations / India, Karnataka, Bangalore / India, Telangana, Hyderabad",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113347",
-   "posted": "2026-12-08",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "sort_date": "2026-12-08"
-  },
-  {
    "id": "Apna::3EA6F83977",
    "company": "Apna",
    "title": "Software Developer",
@@ -1546,6 +1408,29 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-10",
+   "is_new": false,
+   "sort_date": "2026-12-05"
+  },
+  {
+   "id": "Spenmo (YC)::https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "company": "Spenmo (YC)",
+   "title": "Software Engineer",
+   "location": "Remote (from posting) India",
+   "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 3,
+   "fit": "3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-12-05"
   },
@@ -2167,15 +2052,15 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2194,11 +2079,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2305,7 +2190,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
@@ -2420,7 +2305,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
@@ -2443,7 +2328,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-16",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-16"
   },
   {
@@ -3580,12 +3465,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": false,
-   "info": "RuntimeError: no job links found on page (site layout may have changed)",
-   "jobs": 0
-  },
-  {
    "company": "Fello",
    "ok": false,
    "info": "no board found for slugs ['fello']",
@@ -4582,6 +4461,12 @@
    "jobs": 0
   },
   {
+   "company": "Expedia Group",
+   "ok": true,
+   "info": "browser",
+   "jobs": 1
+  },
+  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4819,7 +4704,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 0
   },
   {
    "company": "Mindtickle",
@@ -4945,7 +4830,7 @@
    "company": "OpenAI",
    "ok": true,
    "info": "ashby:openai",
-   "jobs": 30
+   "jobs": 29
   },
   {
    "company": "Oracle",
@@ -5233,7 +5118,7 @@
    "company": "Toast",
    "ok": true,
    "info": "greenhouse:toast",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Toptal",
