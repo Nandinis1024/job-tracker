@@ -672,11 +672,11 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -698,13 +698,6 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -1029,6 +1022,13 @@
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
  },
  {
+  "company": "Spenmo (YC)",
+  "title": "Software Engineer",
+  "location": "",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
+ },
+ {
   "company": "Stripe",
   "title": "Full Stack Software Engineer, Brazil",
   "location": "Sao Paulo | Brazil Locations",
@@ -1076,13 +1076,6 @@
   "location": "Bengaluru | India Locations",
   "why": "asks 8+ years",
   "url": "https://stripe.com/jobs/search?gh_jid=8185012"
- },
- {
-  "company": "Stripe",
-  "title": "Full Stack Engineer, Link",
-  "location": "Toronto | Canada Locations",
-  "why": "old (2024-12-03)",
-  "url": "https://stripe.com/jobs/search?gh_jid=6447175"
  },
  {
   "company": "Stripe",
