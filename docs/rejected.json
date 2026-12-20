@@ -9,16 +9,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote US",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
@@ -582,24 +582,24 @@
  },
  {
   "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+ },
+ {
+  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -639,9 +639,9 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru; Gurugram",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
@@ -653,9 +653,9 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
  },
  {
   "company": "MongoDB",
@@ -673,10 +673,10 @@
  },
  {
   "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -701,10 +701,10 @@
  },
  {
   "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "Novelcare (YC)",
@@ -918,17 +918,17 @@
  },
  {
   "company": "Qualcomm",
-  "title": "AI-Assisted ISP Development Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722633786"
- },
- {
-  "company": "Qualcomm",
   "title": "ISP Algorithm Development Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446722633775"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "AI-Assisted ISP Development Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722633786"
  },
  {
   "company": "Qualcomm",
@@ -957,6 +957,13 @@
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446720256997"
+ },
+ {
+  "company": "Recall Ai (YC)",
+  "title": "Systems Engineer [In Person, SF]",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/recall-ai/jobs/B8CE5Xc-systems-engineer-in-person-sf"
  },
  {
   "company": "Robinhood",
@@ -1020,13 +1027,6 @@
   "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-19 17:38 UTC",
-  "count": 89,
+  "updated": "2026-12-20 06:22 UTC",
+  "count": 90,
   "stretch": 52,
-  "new": 6,
+  "new": 4,
   "sources_ok": 183,
   "sources_failed": 156
  },
@@ -653,6 +653,29 @@
    "sort_date": "2026-11-24"
   },
   {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-20",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-20"
+  },
+  {
    "id": "Affirm::8197543003",
    "company": "Affirm",
    "title": "Software Engineer II, Full stack (Open Banking)",
@@ -672,29 +695,6 @@
    "level2": true,
    "founding": false,
    "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-11-19"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-19",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-19"
   },
@@ -1132,7 +1132,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-17",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-17"
   },
   {
@@ -1454,6 +1454,29 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-10",
+   "is_new": false,
+   "sort_date": "2026-12-05"
+  },
+  {
+   "id": "Spenmo (YC)::https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "company": "Spenmo (YC)",
+   "title": "Software Engineer",
+   "location": "Remote (from posting) India",
+   "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Remote (India OK)",
+   "min_years": 3,
+   "fit": "3+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-12-05"
   },
@@ -1891,7 +1914,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-17",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-17"
   },
   {
@@ -2102,11 +2125,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2125,11 +2148,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -5249,7 +5272,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 10
+   "jobs": 11
   },
   {
    "company": "Zania",
