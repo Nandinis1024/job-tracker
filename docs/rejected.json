@@ -182,27 +182,6 @@
   "url": "https://apply.workable.com/apna/j/5883933961/"
  },
  {
-  "company": "Apple",
-  "title": "Database Engineer : RRDBMS & NoSQL",
-  "location": "",
-  "why": "location",
-  "url": "https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR"
- },
- {
-  "company": "Apple",
-  "title": "Fullstack Engineer - Enterprise Business Apps",
-  "location": "",
-  "why": "location",
-  "url": "https://jobs.apple.com/en-in/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR"
- },
- {
-  "company": "Apple",
-  "title": "Frontend Engineer, BPR",
-  "location": "",
-  "why": "location",
-  "url": "https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR"
- },
- {
   "company": "Autoace (YC)",
   "title": "Software Engineer (Full-Stack)",
   "location": "",
@@ -582,24 +561,24 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -925,13 +904,6 @@
  },
  {
   "company": "Qualcomm",
-  "title": "AI-Assisted ISP Development Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722633786"
- },
- {
-  "company": "Qualcomm",
   "title": "DFT Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
@@ -942,14 +914,21 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "AI-Assisted ISP Development Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722633786"
  },
  {
   "company": "Qualcomm",
@@ -1027,6 +1006,13 @@
   "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
+ },
+ {
+  "company": "Spenmo (YC)",
+  "title": "Software Engineer",
+  "location": "",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
  },
  {
   "company": "Stripe",
