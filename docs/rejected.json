@@ -91,13 +91,6 @@
   "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003"
  },
  {
-  "company": "Airbnb",
-  "title": "Systems Engineer, Tech Foundations (Jira cloud)",
-  "location": "Remote - Bangalore, India | Bangalore, India (Office)",
-  "why": "not a software title",
-  "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713"
- },
- {
   "company": "Amazon",
   "title": "Software Development Engineer, Sidewalk Cloud",
   "location": "Bengaluru, Karnataka, IND",
@@ -229,13 +222,6 @@
   "location": "bangalore, , India",
   "why": "asks 4+ years",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153224794-ascet-dotnet-developer"
- },
- {
-  "company": "Bosch",
-  "title": "IN_Bosch Rexroth India_Engineer / Executive - Design, Bangalore",
-  "location": "Bangalore, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161059395-in-bosch-rexroth-india-engineer-executive-design-bangalore"
  },
  {
   "company": "Bosch",
@@ -518,13 +504,6 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
-  "company": "Expedia Group",
-  "title": "Oracle Cloud EPM TRCS Engineer",
-  "location": "India - Bangalore | Technology",
-  "why": "asks 7+ years",
-  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
- },
- {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -567,38 +546,24 @@
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005"
  },
  {
-  "company": "Goldman Sachs",
-  "title": "GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering",
-  "location": "Bengaluru·India | ·Associate",
-  "why": "not a software title",
-  "url": "https://higher.gs.com/roles/190966"
- },
- {
-  "company": "Goldman Sachs",
-  "title": "GBM - Public Dept-Bengaluru-Analyst-Quantitative Engineering",
-  "location": "Bengaluru·India | ·Analyst",
-  "why": "not a software title",
-  "url": "https://higher.gs.com/roles/190413"
- },
- {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
+  "location": "2 Locations",
+  "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
+  "why": "not a software title",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
@@ -639,13 +604,6 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
   "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
@@ -656,6 +614,13 @@
   "location": "Bengaluru",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
+  "location": "Gurugram | Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
@@ -672,11 +637,11 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -698,13 +663,6 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "NVIDIA",
@@ -957,13 +915,6 @@
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446722548488"
- },
- {
-  "company": "Qualcomm",
-  "title": "Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446720256997"
  },
  {
   "company": "Recall Ai (YC)",

@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-21 07:17 UTC",
-  "count": 85,
-  "stretch": 50,
-  "new": 0,
-  "sources_ok": 183,
-  "sources_failed": 156
+  "updated": "2026-12-21 21:41 UTC",
+  "count": 84,
+  "stretch": 49,
+  "new": 1,
+  "sources_ok": 182,
+  "sources_failed": 157
  },
  "jobs": [
   {
@@ -469,29 +469,6 @@
    "sort_date": "2026-12-11"
   },
   {
-   "id": "Finni Health (YC)::https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
-   "company": "Finni Health (YC)",
-   "title": "Full-Stack Software Developer 2",
-   "location": "Remote (from posting)",
-   "url": "https://www.ycombinator.com/companies/finni-health/jobs/ph1Y4Dp-full-stack-software-developer-2",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": 1,
-   "fit": "SDE-2 · Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": true,
-   "founding": false,
-   "first_seen": "2026-12-08",
-   "is_new": false,
-   "sort_date": "2026-12-08"
-  },
-  {
    "id": "Apna::3CC1BC19CF",
    "company": "Apna",
    "title": "Full Stack Software Developer",
@@ -653,6 +630,29 @@
    "sort_date": "2026-11-24"
   },
   {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-21",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-21"
+  },
+  {
    "id": "Affirm::8197543003",
    "company": "Affirm",
    "title": "Software Engineer II, Full stack (Open Banking)",
@@ -794,7 +794,7 @@
    "id": "GitLab::8922249002",
    "company": "GitLab",
    "title": "Intermediate Fullstack Engineer, Subscription Lifecycle",
-   "location": "Remote, Canada; Remote, United States | United States of America",
+   "location": "Remote, Canada; Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
    "posted": "2026-11-03",
    "posted_label": null,
@@ -906,11 +906,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -929,11 +929,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1044,6 +1044,29 @@
    "sort_date": "2026-09-01"
   },
   {
+   "id": "Qualcomm::446722449458",
+   "company": "Qualcomm",
+   "title": "Associate Agentic Application Developer",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722449458",
+   "posted": "2026-12-21",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-12-21"
+  },
+  {
    "id": "Canonical::8456286",
    "company": "Canonical",
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
@@ -1111,52 +1134,6 @@
    "first_seen": "2026-12-17",
    "is_new": false,
    "sort_date": "2026-12-17"
-  },
-  {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/191100",
-   "company": "Goldman Sachs",
-   "title": "GBM - Public Dept-Bengaluru-Analyst-Software Engineering",
-   "location": "Bengaluru·India | ·Analyst",
-   "url": "https://higher.gs.com/roles/191100",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-16",
-   "is_new": false,
-   "sort_date": "2026-12-16"
-  },
-  {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/179357",
-   "company": "Goldman Sachs",
-   "title": "The Core Engineering - Associate-Software Engineering",
-   "location": "Bengaluru·India | ·Associate",
-   "url": "https://higher.gs.com/roles/179357",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-16",
-   "is_new": false,
-   "sort_date": "2026-12-16"
   },
   {
    "id": "Bosch::744000167187116",
@@ -1320,6 +1297,29 @@
    "sort_date": "2026-12-10"
   },
   {
+   "id": "Goldman Sachs::https://higher.gs.com/roles/189478",
+   "company": "Goldman Sachs",
+   "title": "Wealth Management-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru·India | ·Associate",
+   "url": "https://higher.gs.com/roles/189478",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 1,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-09",
+   "is_new": false,
+   "sort_date": "2026-12-09"
+  },
+  {
    "id": "Amazon::10623018",
    "company": "Amazon",
    "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
@@ -1410,29 +1410,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-04"
-  },
-  {
-   "id": "Qualcomm::446722449458",
-   "company": "Qualcomm",
-   "title": "Associate Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722449458",
-   "posted": "2026-12-03",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-03"
   },
   {
    "id": "Rubrik::8405589",
@@ -1964,12 +1941,12 @@
    "sort_date": "2026-09-02"
   },
   {
-   "id": "Bosch::744000167359359",
+   "id": "Bosch::744000168217989",
    "company": "Bosch",
    "title": "SW_TypeScript_NodeJS_Developer_ECT",
    "location": "bangalore, , India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359-sw-typescript-nodejs-developer-ect",
-   "posted": "2026-12-16",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989-sw-typescript-nodejs-developer-ect",
+   "posted": "2026-12-21",
    "posted_label": null,
    "remote": false,
    "source": "SmartRecruiters",
@@ -1982,9 +1959,9 @@
    "stretch": true,
    "level2": false,
    "founding": false,
-   "first_seen": "2026-12-16",
-   "is_new": false,
-   "sort_date": "2026-12-16"
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "sort_date": "2026-12-21"
   },
   {
    "id": "Brex::8939939002",
@@ -2010,11 +1987,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2033,11 +2010,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2424,15 +2401,15 @@
    "sort_date": "2026-12-04"
   },
   {
-   "id": "Amazon::10600480",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Just Walk Out",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out",
-   "posted": "2026-12-02",
+   "id": "Goldman Sachs::https://higher.gs.com/roles/187976",
+   "company": "Goldman Sachs",
+   "title": "Software Engineer, Global Investment Research, Agentic Systems",
+   "location": "Bengaluru (from posting)",
+   "url": "https://higher.gs.com/roles/187976",
+   "posted": null,
    "posted_label": null,
    "remote": false,
-   "source": "amazon.jobs",
+   "source": "career page (browser)",
    "tier": "mnc",
    "category": "Software Engineer (general)",
    "loc_kind": "Bangalore",
@@ -2444,7 +2421,7 @@
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-12-02"
+   "sort_date": "2026-12-04"
   },
   {
    "id": "Amazon::10596193",
@@ -2476,7 +2453,7 @@
    "location": "India, Bengaluru / India, Pune",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
    "posted": "2026-11-25",
-   "posted_label": "Posted 25 Days Ago",
+   "posted_label": "Posted 26 Days Ago",
    "remote": false,
    "source": "Workday",
    "tier": "mnc",
@@ -3089,29 +3066,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-18"
-  },
-  {
-   "id": "Bosch::744000162220979",
-   "company": "Bosch",
-   "title": "AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)",
-   "location": "bengaluru, , India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162220979-ai-backend-software-engineer-intellectual-property-rights-python-fastapi-genai-",
-   "posted": "2026-11-18",
-   "posted_label": null,
-   "remote": false,
-   "source": "SmartRecruiters",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-18"
   }
  ],
  "health": [
@@ -3347,6 +3301,12 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -4085,7 +4045,7 @@
    "company": "Airbnb",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Airbyte",
@@ -4103,7 +4063,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 48
+   "jobs": 47
   },
   {
    "company": "American Express",
@@ -4175,7 +4135,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 28
+   "jobs": 26
   },
   {
    "company": "Brex",
@@ -4340,12 +4300,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
-   "jobs": 1
-  },
-  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4409,7 +4363,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 4
+   "jobs": 2
   },
   {
    "company": "Google",
@@ -4787,7 +4741,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 10
+   "jobs": 9
   },
   {
    "company": "Ramp",
@@ -5111,7 +5065,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 11
+   "jobs": 10
   },
   {
    "company": "Zania",
