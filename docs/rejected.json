@@ -9,16 +9,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote US",
+  "location": "Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US",
+  "location": "Remote Canada | Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
@@ -58,16 +58,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
@@ -180,6 +180,27 @@
   "location": "Bengaluru, Karnataka, India",
   "why": "old (2026-03-18)",
   "url": "https://apply.workable.com/apna/j/5883933961/"
+ },
+ {
+  "company": "Apple",
+  "title": "Database Engineer : RRDBMS & NoSQL",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.apple.com/en-in/details/200699260-1052/database-engineer-rrdbms-nosql?team=SFTWR"
+ },
+ {
+  "company": "Apple",
+  "title": "Fullstack Engineer - Enterprise Business Apps",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.apple.com/en-in/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR"
+ },
+ {
+  "company": "Apple",
+  "title": "Frontend Engineer, BPR",
+  "location": "",
+  "why": "location",
+  "url": "https://jobs.apple.com/en-in/details/200699506-1052/frontend-engineer-bpr?team=SFTWR"
  },
  {
   "company": "Autoace (YC)",
@@ -625,16 +646,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru; Gurugram",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -651,11 +672,11 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
  },
  {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -684,6 +705,13 @@
   "location": "India, Bengaluru / India, Pune",
   "why": "old (2026-07-20)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Novelcare (YC)",
@@ -904,6 +932,13 @@
  },
  {
   "company": "Qualcomm",
+  "title": "AI-Assisted ISP Development Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722633786"
+ },
+ {
+  "company": "Qualcomm",
   "title": "DFT Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
@@ -922,13 +957,6 @@
   "location": "Bangalore, India",
   "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446722548488"
- },
- {
-  "company": "Qualcomm",
-  "title": "AI-Assisted ISP Development Engineer",
-  "location": "Bangalore, India",
-  "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722633786"
  },
  {
   "company": "Qualcomm",

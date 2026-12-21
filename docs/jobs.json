@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-20 17:47 UTC",
-  "count": 89,
-  "stretch": 52,
-  "new": 4,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "updated": "2026-12-21 07:17 UTC",
+  "count": 85,
+  "stretch": 50,
+  "new": 0,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -396,7 +396,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-18",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-18"
   },
   {
@@ -651,29 +651,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-24"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-20",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-20"
   },
   {
    "id": "Affirm::8197543003",
@@ -1086,7 +1063,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-18",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-18"
   },
   {
@@ -1109,7 +1086,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-18",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-18"
   },
   {
@@ -1134,29 +1111,6 @@
    "first_seen": "2026-12-17",
    "is_new": false,
    "sort_date": "2026-12-17"
-  },
-  {
-   "id": "Oracle::352828",
-   "company": "Oracle",
-   "title": "Application Solution Developer 1",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
-   "posted": "2026-12-16",
-   "posted_label": null,
-   "remote": false,
-   "source": "Oracle HCM",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 0,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-12-16"
   },
   {
    "id": "Goldman Sachs::https://higher.gs.com/roles/191100",
@@ -1316,29 +1270,6 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-12",
-   "is_new": false,
-   "sort_date": "2026-12-11"
-  },
-  {
-   "id": "Microsoft::1970393556913319",
-   "company": "Microsoft",
-   "title": "Software Engineer",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
-   "posted": "2026-12-11",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-11"
   },
@@ -1640,29 +1571,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Stripe::8130876",
-   "company": "Stripe",
-   "title": "Software Engineer, New Grad",
-   "location": "Bangalore | IN-Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-10-28",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-06",
-   "is_new": false,
-   "sort_date": "2026-10-28"
   },
   {
    "id": "Smallest.ai::f0879803-4119-4278-bcfc-4f0b25df943b",
@@ -2102,11 +2010,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8928935002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2125,11 +2033,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8928935002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2364,29 +2272,6 @@
    "posted_label": null,
    "remote": false,
    "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-15",
-   "is_new": false,
-   "sort_date": "2026-12-15"
-  },
-  {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/185238",
-   "company": "Goldman Sachs",
-   "title": "Engineering-L2-Bengaluru-Associate-Software Engineering",
-   "location": "Bengaluru·India | ·Associate",
-   "url": "https://higher.gs.com/roles/185238",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
    "tier": "mnc",
    "category": "Software Engineer (general)",
    "loc_kind": "Bangalore",
@@ -2949,7 +2834,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-18",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-14"
   },
   {
@@ -3183,29 +3068,6 @@
    "sort_date": "2026-09-06"
   },
   {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/169324",
-   "company": "Goldman Sachs",
-   "title": "Software Engineering - Data, Lakehouse and AI Data Platform Engineer-Bangalore-Associate",
-   "location": "Bengaluru·India | ·Associate",
-   "url": "https://higher.gs.com/roles/169324",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-04"
-  },
-  {
    "id": "Amazon::10607570",
    "company": "Amazon",
    "title": "Software Development Engineer, Last Mile Platform Services, SDE",
@@ -3257,12 +3119,6 @@
    "company": "Acko",
    "ok": false,
    "info": "no board found for slugs ['acko']",
-   "jobs": 0
-  },
-  {
-   "company": "Apple",
-   "ok": false,
-   "info": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.apple.com/en-in/search?location=india-INDC&team=software-and-services-S",
    "jobs": 0
   },
   {
@@ -4262,6 +4118,12 @@
    "jobs": 4
   },
   {
+   "company": "Apple",
+   "ok": true,
+   "info": "browser",
+   "jobs": 3
+  },
+  {
    "company": "Asana",
    "ok": true,
    "info": "greenhouse:asana",
@@ -4547,7 +4409,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 6
+   "jobs": 4
   },
   {
    "company": "Google",
@@ -4727,7 +4589,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Mindtickle",
@@ -4859,7 +4721,7 @@
    "company": "Oracle",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Outmarket AI",
@@ -5099,7 +4961,7 @@
    "company": "Stripe",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 20
+   "jobs": 19
   },
   {
    "company": "SumUp",
