@@ -30,16 +30,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Full Stack (Card Acquisition)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032173003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003"
  },
  {
   "company": "Affirm",
@@ -58,16 +58,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
@@ -218,10 +218,24 @@
  },
  {
   "company": "Bosch",
+  "title": "eAxle System engineer_Performance",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 10+ years",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448311-eaxle-system-engineer-performance-"
+ },
+ {
+  "company": "Bosch",
   "title": "ASCET_DotNet_Developer",
   "location": "bangalore, , India",
   "why": "asks 4+ years",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153224794-ascet-dotnet-developer"
+ },
+ {
+  "company": "Bosch",
+  "title": "eAxle EMC & HV safety engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168426502-eaxle-emc-hv-safety-engineer"
  },
  {
   "company": "Bosch",
@@ -264,6 +278,20 @@
   "location": "hosur road bangalore, , India",
   "why": "asks 7+ years",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167124319-full-stack-developer-dc-net-angular-7-to-8-yrs"
+ },
+ {
+  "company": "Bosch",
+  "title": "eAxle Function Safety Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 8+ years",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168445649-eaxle-function-safety-engineer-"
+ },
+ {
+  "company": "Bosch",
+  "title": "eAxle System engineer_Thermal system",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 8+ years",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168425883-eaxle-system-engineer-thermal-system"
  },
  {
   "company": "Bosch",
@@ -546,6 +574,13 @@
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005"
  },
  {
+  "company": "Goldman Sachs",
+  "title": "Txb Banking Engineering Associate/Analyst",
+  "location": "Bengaluru·India | ·Associate",
+  "why": "asks 4+ years",
+  "url": "https://higher.gs.com/roles/191817"
+ },
+ {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
   "location": "2 Locations",
@@ -604,6 +639,13 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
+  "location": "Gurugram | Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
   "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
@@ -618,23 +660,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
   "location": "Bengaluru",
   "why": "asks 6+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
  },
  {
-  "company": "MongoDB",
-  "title": "Cloud Operations Engineer",
-  "location": "Bengaluru",
-  "why": "asks 8+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
+  "company": "NVIDIA",
+  "title": "System Software Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
  },
  {
   "company": "NVIDIA",
@@ -642,6 +677,13 @@
   "location": "2 Locations",
   "why": "location",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -663,13 +705,6 @@
   "location": "India, Bengaluru",
   "why": "not a software title",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Novelcare (YC)",
@@ -907,6 +942,13 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
   "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
@@ -914,7 +956,7 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446720256997"
  },
  {
   "company": "Recall Ai (YC)",
@@ -1153,6 +1195,13 @@
   "location": "Remote, Global",
   "why": "old (2026-07-31)",
   "url": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541"
+ },
+ {
+  "company": "Truefoundry",
+  "title": "Growth Engineer",
+  "location": "Bengaluru, India",
+  "why": "not a software title",
+  "url": "https://app.careerpuck.com/job-board/truefoundry/job/5516548008?gh_jid=5516548008"
  },
  {
   "company": "Unacademy",

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-21 21:41 UTC",
+  "updated": "2026-12-22 07:34 UTC",
   "count": 84,
   "stretch": 49,
-  "new": 1,
+  "new": 3,
   "sources_ok": 182,
   "sources_failed": 157
  },
@@ -635,7 +635,7 @@
    "title": "Full Stack Java Developer",
    "location": "New York, New York, United States of America",
    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "posted_label": "Posted 30+ Days Ago",
    "remote": false,
    "source": "Workday",
@@ -650,7 +650,7 @@
    "founding": false,
    "first_seen": "2026-12-04",
    "is_new": false,
-   "sort_date": "2026-11-21"
+   "sort_date": "2026-11-22"
   },
   {
    "id": "Affirm::8197543003",
@@ -906,11 +906,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -929,11 +929,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1318,29 +1318,6 @@
    "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-09"
-  },
-  {
-   "id": "Amazon::10623018",
-   "company": "Amazon",
-   "title": "Software Dev Engineer I, Amazon University Talent Acquisition",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-   "posted": "2026-12-08",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-09",
-   "is_new": false,
-   "sort_date": "2026-12-08"
   },
   {
    "id": "Apna::3EA6F83977",
@@ -1803,6 +1780,29 @@
    "sort_date": "2026-12-15"
   },
   {
+   "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka",
+   "company": "Lowe's India",
+   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+   "location": "Bengaluru (from posting)",
+   "url": "https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": 2,
+   "fit": "2+ yrs",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-12-04"
+  },
+  {
    "id": "Lyzr::e0a202b1-4845-4bcc-8738-b9123fdd7641",
    "company": "Lyzr",
    "title": "Core Platform Engineer – Platform – India",
@@ -1964,6 +1964,29 @@
    "sort_date": "2026-12-21"
   },
   {
+   "id": "Brex::8928935002",
+   "company": "Brex",
+   "title": "Software Engineer II, Frontend (Banking)",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+   "posted": "2026-11-12",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "remote_global",
+   "category": "Frontend",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": 4,
+   "fit": "SDE-2 · 4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": true,
+   "founding": false,
+   "first_seen": "2026-12-05",
+   "is_new": false,
+   "sort_date": "2026-11-12"
+  },
+  {
    "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
@@ -1992,29 +2015,6 @@
    "title": "Software Engineer II, Frontend (Banking)",
    "location": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
-   "posted": "2026-11-12",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "remote_global",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": 4,
-   "fit": "SDE-2 · 4+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": true,
-   "founding": false,
-   "first_seen": "2026-12-05",
-   "is_new": false,
-   "sort_date": "2026-11-12"
-  },
-  {
-   "id": "Brex::8928935002",
-   "company": "Brex",
-   "title": "Software Engineer II, Frontend (Banking)",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2192,6 +2192,52 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-23"
+  },
+  {
+   "id": "Goldman Sachs::https://higher.gs.com/roles/191281",
+   "company": "Goldman Sachs",
+   "title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+   "location": "Bengaluru·India | ·Associate",
+   "url": "https://higher.gs.com/roles/191281",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "sort_date": "2026-12-22"
+  },
+  {
+   "id": "Truefoundry::5518110008",
+   "company": "Truefoundry",
+   "title": "Software Engineer – EO Team",
+   "location": "Bengaluru, India (Hybrid)",
+   "url": "https://app.careerpuck.com/job-board/truefoundry/job/5518110008?gh_jid=5518110008",
+   "posted": "2026-12-22",
+   "posted_label": null,
+   "remote": false,
+   "source": "Greenhouse",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 4,
+   "fit": "4+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "sort_date": "2026-12-22"
   },
   {
    "id": "Amazon::10628486",
@@ -2445,29 +2491,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 26 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10612911",
@@ -2997,29 +3020,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-30"
-  },
-  {
-   "id": "Amazon::10557759",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Tax Engine Services",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services",
-   "posted": "2026-09-23",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-23"
   },
   {
    "id": "Amazon::10530754",
@@ -4063,7 +4063,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 47
+   "jobs": 45
   },
   {
    "company": "American Express",
@@ -4135,7 +4135,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 26
+   "jobs": 30
   },
   {
    "company": "Brex",
@@ -4363,7 +4363,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 4
   },
   {
    "company": "Google",
@@ -4489,7 +4489,7 @@
    "company": "Lowe's India",
    "ok": true,
    "info": "browser",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Lyft",
@@ -4567,7 +4567,7 @@
    "company": "MongoDB",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 6
+   "jobs": 5
   },
   {
    "company": "Monzo",
@@ -4741,7 +4741,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Ramp",
@@ -4969,7 +4969,7 @@
    "company": "Truefoundry",
    "ok": true,
    "info": "greenhouse:truefoundry",
-   "jobs": 0
+   "jobs": 2
   },
   {
    "company": "Twilio",

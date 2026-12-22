@@ -1,5 +1,5 @@
-# Job tracker — 84 openings (1 new)
-_Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 84 openings (3 new)
+_Updated 2026-12-22 07:34 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -38,7 +38,7 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | Bolna | [Product Engineer, Backend](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) | Bengaluru / India | 2+ yrs | 2026-11-27 |
 |  | Bolna | [Product Engineer, Voice AI](https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac) | Bengaluru / India | 2+ yrs | 2026-11-27 |
 |  | OpenAI | [Software Engineer, Full Stack — ChatGPT Voice](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) | San Francisco / United States (Remote) | Check experience | 2026-11-24 |
-|  | Morgan Stanley | [Full Stack Java Developer](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825) | New York, New York, United States of America | Check experience | 2026-11-21 |
+|  | Morgan Stanley | [Full Stack Java Developer](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825) | New York, New York, United States of America | Check experience | 2026-11-22 |
 |  | Affirm | [Software Engineer II, Full stack (Open Banking)](https://job-boards.greenhouse.io/affirm/jobs/8197543003) | Remote UK | SDE-2 · Check experience | 2026-11-19 |
 |  | Deliveroo | [Software Engineer II (Full-Stack) - Growth](https://job-boards.greenhouse.io/deliveroo/jobs/8286801) | London, United Kingdom - Deliveroo | SDE-2 · Check experience | 2026-11-18 |
 |  | OpenAI | [Full Stack Software Engineer, Dots for Companies](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) | San Francisco / United States (Remote) | Check experience | 2026-11-17 |
@@ -50,8 +50,8 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | OpenAI | [Full Stack Software Engineer, Growth Pricing](https://jobs.ashbyhq.com/openai/191e42f8-cd62-4082-8f72-505c26505e67) | San Francisco / New York City / United States (Remote) | Check experience | 2026-10-23 |
 |  | OpenAI | [Software Engineer, Full Stack — Dots](https://jobs.ashbyhq.com/openai/dbe79b89-e593-44b3-8aec-c667f7134445) | New York City / United States (Remote) | Check experience | 2026-10-16 |
 |  | Asana | [Fullstack Engineer](https://www.asana.com/jobs/apply/8264089?gh_jid=8264089) | Warsaw | Check experience | 2026-10-08 |
-|  | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214616) | N/A / Canada Locations | 2+ yrs | 2026-09-28 |
 |  | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214618) | N/A / US | 2+ yrs | 2026-09-28 |
+|  | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214616) | N/A / Canada Locations | 2+ yrs | 2026-09-28 |
 |  | HighLevel | [Software Development Engineer II (Fullstack) - Contacts](https://jobs.lever.co/gohighlevel/254ef24c-ff4b-42c9-8b43-603e55e650a3) | India (Remote) | SDE-2 · 3+ yrs | 2026-09-16 |
 |  | OpenAI | [Full Stack Software Engineer, Product Explorations](https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91) | San Francisco / United States (Remote) | Check experience | 2026-09-03 |
 |  | OpenAI | [Product Engineer, Cyber](https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a) | San Francisco / United States (Remote) | Check experience | 2026-09-02 |
@@ -73,7 +73,6 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | American Express | [Dir-Software Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017109) | Bengaluru, KA, India | Check experience | 2026-12-10 |
 |  | Supabase | [Software Engineer - Spark (APAC)](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) | Remote, APAC | Check experience | 2026-12-10 |
 |  | Goldman Sachs | [Wealth Management-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/189478) | Bengaluru·India / ·Associate | Entry-level match | seen 2026-12-09 |
-|  | Amazon | [Software Dev Engineer I, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND | Entry-level match | 2026-12-08 |
 |  | Apna | [Software Developer](https://apply.workable.com/apna/j/3EA6F83977/) | Bengaluru, Karnataka, India | Check experience | 2026-12-07 |
 |  | Oracle | [Software Developer Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352946) | BENGALURU, KARNATAKA, India | Check experience | 2026-12-05 |
 |  | Supabase | [Software Engineer, Observability - Logging (Japan, Singapore)](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) | Remote, APAC | Check experience | 2026-12-04 |
@@ -99,6 +98,7 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |---|---|---|---|---|---|
 |  | Smallest.ai | [Backend Engineer - Payments](https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c) | Bengaluru / India | 3+ yrs | 2026-12-17 |
 |  | SAP Labs | [Java Backend Developer (AI)](https://jobs.sap.com/en/jobs/744000167090959/java-backend-developer-ai/) | Bengaluru (from posting) | Check experience | seen 2026-12-15 |
+|  | Lowe's India | [Software Engineer_Java_Springboot_Microservices_Kafka](https://talent.lowes.com/in/en/job/JR-02611378/Software-Engineer-Java-Springboot-Microservices-Kafka) | Bengaluru (from posting) | 2+ yrs | seen 2026-12-04 |
 |  | Lyzr | [Core Platform Engineer – Platform – India](https://jobs.ashbyhq.com/lyzr/e0a202b1-4845-4bcc-8738-b9123fdd7641) | India (Remote) | Check experience | 2026-11-25 |
 |  | Sarvam AI | [Software Development Engineer 2, API Platform](https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693) | Bengaluru / India | SDE-2 · Check experience | 2026-10-29 |
 |  | Supabase | [Data API Engineer](https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0) | Remote, Global | 3+ yrs | 2026-10-24 |
@@ -111,9 +111,9 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
 | 🆕 | Bosch | [SW_TypeScript_NodeJS_Developer_ECT](https://jobs.smartrecruiters.com/BoschGroup/744000168217989-sw-typescript-nodejs-developer-ect) | bangalore, , India | 3+ yrs (stretch) | 2026-12-21 |
+|  | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8928935002?gh_jid=8928935002) | New York, New York, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
 |  | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8939939002?gh_jid=8939939002) | Seattle, Washington, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
 |  | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8939938002?gh_jid=8939938002) | San Francisco, California, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
-|  | Brex | [Software Engineer II, Frontend (Banking)](https://www.brex.com/careers/8928935002?gh_jid=8928935002) | New York, New York, United States | SDE-2 · 4+ yrs (stretch) | 2026-11-12 |
 |  | Snowflake | [Frontend Software Engineer– Cortex AI Apps](https://jobs.ashbyhq.com/snowflake/b3fab313-f31f-44b6-8c32-222084f93259) | US-CA-Menlo Park / United States | 3+ yrs (stretch) | 2026-09-29 |
 |  | Reddit | [Frontend Engineer, Ads](https://job-boards.greenhouse.io/reddit/jobs/8194576) | Remote - United States | 3+ yrs (stretch) | 2026-09-11 |
 |  | Vercel | [Software Engineer, Full-Stack](https://job-boards.greenhouse.io/vercel/jobs/6288853004) | Hybrid - San Francisco, New York City / Office - New York Ci | 4+ yrs (stretch) | 2026-12-16 |
@@ -121,6 +121,8 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | Bosch | [Full stack Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000160794268-full-stack-engineer) | bengaluru, , India | 3+ yrs (stretch) | 2026-11-10 |
 |  | Bosch | [Full Stack Developer](https://jobs.smartrecruiters.com/BoschGroup/744000160600719-full-stack-developer) | bangalore, , India | 3+ yrs (stretch) | 2026-11-09 |
 |  | Stripe | [Full Stack Engineer, Money Movement](https://stripe.com/jobs/search?gh_jid=8226261) | London / United Kingdom Locations | 3+ yrs (stretch) | 2026-09-23 |
+| 🆕 | Goldman Sachs | [The Core Engineering-L2-Bengaluru-Associate-Software Engineering](https://higher.gs.com/roles/191281) | Bengaluru·India / ·Associate | 3+ yrs (stretch) | seen 2026-12-22 |
+| 🆕 | Truefoundry | [Software Engineer – EO Team](https://app.careerpuck.com/job-board/truefoundry/job/5518110008?gh_jid=5518110008) | Bengaluru, India (Hybrid) | 4+ yrs (stretch) | 2026-12-22 |
 |  | Amazon | [Software Dev Engg 2, DynamoDB](https://www.amazon.jobs/en/jobs/10628486/software-dev-engg-2-dynamodb) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-16 |
 |  | Amazon | [Software Development Engineer, Advertising Trust, Advertising Trust Tech](https://www.amazon.jobs/en/jobs/10631343/software-development-engineer-advertising-trust-advertising-trust-tech) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-16 |
 |  | Amazon | [Software Development Engineer, Prime Video - Linear Experience](https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-15 |
@@ -132,7 +134,6 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)](https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-04 |
 |  | Goldman Sachs | [Software Engineer, Global Investment Research, Agentic Systems](https://higher.gs.com/roles/187976) | Bengaluru (from posting) | 3+ yrs (stretch) | seen 2026-12-04 |
 |  | Amazon | [Software Development Engineer, Buyer Fraud Prevention](https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-02 |
-|  | NVIDIA | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru / India, Pune | 3+ yrs (stretch) | 2026-11-25 |
 |  | Amazon | [Software Development Engineer, Finance Technology, FinTech TAX](https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-24 |
 |  | Amazon | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-23 |
 |  | Amazon | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
@@ -156,7 +157,6 @@ _Updated 2026-12-21 21:41 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-07 |
 |  | Amazon | [Software Development Engineer, Amazon Flex](https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-02 |
 |  | Databricks | [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) | Bengaluru, India | 3+ yrs (stretch) | 2026-09-30 |
-|  | Amazon | [Software Development Engineer, Tax Engine Services](https://www.amazon.jobs/en/jobs/10557759/software-development-engineer-tax-engine-services) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-23 |
 |  | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10530754/software-development-engineer) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-06 |
 |  | Amazon | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
 
