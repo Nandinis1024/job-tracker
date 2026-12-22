@@ -58,16 +58,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Poland | Remote Poland, Remote Spain",
+  "location": "Remote Spain | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (Repayment UX)",
-  "location": "Remote Spain | Remote Poland, Remote Spain",
+  "location": "Remote Poland | Remote Poland, Remote Spain",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003"
  },
  {
   "company": "Affirm",
@@ -295,6 +295,13 @@
  },
  {
   "company": "Bosch",
+  "title": "Product Development Engineer",
+  "location": "Bengaluru, KA, India",
+  "why": "not a software title",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168491958-product-development-engineer"
+ },
+ {
+  "company": "Bosch",
   "title": "Calibration Engineer - Gasoline Systems Virtualization",
   "location": "bangalore, , India",
   "why": "not a software title",
@@ -334,13 +341,6 @@
   "location": "bengaluru, , India",
   "why": "not a software title",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155700095-research-engineer-generative-ai-and-computer-vision"
- },
- {
-  "company": "Bosch",
-  "title": "Applied Computer Vision Engineer - Data Driven Development",
-  "location": "bangalore, , India",
-  "why": "not a software title",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150051588-applied-computer-vision-engineer-data-driven-development"
  },
  {
   "company": "Bosch",
@@ -532,6 +532,13 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
+ },
+ {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -583,15 +590,15 @@
  {
   "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
@@ -623,6 +630,13 @@
   "url": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b"
  },
  {
+  "company": "Lyzr",
+  "title": "Core Engineer",
+  "location": "Bengaluru / India (Remote)",
+  "why": "not a software title",
+  "url": "https://jobs.ashbyhq.com/lyzr/87c397f4-a93b-4447-818e-a8fecf4d6229"
+ },
+ {
   "company": "Mindtickle",
   "title": "AI Product Engineer",
   "location": "Pune, Maharashtra / Bengaluru, Karnataka",
@@ -635,6 +649,13 @@
   "location": "Bengaluru",
   "why": "asks 4+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8205430"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
+  "location": "Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -654,15 +675,15 @@
   "company": "MongoDB",
   "title": "Technical Services Engineer",
   "location": "Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
-  "location": "Bengaluru",
   "why": "asks 6+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
+ },
+ {
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -942,14 +963,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
@@ -1027,20 +1048,6 @@
   "location": "Remote (from posting) India",
   "why": "not a software title",
   "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
- },
- {
-  "company": "Spenmo (YC)",
-  "title": "Software Engineer",
-  "location": "",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/spenmo/jobs/TwStO6u-software-engineer"
- },
- {
-  "company": "Stripe",
-  "title": "Full Stack Software Engineer, Brazil",
-  "location": "Sao Paulo | Brazil Locations",
-  "why": "asks 5+ years",
-  "url": "https://stripe.com/jobs/search?gh_jid=7895284"
  },
  {
   "company": "Stripe",
@@ -1223,13 +1230,6 @@
   "location": "Remote (from posting) India",
   "why": "asks 6+ years",
   "url": "https://www.ycombinator.com/companies/wasmer/jobs/YbPs8x9eR-compiler-engineer-rust"
- },
- {
-  "company": "Zscaler",
-  "title": "Escalation Engineer",
-  "location": "Bangalore, IND | Office - Bagmane, India",
-  "why": "asks 8+ years",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263563007"
  },
  {
   "company": "Zscaler",
