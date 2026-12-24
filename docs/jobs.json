@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-24 07:27 UTC",
-  "count": 82,
-  "stretch": 44,
-  "new": 6,
-  "sources_ok": 181,
-  "sources_failed": 158
+  "updated": "2026-12-24 19:32 UTC",
+  "count": 81,
+  "stretch": 43,
+  "new": 7,
+  "sources_ok": 180,
+  "sources_failed": 159
  },
  "jobs": [
   {
@@ -1021,6 +1021,29 @@
    "sort_date": "2026-12-24"
   },
   {
+   "id": "Lowe's India::https://talent.lowes.com/in/en/job/JR-02707305/Associate-Software-Engineer",
+   "company": "Lowe's India",
+   "title": "Associate Software Engineer",
+   "location": "Bengaluru (from posting)",
+   "url": "https://talent.lowes.com/in/en/job/JR-02707305/Associate-Software-Engineer",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-23",
+   "is_new": true,
+   "sort_date": "2026-12-23"
+  },
+  {
    "id": "PayPal::274924248126",
    "company": "PayPal",
    "title": "Software Engineer",
@@ -1159,29 +1182,6 @@
    "sort_date": "2026-12-18"
   },
   {
-   "id": "Goldman Sachs::https://higher.gs.com/roles/179357",
-   "company": "Goldman Sachs",
-   "title": "The Core Engineering - Associate-Software Engineering",
-   "location": "Bengaluru·India | ·Associate",
-   "url": "https://higher.gs.com/roles/179357",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-16",
-   "is_new": false,
-   "sort_date": "2026-12-16"
-  },
-  {
    "id": "Bosch::744000167187116",
    "company": "Bosch",
    "title": "EAD2-JD003 Drive Software Developer",
@@ -1249,29 +1249,6 @@
    "first_seen": "2026-12-12",
    "is_new": false,
    "sort_date": "2026-12-11"
-  },
-  {
-   "id": "American Express::26017109",
-   "company": "American Express",
-   "title": "Dir-Software Engineering",
-   "location": "Bengaluru, KA, India",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017109",
-   "posted": "2026-12-10",
-   "posted_label": null,
-   "remote": false,
-   "source": "Oracle HCM",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-11",
-   "is_new": false,
-   "sort_date": "2026-12-10"
   },
   {
    "id": "Supabase::b75ba81e-54cc-4393-a575-bc41776b0113",
@@ -1941,11 +1918,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939939002",
+   "id": "Brex::8939938002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -1964,11 +1941,11 @@
    "sort_date": "2026-11-12"
   },
   {
-   "id": "Brex::8939938002",
+   "id": "Brex::8939939002",
    "company": "Brex",
    "title": "Software Engineer II, Frontend (Banking)",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+   "location": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
    "posted": "2026-11-12",
    "posted_label": null,
    "remote": false,
@@ -2361,7 +2338,7 @@
    "location": "India, Bengaluru / India, Pune",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
    "posted": "2026-11-25",
-   "posted_label": "Posted 28 Days Ago",
+   "posted_label": "Posted 29 Days Ago",
    "remote": false,
    "source": "Workday",
    "tier": "mnc",
@@ -2445,29 +2422,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-16"
-  },
-  {
-   "id": "Amazon::10605092",
-   "company": "Amazon",
-   "title": "Software Development Engineer, SW-Device OS",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os",
-   "posted": "2026-11-13",
-   "posted_label": null,
-   "remote": false,
-   "source": "amazon.jobs",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-13"
   },
   {
    "id": "Amazon::10603992",
@@ -3140,6 +3094,12 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -3908,13 +3868,13 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 44
+   "jobs": 42
   },
   {
    "company": "American Express",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Apna",
@@ -3926,7 +3886,7 @@
    "company": "Apple",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Asana",
@@ -4070,7 +4030,7 @@
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 2
+   "jobs": 3
   },
   {
    "company": "Datadog",
@@ -4145,12 +4105,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
-   "jobs": 1
-  },
-  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4160,7 +4114,7 @@
    "company": "Fidelity",
    "ok": true,
    "info": "workday",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Figma",
@@ -4214,7 +4168,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 5
+   "jobs": 3
   },
   {
    "company": "Google",
@@ -4334,7 +4288,7 @@
    "company": "Lowe's India",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Lyft",
