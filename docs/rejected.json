@@ -168,6 +168,13 @@
   "url": "https://www.amazon.jobs/en/jobs/10502034/software-dev-engineer-wwgst-workforce-management"
  },
  {
+  "company": "Apna",
+  "title": "Full Stack Developer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "old (2026-03-18)",
+  "url": "https://apply.workable.com/apna/j/5883933961/"
+ },
+ {
   "company": "Apple",
   "title": "Software Engineer — Search & Indexing Platform, Apple Ads",
   "location": "",
@@ -483,6 +490,13 @@
   "url": "https://jobs.lever.co/drivetrain/5ebd7e09-3f2b-4c53-a0be-0649bdd84842"
  },
  {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
+ },
+ {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -540,6 +554,13 @@
  },
  {
   "company": "HP",
+  "title": "Database Engineering SME, Global Database Administration",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
   "title": "Software System Engineer",
   "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
   "why": "asks 4+ years",
@@ -551,13 +572,6 @@
   "location": "Bengaluru, Karnataka, India",
   "why": "asks 5+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "Hevo Data",
@@ -637,11 +651,18 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+  "company": "NVIDIA",
+  "title": "System Software Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -670,13 +691,6 @@
   "location": "India, Bengaluru / India, Pune",
   "why": "old (2026-07-20)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Novelcare (YC)",

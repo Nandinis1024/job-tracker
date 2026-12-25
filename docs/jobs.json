@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-25 07:41 UTC",
-  "count": 77,
-  "stretch": 43,
+  "updated": "2026-12-25 19:20 UTC",
+  "count": 79,
+  "stretch": 42,
   "new": 5,
-  "sources_ok": 178,
-  "sources_failed": 161
+  "sources_ok": 181,
+  "sources_failed": 158
  },
  "jobs": [
   {
@@ -400,29 +400,6 @@
    "sort_date": "2026-12-18"
   },
   {
-   "id": "Youshift (YC)::https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
-   "company": "Youshift (YC)",
-   "title": "Product Engineer (ES)",
-   "location": "Remote (from posting)",
-   "url": "https://www.ycombinator.com/companies/youshift/jobs/fsf89Qi-product-engineer-es",
-   "posted": null,
-   "posted_label": null,
-   "remote": false,
-   "source": "career page (browser)",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-12",
-   "is_new": false,
-   "sort_date": "2026-12-12"
-  },
-  {
    "id": "Deliveroo::8476426",
    "company": "Deliveroo",
    "title": "Software Engineer II - Full-Stack (User Data & Service team)",
@@ -444,6 +421,29 @@
    "first_seen": "2026-12-12",
    "is_new": false,
    "sort_date": "2026-12-11"
+  },
+  {
+   "id": "Apna::3CC1BC19CF",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
@@ -559,6 +559,29 @@
    "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-11-27"
+  },
+  {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-25"
   },
   {
    "id": "OpenAI::0d06daee-298b-4594-a67b-8955d07adb22",
@@ -697,6 +720,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-05"
+  },
+  {
+   "id": "Apna::B5820BBA78",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
+   "posted": "2026-10-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-10-27"
   },
   {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
@@ -1136,29 +1182,6 @@
    "sort_date": "2026-12-15"
   },
   {
-   "id": "Qualcomm::446720647233",
-   "company": "Qualcomm",
-   "title": "Associate Engineer - DFT",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720647233",
-   "posted": "2026-12-14",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-15",
-   "is_new": false,
-   "sort_date": "2026-12-14"
-  },
-  {
    "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
    "company": "Clerk",
    "title": "Developer Success Engineer",
@@ -1226,6 +1249,29 @@
    "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-09"
+  },
+  {
+   "id": "Apna::3EA6F83977",
+   "company": "Apna",
+   "title": "Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Oracle::352946",
@@ -2240,29 +2286,6 @@
    "sort_date": "2026-12-02"
   },
   {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 29 Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
-  },
-  {
    "id": "Amazon::10610382",
    "company": "Amazon",
    "title": "Software Development Engineer , PaySec, StoreSec",
@@ -2777,12 +2800,6 @@
    "jobs": 0
   },
   {
-   "company": "Apna",
-   "ok": false,
-   "info": "no board found for slugs ['apna', 'apnatime']",
-   "jobs": 0
-  },
-  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -2909,12 +2926,6 @@
    "jobs": 0
   },
   {
-   "company": "CrewAI",
-   "ok": false,
-   "info": "no board found for slugs ['crewai']",
-   "jobs": 0
-  },
-  {
    "company": "Cult.fit",
    "ok": false,
    "info": "no board found for slugs ['curefit', 'cultfit']",
@@ -3014,12 +3025,6 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
-   "jobs": 0
-  },
-  {
-   "company": "Expedia Group",
-   "ok": false,
-   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -3797,6 +3802,12 @@
    "jobs": 0
   },
   {
+   "company": "Apna",
+   "ok": true,
+   "info": "workable:apna",
+   "jobs": 4
+  },
+  {
    "company": "Apple",
    "ok": true,
    "info": "browser",
@@ -3935,6 +3946,12 @@
    "jobs": 0
   },
   {
+   "company": "CrewAI",
+   "ok": true,
+   "info": "workable:crewai",
+   "jobs": 0
+  },
+  {
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
@@ -4011,6 +4028,12 @@
    "ok": true,
    "info": "ashby:even",
    "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": true,
+   "info": "browser",
+   "jobs": 1
   },
   {
    "company": "Fampay",
@@ -4448,7 +4471,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 10
+   "jobs": 9
   },
   {
    "company": "Ramp",
@@ -4766,7 +4789,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 7
+   "jobs": 6
   },
   {
    "company": "Zania",
