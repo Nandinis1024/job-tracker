@@ -546,6 +546,27 @@
   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer"
  },
  {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+ },
+ {
+  "company": "HP",
+  "title": "Database Engineering SME, Global Database Administration",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
+  "title": "Software System Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
   "company": "Hevo Data",
   "title": "SDE II",
   "location": "Bangalore, India",
@@ -621,6 +642,41 @@
   "location": "Bengaluru",
   "why": "not a software title",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "CAD Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Chip Power Estimation Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer - EDA Infrastructure",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "Novelcare (YC)",
@@ -922,20 +978,6 @@
   "location": "India (Remote)",
   "why": "old (2026-07-20)",
   "url": "https://jobs.ashbyhq.com/SigNoz/f4273207-6f44-40cc-81b0-b1d8b288dc45"
- },
- {
-  "company": "Signoz (YC)",
-  "title": "Exceptional Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/3YUsjJ8-exceptional-engineer"
- },
- {
-  "company": "Signoz (YC)",
-  "title": "Growth Engineer, Open Source",
-  "location": "Remote (from posting) India",
-  "why": "not a software title",
-  "url": "https://www.ycombinator.com/companies/signoz/jobs/7uiVVvh-growth-engineer-open-source"
  },
  {
   "company": "Spenmo (YC)",

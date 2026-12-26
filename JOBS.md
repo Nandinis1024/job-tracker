@@ -1,5 +1,5 @@
-# Job tracker — 78 openings (2 new)
-_Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 79 openings (2 new)
+_Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -35,6 +35,7 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 |  | Qualcomm | [Databricks Full Stack AI Developer](https://careers.qualcomm.com/careers/job/446720751091) | Hyderabad, Telangāna, India / Bangalore, India | Check experience | 2026-12-01 |
 |  | Bolna | [Product Engineer, Backend](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) | Bengaluru / India | 2+ yrs | 2026-11-27 |
 |  | Bolna | [Product Engineer, Voice AI](https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac) | Bengaluru / India | 2+ yrs | 2026-11-27 |
+|  | Morgan Stanley | [Full Stack Java Developer](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825) | New York, New York, United States of America | Check experience | 2026-11-26 |
 |  | OpenAI | [Software Engineer, Full Stack — ChatGPT Voice](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) | San Francisco / United States (Remote) | Check experience | 2026-11-24 |
 |  | Affirm | [Software Engineer II, Full stack (Open Banking)](https://job-boards.greenhouse.io/affirm/jobs/8197543003) | Remote UK | SDE-2 · Check experience | 2026-11-19 |
 |  | Deliveroo | [Software Engineer II (Full-Stack) - Growth](https://job-boards.greenhouse.io/deliveroo/jobs/8286801) | London, United Kingdom - Deliveroo | SDE-2 · Check experience | 2026-11-18 |
@@ -124,6 +125,7 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-08 |
 |  | Amazon | [Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)](https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-04 |
 |  | Amazon | [Software Development Engineer, Buyer Fraud Prevention](https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-02 |
+|  | NVIDIA | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru / India, Pune | 3+ yrs (stretch) | 2026-11-25 |
 |  | Amazon | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-23 |
 |  | Amazon | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
 |  | Amazon | [Software Development Engineer, Amazon Business India](https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-16 |
@@ -150,19 +152,14 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 ## Sources that failed this run
 
 - Acko: no board found for slugs ['acko']
-- Adobe: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
 - Appsmith: no board found for slugs ['appsmith']
 - Ather Energy: no board found for slugs ['atherenergy', 'ather']
 - Atomicwork: no board found for slugs ['atomicwork']
-- Autodesk: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs
 - Automattic: no board found for slugs ['automattic']
 - BigBasket: no board found for slugs ['bigbasket']
 - Bitespeed: no board found for slugs ['bitespeed']
-- BlackRock: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs
 - Blinkit: no board found for slugs ['blinkit']
 - Booking.com: URLError: <urlopen error [Errno -2] Name or service not known> for https://jobs.booking.com/api/jobs?location=Bengaluru&page=1&internal=false&sortBy=posted_date&descending=true
-- Broadcom: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs
-- BrowserStack: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs
 - Builder.io: no board found for slugs ['builderio', 'builder']
 - Cal.com: no board found for slugs ['cal', 'calcom']
 - Canva: no board found for slugs ['canva', 'Canva']
@@ -185,7 +182,6 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - Delhivery: no board found for slugs ['delhivery']
 - Delivery Hero: no board found for slugs ['DeliveryHero', 'deliveryhero']
 - Dhan: no board found for slugs ['dhan', 'raisesecurities']
-- Disney: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs
 - Doist: no board found for slugs ['doist']
 - Dream11 / Dream Sports: Lever board 'dreamsports' not found
 - Dub: no board found for slugs ['dub']
@@ -195,7 +191,6 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - Eruditus: no board found for slugs ['eruditus']
 - Exotel: no board found for slugs ['exotel']
 - Fello: no board found for slugs ['fello']
-- Fidelity: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs
 - Flipkart: RuntimeError: no job links found on page (site layout may have changed)
 - Floworks: no board found for slugs ['floworks']
 - Framer: no board found for slugs ['framer']
@@ -205,7 +200,6 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - Gojek / GoTo: no board found for slugs ['gojek', 'gotogroup']
 - Grammarly: no board found for slugs ['grammarly']
 - Gupshup: no board found for slugs ['gupshup']
-- HP: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
 - Haptik: no board found for slugs ['haptik']
 - Hashnode: no board found for slugs ['hashnode']
 - Hasura: no board found for slugs ['hasura']
@@ -217,7 +211,6 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - INDmoney: no board found for slugs ['indmoney']
 - InVideo: no board found for slugs ['invideo']
 - Innovaccer: no board found for slugs ['innovaccer']
-- Intel: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 - JPMorgan Chase: HTTP 302 for https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,facetsLi
 - Jumbotail: no board found for slugs ['jumbotail']
 - Jupiter: no board found for slugs ['jupiter', 'jupitermoney']
@@ -237,14 +230,10 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - M2P Fintech: no board found for slugs ['m2p', 'm2pfintech']
 - Mamaearth / Honasa: no board found for slugs ['honasa', 'mamaearth']
 - Masai School: no board found for slugs ['masai', 'masaischool']
-- Mastercard: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
 - Maxim AI: no board found for slugs ['maxim', 'getmaxim']
 - Middleware: no board found for slugs ['middleware', 'middlewareio']
 - MoEngage: no board found for slugs ['moengage']
 - Mokobara: no board found for slugs ['mokobara']
-- Morgan Stanley: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs
-- Motorola Solutions: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs
-- NVIDIA: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 - Neodocs: no board found for slugs ['neodocs']
 - Nutanix: no board found for slugs ['nutanix']
 - Nykaa: no board found for slugs ['nykaa']
@@ -291,15 +280,12 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - Sprinto: no board found for slugs ['sprinto']
 - Spry: no board found for slugs ['spry', 'sprytherapy']
 - Stable Money: no board found for slugs ['stablemoney']
-- State Street: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs
 - Sugar Cosmetics: no board found for slugs ['sugarcosmetics']
 - Superjoin: no board found for slugs ['superjoin']
 - Supermemory: no board found for slugs ['supermemory']
 - Swiggy: RuntimeError: no job links found on page (site layout may have changed)
-- Target: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs
 - Teachmint: no board found for slugs ['teachmint']
 - Testbook: no board found for slugs ['testbook']
-- Thomson Reuters: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://thomsonreuters.wd5.myworkdayjobs.com/wday/cxs/thomsonreuters/External_Career_Site/jobs
 - Toddle: no board found for slugs ['toddle', 'toddleapp']
 - ToolJet: no board found for slugs ['tooljet']
 - Tracxn: no board found for slugs ['tracxn']
@@ -315,7 +301,6 @@ _Updated 2026-12-26 07:18 UTC · official career sites only · sorted Frontend �
 - Wells Fargo: RuntimeError: no job links found on page (site layout may have changed)
 - Wint Wealth: no board found for slugs ['wintwealth', 'wint']
 - WisdomAI: no board found for slugs ['wisdomai']
-- Workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0) for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs
 - Writesonic: no board found for slugs ['writesonic']
 - Yellow.ai: no board found for slugs ['yellowai', 'yellow']
 - Yulu: no board found for slugs ['yulu']
