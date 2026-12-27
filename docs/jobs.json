@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-27 07:17 UTC",
-  "count": 78,
-  "stretch": 42,
+  "updated": "2026-12-27 18:29 UTC",
+  "count": 80,
+  "stretch": 43,
   "new": 0,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "sources_ok": 180,
+  "sources_failed": 159
  },
  "jobs": [
   {
@@ -557,6 +557,29 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-05",
+   "is_new": false,
+   "sort_date": "2026-11-27"
+  },
+  {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-11-27",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-27"
   },
@@ -1157,6 +1180,29 @@
    "first_seen": "2026-12-15",
    "is_new": false,
    "sort_date": "2026-12-15"
+  },
+  {
+   "id": "Qualcomm::446720647233",
+   "company": "Qualcomm",
+   "title": "Associate Engineer - DFT",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720647233",
+   "posted": "2026-12-14",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-15",
+   "is_new": false,
+   "sort_date": "2026-12-14"
   },
   {
    "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
@@ -2263,6 +2309,29 @@
    "sort_date": "2026-12-02"
   },
   {
+   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru / India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-25"
+  },
+  {
    "id": "Amazon::10610382",
    "company": "Amazon",
    "title": "Software Development Engineer , PaySec, StoreSec",
@@ -3005,6 +3074,12 @@
    "jobs": 0
   },
   {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
+   "jobs": 0
+  },
+  {
    "company": "Fello",
    "ok": false,
    "info": "no board found for slugs ['fello']",
@@ -3128,6 +3203,12 @@
    "company": "Innovaccer",
    "ok": false,
    "info": "no board found for slugs ['innovaccer']",
+   "jobs": 0
+  },
+  {
+   "company": "JPMorgan Chase",
+   "ok": false,
+   "info": "HTTP 302 for https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,facetsLi",
    "jobs": 0
   },
   {
@@ -4001,12 +4082,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
-   "jobs": 1
-  },
-  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4160,12 +4235,6 @@
    "company": "Intuit",
    "ok": true,
    "info": "browser",
-   "jobs": 0
-  },
-  {
-   "company": "JPMorgan Chase",
-   "ok": true,
-   "info": "oracle_hcm",
    "jobs": 0
   },
   {
@@ -4448,7 +4517,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 9
+   "jobs": 10
   },
   {
    "company": "Ramp",
