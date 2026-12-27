@@ -455,20 +455,6 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
  },
  {
-  "company": "Databricks",
-  "title": "AI Engineer, AI FDE",
-  "location": "Bengaluru, India | Karnataka, India",
-  "why": "not a software title",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002"
- },
- {
-  "company": "Databricks",
-  "title": "Evergreen - AI Engineer, AI FDE",
-  "location": "Mumbai, India | Karnataka, India",
-  "why": "not a software title",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002"
- },
- {
   "company": "Drivetrain",
   "title": "Backend Engineer",
   "location": "India (Remote)",
@@ -547,10 +533,10 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "HP",
@@ -561,10 +547,10 @@
  },
  {
   "company": "HP",
-  "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "not a software title",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -644,11 +630,18 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
  },
  {
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+ },
+ {
   "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+  "title": "System Software Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
  },
  {
   "company": "NVIDIA",
@@ -677,6 +670,13 @@
   "location": "India, Bengaluru / India, Pune",
   "why": "old (2026-07-20)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Novelcare (YC)",
@@ -921,14 +921,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Recall Ai (YC)",

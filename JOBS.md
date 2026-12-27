@@ -1,5 +1,5 @@
-# Job tracker — 79 openings (2 new)
-_Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
+# Job tracker — 78 openings (0 new)
+_Updated 2026-12-27 07:17 UTC · official career sites only · sorted Frontend → Full-stack → General SWE → Backend, newest first._
 
 
 ## Frontend
@@ -35,7 +35,6 @@ _Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend �
 |  | Qualcomm | [Databricks Full Stack AI Developer](https://careers.qualcomm.com/careers/job/446720751091) | Hyderabad, Telangāna, India / Bangalore, India | Check experience | 2026-12-01 |
 |  | Bolna | [Product Engineer, Backend](https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b) | Bengaluru / India | 2+ yrs | 2026-11-27 |
 |  | Bolna | [Product Engineer, Voice AI](https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac) | Bengaluru / India | 2+ yrs | 2026-11-27 |
-|  | Morgan Stanley | [Full Stack Java Developer](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825) | New York, New York, United States of America | Check experience | 2026-11-26 |
 |  | OpenAI | [Software Engineer, Full Stack — ChatGPT Voice](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) | San Francisco / United States (Remote) | Check experience | 2026-11-24 |
 |  | Affirm | [Software Engineer II, Full stack (Open Banking)](https://job-boards.greenhouse.io/affirm/jobs/8197543003) | Remote UK | SDE-2 · Check experience | 2026-11-19 |
 |  | Deliveroo | [Software Engineer II (Full-Stack) - Growth](https://job-boards.greenhouse.io/deliveroo/jobs/8286801) | London, United Kingdom - Deliveroo | SDE-2 · Check experience | 2026-11-18 |
@@ -57,7 +56,7 @@ _Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend �
 
 | | Company | Role | Location | Fit | Posted |
 |---|---|---|---|---|---|
-| 🆕 | Microsoft | [Software Engineering IC4](https://apply.careers.microsoft.com/careers/job/1970393557138194) | India, Telangana, Hyderabad / India, Karnataka, Bangalore | Check experience | 2026-12-24 |
+|  | Microsoft | [Software Engineering IC4](https://apply.careers.microsoft.com/careers/job/1970393557138194) | India, Telangana, Hyderabad / India, Karnataka, Bangalore | Check experience | 2026-12-24 |
 |  | Lowe's India | [Associate Software Engineer](https://talent.lowes.com/in/en/job/JR-02707305/Associate-Software-Engineer) | Bengaluru (from posting) | Entry-level match | seen 2026-12-23 |
 |  | PayPal | [Software Engineer](https://paypal.eightfold.ai/careers/job/274924248126) | Bangalore, Karnataka, India / Chennai, Tamil Nadu, India | Check experience | 2026-12-23 |
 |  | Qualcomm | [Linux Software Engineer](https://careers.qualcomm.com/careers/job/446719814299) | Bangalore, India | Check experience | 2026-12-23 |
@@ -125,7 +124,6 @@ _Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10623362/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-08 |
 |  | Amazon | [Software Development Engineer, Ads AI Core Infra, Ads Datalake (Advertising Core Infra)](https://www.amazon.jobs/en/jobs/10621187/software-development-engineer-ads-ai-core-infra-ads-datalake-advertising-core-infra) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-04 |
 |  | Amazon | [Software Development Engineer, Buyer Fraud Prevention](https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-12-02 |
-|  | NVIDIA | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru / India, Pune | 3+ yrs (stretch) | 2026-11-25 |
 |  | Amazon | [Software Development Engineer , PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10610382/software-development-engineer-paysec-storesec) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-23 |
 |  | Amazon | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
 |  | Amazon | [Software Development Engineer, Amazon Business India](https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-16 |
@@ -144,7 +142,7 @@ _Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend �
 |  | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10571791/software-development-engineer) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-07 |
 |  | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10571786/software-development-engineer) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-07 |
 |  | Amazon | [Software Development Engineer, Amazon](https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-07 |
-| 🆕 | Amazon | [Software Dev Engineer, Int'l TechnologyEURegionalfund](https://www.amazon.jobs/en/jobs/10569098/software-dev-engineer-int-l-technologyeuregionalfund) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-05 |
+|  | Amazon | [Software Dev Engineer, Int'l TechnologyEURegionalfund](https://www.amazon.jobs/en/jobs/10569098/software-dev-engineer-int-l-technologyeuregionalfund) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-05 |
 |  | Amazon | [Software Development Engineer, Amazon Flex](https://www.amazon.jobs/en/jobs/10568413/software-development-engineer-amazon-flex) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-10-02 |
 |  | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10530754/software-development-engineer) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-09-06 |
 |  | Amazon | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND | 3+ yrs (stretch) | 2026-11-18 |
@@ -211,7 +209,6 @@ _Updated 2026-12-26 18:06 UTC · official career sites only · sorted Frontend �
 - INDmoney: no board found for slugs ['indmoney']
 - InVideo: no board found for slugs ['invideo']
 - Innovaccer: no board found for slugs ['innovaccer']
-- JPMorgan Chase: HTTP 302 for https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,facetsLi
 - Jumbotail: no board found for slugs ['jumbotail']
 - Jupiter: no board found for slugs ['jupiter', 'jupitermoney']
 - Juspay: no jobs in JSON (format changed?)

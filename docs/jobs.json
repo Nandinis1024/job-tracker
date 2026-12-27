@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-26 18:06 UTC",
-  "count": 79,
-  "stretch": 43,
-  "new": 2,
-  "sources_ok": 181,
-  "sources_failed": 158
+  "updated": "2026-12-27 07:17 UTC",
+  "count": 78,
+  "stretch": 42,
+  "new": 0,
+  "sources_ok": 182,
+  "sources_failed": 157
  },
  "jobs": [
   {
@@ -561,29 +561,6 @@
    "sort_date": "2026-11-27"
   },
   {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-26",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-26"
-  },
-  {
    "id": "OpenAI::0d06daee-298b-4594-a67b-8955d07adb22",
    "company": "OpenAI",
    "title": "Software Engineer, Full Stack — ChatGPT Voice",
@@ -971,7 +948,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-24"
   },
   {
@@ -2286,29 +2263,6 @@
    "sort_date": "2026-12-02"
   },
   {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
-  },
-  {
    "id": "Amazon::10610382",
    "company": "Amazon",
    "title": "Software Development Engineer , PaySec, StoreSec",
@@ -2742,7 +2696,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-24",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-10-05"
   },
   {
@@ -3174,12 +3128,6 @@
    "company": "Innovaccer",
    "ok": false,
    "info": "no board found for slugs ['innovaccer']",
-   "jobs": 0
-  },
-  {
-   "company": "JPMorgan Chase",
-   "ok": false,
-   "info": "HTTP 302 for https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,facetsLi",
    "jobs": 0
   },
   {
@@ -3978,7 +3926,7 @@
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
-   "jobs": 3
+   "jobs": 1
   },
   {
    "company": "Datadog",
@@ -4212,6 +4160,12 @@
    "company": "Intuit",
    "ok": true,
    "info": "browser",
+   "jobs": 0
+  },
+  {
+   "company": "JPMorgan Chase",
+   "ok": true,
+   "info": "oracle_hcm",
    "jobs": 0
   },
   {
