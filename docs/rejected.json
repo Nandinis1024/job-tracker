@@ -189,6 +189,13 @@
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
  },
  {
+  "company": "Autostep (YC)",
+  "title": "SWE/AI Engineer/FDE Contractor",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
+ },
+ {
   "company": "Besimple Ai (YC)",
   "title": "RL Environment Engineer (Full-time, Part-time, or Contract)",
   "location": "Remote (from posting)",
@@ -469,6 +476,13 @@
   "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce"
  },
  {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
+ },
+ {
   "company": "Figma",
   "title": "Software Engineer - Full Stack",
   "location": "San Francisco, CA • New York, NY • United States | Canada, U",
@@ -526,13 +540,6 @@
  },
  {
   "company": "HP",
-  "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
   "why": "asks 5+ years",
@@ -544,6 +551,13 @@
   "location": "2 Locations",
   "why": "location",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
+  "title": "Software System Engineer",
+  "location": "2 Locations",
+  "why": "location",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
  },
  {
   "company": "Hevo Data",
@@ -590,13 +604,6 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
   "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
@@ -612,6 +619,13 @@
   "company": "MongoDB",
   "title": "Technical Services Engineer",
   "location": "Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
+  "location": "Bengaluru",
   "why": "asks 6+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
  },
@@ -621,6 +635,13 @@
   "location": "Bengaluru",
   "why": "not a software title",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+ },
+ {
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
  },
  {
   "company": "NVIDIA",
@@ -866,6 +887,13 @@
   "location": "United States",
   "why": "old (2026-08-18)",
   "url": "https://jobs.ashbyhq.com/plane/9abf509a-e3e6-4806-b457-ef31ed9adc7f"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Synthesis Engineer",
+  "location": "Bangalore, India",
+  "why": "not a software title",
+  "url": "https://careers.qualcomm.com/careers/job/446722995032"
  },
  {
   "company": "Qualcomm",
