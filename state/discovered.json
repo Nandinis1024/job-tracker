@@ -466,5 +466,13 @@
  "Mem0": [
   "ashby",
   "mem0"
+ ],
+ "CrewAI": [
+  "workable",
+  "crewai"
+ ],
+ "Apna": [
+  "workable",
+  "apna"
  ]
 }

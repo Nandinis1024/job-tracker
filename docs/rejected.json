@@ -9,16 +9,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote Canada | Remote Canada, Remote US",
+  "location": "Remote US | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer II, Fullstack (App Experience)",
-  "location": "Remote US | Remote Canada, Remote US",
+  "location": "Remote Canada | Remote Canada, Remote US",
   "why": "asks 5+ years",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003"
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003"
  },
  {
   "company": "Affirm",
@@ -140,6 +140,13 @@
   "url": "https://www.amazon.jobs/en/jobs/10502034/software-dev-engineer-wwgst-workforce-management"
  },
  {
+  "company": "Apna",
+  "title": "Full Stack Developer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "old (2026-03-18)",
+  "url": "https://apply.workable.com/apna/j/5883933961/"
+ },
+ {
   "company": "Apple",
   "title": "Facilities Engineer",
   "location": "",
@@ -243,13 +250,6 @@
   "location": "Bengaluru, Karnataka, India",
   "why": "not a software title",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164214437-eaxle-engineering-order-management"
- },
- {
-  "company": "Bosch",
-  "title": "Generative AI & Agent Systems Engineer",
-  "location": "bangalore, , India",
-  "why": "not a software title",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163675569-generative-ai-agent-systems-engineer"
  },
  {
   "company": "Bosch",
@@ -420,13 +420,6 @@
   "url": "https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003"
  },
  {
-  "company": "Cyble (YC)",
-  "title": "CTO / SVP of Engineering",
-  "location": "Bengaluru (from posting)",
-  "why": "asks 15+ years",
-  "url": "https://www.ycombinator.com/companies/cyble/jobs/nd6SoAb-cto-svp-of-engineering"
- },
- {
   "company": "Databricks",
   "title": "Workday Integration Developer",
   "location": "Bengaluru, India",
@@ -446,6 +439,13 @@
   "location": "India (Remote)",
   "why": "old (2024-11-06)",
   "url": "https://jobs.lever.co/drivetrain/cd39cc4e-056e-444c-8c17-9f97e34ddbce"
+ },
+ {
+  "company": "Expedia Group",
+  "title": "Oracle Cloud EPM TRCS Engineer",
+  "location": "India - Bangalore | Technology",
+  "why": "asks 7+ years",
+  "url": "https://careers.expediagroup.com/job/oracle-cloud-epm-trcs-engineer/bangalore-bangalore/R-111464-1/"
  },
  {
   "company": "Figma",
@@ -505,24 +505,24 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -569,13 +569,6 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
   "location": "Bengaluru; Gurugram",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
@@ -586,6 +579,13 @@
   "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
+  "location": "Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -607,13 +607,6 @@
   "location": "New York, New York, United States of America",
   "why": "asks 5+ years",
   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -642,6 +635,13 @@
   "location": "India, Bengaluru / India, Pune",
   "why": "old (2026-07-20)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "Novelcare (YC)",

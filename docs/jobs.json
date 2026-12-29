@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-29 08:22 UTC",
-  "count": 77,
+  "updated": "2026-12-29 20:47 UTC",
+  "count": 80,
   "stretch": 44,
   "new": 4,
-  "sources_ok": 179,
-  "sources_failed": 160
+  "sources_ok": 182,
+  "sources_failed": 157
  },
  "jobs": [
   {
@@ -469,6 +469,29 @@
    "sort_date": "2026-12-11"
   },
   {
+   "id": "Apna::3CC1BC19CF",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
+  },
+  {
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "company": "Entangl (YC)",
    "title": "Full Stack Engineer",
@@ -720,6 +743,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-11-05"
+  },
+  {
+   "id": "Apna::B5820BBA78",
+   "company": "Apna",
+   "title": "Full Stack Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
+   "posted": "2026-10-27",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Full-stack",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-10-27"
   },
   {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
@@ -1010,7 +1056,7 @@
    "tier": "mnc",
    "category": "Software Engineer (general)",
    "loc_kind": "Bangalore",
-   "min_years": null,
+   "min_years": 2,
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
@@ -1249,6 +1295,29 @@
    "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-09"
+  },
+  {
+   "id": "Apna::3EA6F83977",
+   "company": "Apna",
+   "title": "Software Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
+   "posted": "2026-12-07",
+   "posted_label": null,
+   "remote": false,
+   "source": "Workable",
+   "tier": "startup",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-07",
+   "is_new": false,
+   "sort_date": "2026-12-07"
   },
   {
    "id": "Oracle::352946",
@@ -2800,12 +2869,6 @@
    "jobs": 0
   },
   {
-   "company": "Apna",
-   "ok": false,
-   "info": "no board found for slugs ['apna', 'apnatime']",
-   "jobs": 0
-  },
-  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -2932,12 +2995,6 @@
    "jobs": 0
   },
   {
-   "company": "CrewAI",
-   "ok": false,
-   "info": "no board found for slugs ['crewai']",
-   "jobs": 0
-  },
-  {
    "company": "Cult.fit",
    "ok": false,
    "info": "no board found for slugs ['curefit', 'cultfit']",
@@ -3037,12 +3094,6 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
-   "jobs": 0
-  },
-  {
-   "company": "Expedia Group",
-   "ok": false,
-   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -3814,6 +3865,12 @@
    "jobs": 0
   },
   {
+   "company": "Apna",
+   "ok": true,
+   "info": "workable:apna",
+   "jobs": 4
+  },
+  {
    "company": "Apple",
    "ok": true,
    "info": "browser",
@@ -3871,7 +3928,7 @@
    "company": "Bosch",
    "ok": true,
    "info": "smartrecruiters",
-   "jobs": 24
+   "jobs": 23
   },
   {
    "company": "Brex",
@@ -3952,6 +4009,12 @@
    "jobs": 0
   },
   {
+   "company": "CrewAI",
+   "ok": true,
+   "info": "workable:crewai",
+   "jobs": 0
+  },
+  {
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
@@ -4028,6 +4091,12 @@
    "ok": true,
    "info": "ashby:even",
    "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": true,
+   "info": "browser",
+   "jobs": 1
   },
   {
    "company": "Fampay",
@@ -4789,7 +4858,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 8
+   "jobs": 7
   },
   {
    "company": "Zania",
