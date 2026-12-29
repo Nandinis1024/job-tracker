@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-28 23:23 UTC",
-  "count": 81,
+  "updated": "2026-12-29 08:22 UTC",
+  "count": 77,
   "stretch": 44,
   "new": 4,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "sources_ok": 179,
+  "sources_failed": 160
  },
  "jobs": [
   {
@@ -469,29 +469,6 @@
    "sort_date": "2026-12-11"
   },
   {
-   "id": "Apna::3CC1BC19CF",
-   "company": "Apna",
-   "title": "Full Stack Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/3CC1BC19CF/",
-   "posted": "2026-12-07",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-07",
-   "is_new": false,
-   "sort_date": "2026-12-07"
-  },
-  {
    "id": "Entangl (YC)::https://www.ycombinator.com/companies/entangl/jobs/CJBPxvX-full-stack-engineer",
    "company": "Entangl (YC)",
    "title": "Full Stack Engineer",
@@ -559,29 +536,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-01"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-11-28",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-28"
   },
   {
    "id": "Bolna::f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
@@ -768,29 +722,6 @@
    "sort_date": "2026-11-05"
   },
   {
-   "id": "Apna::B5820BBA78",
-   "company": "Apna",
-   "title": "Full Stack Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/B5820BBA78/",
-   "posted": "2026-10-27",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Full-stack",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-10-27"
-  },
-  {
    "id": "OpenAI::191e42f8-cd62-4082-8f72-505c26505e67",
    "company": "OpenAI",
    "title": "Full Stack Software Engineer, Growth Pricing",
@@ -860,11 +791,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -883,11 +814,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1318,29 +1249,6 @@
    "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-09"
-  },
-  {
-   "id": "Apna::3EA6F83977",
-   "company": "Apna",
-   "title": "Software Developer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/apna/j/3EA6F83977/",
-   "posted": "2026-12-07",
-   "posted_label": null,
-   "remote": false,
-   "source": "Workable",
-   "tier": "startup",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-07",
-   "is_new": false,
-   "sort_date": "2026-12-07"
   },
   {
    "id": "Oracle::352946",
@@ -2892,6 +2800,12 @@
    "jobs": 0
   },
   {
+   "company": "Apna",
+   "ok": false,
+   "info": "no board found for slugs ['apna', 'apnatime']",
+   "jobs": 0
+  },
+  {
    "company": "Appsmith",
    "ok": false,
    "info": "no board found for slugs ['appsmith']",
@@ -3018,6 +2932,12 @@
    "jobs": 0
   },
   {
+   "company": "CrewAI",
+   "ok": false,
+   "info": "no board found for slugs ['crewai']",
+   "jobs": 0
+  },
+  {
    "company": "Cult.fit",
    "ok": false,
    "info": "no board found for slugs ['curefit', 'cultfit']",
@@ -3117,6 +3037,12 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -3888,16 +3814,10 @@
    "jobs": 0
   },
   {
-   "company": "Apna",
-   "ok": true,
-   "info": "workable:apna",
-   "jobs": 4
-  },
-  {
    "company": "Apple",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "Asana",
@@ -4032,12 +3952,6 @@
    "jobs": 0
   },
   {
-   "company": "CrewAI",
-   "ok": true,
-   "info": "workable:crewai",
-   "jobs": 0
-  },
-  {
    "company": "Databricks",
    "ok": true,
    "info": "greenhouse",
@@ -4116,12 +4030,6 @@
    "jobs": 0
   },
   {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
-   "jobs": 1
-  },
-  {
    "company": "Fampay",
    "ok": true,
    "info": "lever:fampay",
@@ -4185,7 +4093,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 3
+   "jobs": 4
   },
   {
    "company": "Google",
@@ -4653,7 +4561,7 @@
    "company": "Sarvam AI",
    "ok": true,
    "info": "ashby:sarvam",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "Scaler / InterviewBit",
