@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-29 20:47 UTC",
+  "updated": "2026-12-30 07:55 UTC",
   "count": 80,
   "stretch": 44,
-  "new": 4,
+  "new": 5,
   "sources_ok": 182,
   "sources_failed": 157
  },
@@ -352,29 +352,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-17"
-  },
-  {
-   "id": "Stripe::8130927",
-   "company": "Stripe",
-   "title": "Software Engineer, New Grad - Frontend",
-   "location": "Barcelona | ES-Barcelona",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130927",
-   "posted": "2026-08-31",
-   "posted_label": null,
-   "remote": false,
-   "source": "Greenhouse",
-   "tier": "mnc",
-   "category": "Frontend",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-08-31"
   },
   {
    "id": "Qualcomm::446722986773",
@@ -837,11 +814,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -860,11 +837,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -1056,7 +1033,7 @@
    "tier": "mnc",
    "category": "Software Engineer (general)",
    "loc_kind": "Bangalore",
-   "min_years": 2,
+   "min_years": null,
    "fit": "Entry-level match",
    "entry": true,
    "stretch": false,
@@ -1686,6 +1663,29 @@
    "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-09-17"
+  },
+  {
+   "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
+   "company": "SAP Labs",
+   "title": "Associate Platform Engineering",
+   "location": "Bengaluru (from posting)",
+   "url": "https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
+   "posted": null,
+   "posted_label": null,
+   "remote": false,
+   "source": "career page (browser)",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": 1,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "sort_date": "2026-12-30"
   },
   {
    "id": "Google::137868421533442758",
@@ -4096,7 +4096,7 @@
    "company": "Expedia Group",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 0
   },
   {
    "company": "Fampay",
@@ -4162,7 +4162,7 @@
    "company": "Goldman Sachs",
    "ok": true,
    "info": "browser",
-   "jobs": 4
+   "jobs": 3
   },
   {
    "company": "Google",
@@ -4600,7 +4600,7 @@
    "company": "SAP Labs",
    "ok": true,
    "info": "browser",
-   "jobs": 1
+   "jobs": 2
   },
   {
    "company": "STAGE",
@@ -4858,7 +4858,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 7
+   "jobs": 6
   },
   {
    "company": "Zania",
