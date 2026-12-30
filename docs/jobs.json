@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-30 07:55 UTC",
-  "count": 80,
-  "stretch": 44,
-  "new": 5,
-  "sources_ok": 182,
-  "sources_failed": 157
+  "updated": "2026-12-30 20:15 UTC",
+  "count": 81,
+  "stretch": 43,
+  "new": 6,
+  "sources_ok": 183,
+  "sources_failed": 156
  },
  "jobs": [
   {
@@ -814,11 +814,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -837,11 +837,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -950,6 +950,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-01"
+  },
+  {
+   "id": "PayPal::274924240530",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.eightfold.ai/careers/job/274924240530",
+   "posted": "2026-12-30",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-30",
+   "is_new": true,
+   "sort_date": "2026-12-30"
   },
   {
    "id": "Oracle::354416",
@@ -2330,29 +2353,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "India, Bengaluru / India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-25",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": 3,
-   "fit": "3+ yrs (stretch)",
-   "entry": false,
-   "stretch": true,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10610382",
@@ -3787,12 +3787,6 @@
    "jobs": 0
   },
   {
-   "company": "Zluri",
-   "ok": false,
-   "info": "no board found for slugs ['zluri']",
-   "jobs": 0
-  },
-  {
    "company": "Zolve",
    "ok": false,
    "info": "no board found for slugs ['zolve']",
@@ -3826,7 +3820,7 @@
    "company": "Affirm",
    "ok": true,
    "info": "greenhouse:affirm",
-   "jobs": 8
+   "jobs": 6
   },
   {
    "company": "AiPrise",
@@ -4486,7 +4480,7 @@
    "company": "PayPal",
    "ok": true,
    "info": "eightfold",
-   "jobs": 0
+   "jobs": 1
   },
   {
    "company": "Perplexity",
@@ -4882,6 +4876,12 @@
    "company": "Zeta",
    "ok": true,
    "info": "lever:zeta",
+   "jobs": 0
+  },
+  {
+   "company": "Zluri",
+   "ok": true,
+   "info": "bamboohr:zluri",
    "jobs": 0
   },
   {
