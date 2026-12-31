@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-30 20:15 UTC",
+  "updated": "2026-12-31 07:58 UTC",
   "count": 81,
-  "stretch": 43,
-  "new": 6,
+  "stretch": 44,
+  "new": 3,
   "sources_ok": 183,
   "sources_failed": 156
  },
@@ -373,7 +373,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-28",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-28"
   },
   {
@@ -513,6 +513,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
+  },
+  {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-12-01",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-12-01"
   },
   {
    "id": "Qualcomm::446720751091",
@@ -929,29 +952,6 @@
    "sort_date": "2026-09-02"
   },
   {
-   "id": "Plaid::8de90516-8070-42c5-8b04-267bf6785bea",
-   "company": "Plaid",
-   "title": "Software Engineer, Full Stack",
-   "location": "Seattle Office / United States",
-   "url": "https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea",
-   "posted": "2026-09-01",
-   "posted_label": null,
-   "remote": false,
-   "source": "Ashby",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": 2,
-   "fit": "2+ yrs",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-01"
-  },
-  {
    "id": "PayPal::274924240530",
    "company": "PayPal",
    "title": "Software Engineer",
@@ -994,7 +994,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-28",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-28"
   },
   {
@@ -1017,7 +1017,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-28",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-28"
   },
   {
@@ -1435,29 +1435,6 @@
    "sort_date": "2026-11-25"
   },
   {
-   "id": "Hevo Data::4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "company": "Hevo Data",
-   "title": "Associate SDE",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "posted": "2026-11-18",
-   "posted_label": null,
-   "remote": false,
-   "source": "Lever",
-   "tier": "startup",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-11-18"
-  },
-  {
    "id": "Rubrik::8349847",
    "company": "Rubrik",
    "title": "Software Engineer",
@@ -1686,6 +1663,29 @@
    "first_seen": "2026-12-05",
    "is_new": false,
    "sort_date": "2026-09-17"
+  },
+  {
+   "id": "NVIDIA::/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
+   "company": "NVIDIA",
+   "title": "Platform Software Engineer – Factory",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
+   "posted": "2026-12-31",
+   "posted_label": "Posted Today",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Backend",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "sort_date": "2026-12-31"
   },
   {
    "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
@@ -2029,7 +2029,7 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-28",
-   "is_new": true,
+   "is_new": false,
    "sort_date": "2026-12-28"
   },
   {
@@ -2353,6 +2353,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
+  },
+  {
+   "id": "NVIDIA::/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru / India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-11-25"
   },
   {
    "id": "Amazon::10610382",
@@ -4210,7 +4233,7 @@
    "company": "Hevo Data",
    "ok": true,
    "info": "lever:hevodata",
-   "jobs": 3
+   "jobs": 2
   },
   {
    "company": "HighLevel",
@@ -4396,7 +4419,7 @@
    "company": "NVIDIA",
    "ok": true,
    "info": "workday",
-   "jobs": 6
+   "jobs": 7
   },
   {
    "company": "Navi",

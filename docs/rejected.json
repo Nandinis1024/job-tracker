@@ -253,13 +253,6 @@
  },
  {
   "company": "Bosch",
-  "title": "Apriso MES Engineer",
-  "location": "bangalore, , India",
-  "why": "not a software title",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146789028-apriso-mes-engineer"
- },
- {
-  "company": "Bosch",
   "title": "Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems",
   "location": "bengaluru, , India",
   "why": "old (2026-07-27)",
@@ -271,6 +264,13 @@
   "location": "hosur road bangalore, , India",
   "why": "old (2026-08-25)",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000145443839-model-based-design-mbd-engineer-ect"
+ },
+ {
+  "company": "Bosch",
+  "title": "Apriso MES Engineer",
+  "location": "bangalore, , India",
+  "why": "old (2026-09-01)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146789028-apriso-mes-engineer"
  },
  {
   "company": "Canonical",
@@ -470,24 +470,24 @@
  },
  {
   "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
-  "company": "HP",
   "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
  },
  {
   "company": "HP",
   "title": "Software System Engineer",
-  "location": "2 Locations",
-  "why": "location",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
   "company": "Hevo Data",
@@ -534,13 +534,6 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru; Gurugram",
-  "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
- },
- {
-  "company": "MongoDB",
-  "title": "Technical Services Engineer",
   "location": "Bengaluru",
   "why": "asks 5+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
@@ -555,6 +548,13 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
+  "location": "Bengaluru; Gurugram",
+  "why": "asks 5+ years",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
+ },
+ {
+  "company": "MongoDB",
+  "title": "Technical Services Engineer",
   "location": "Bengaluru",
   "why": "asks 6+ years",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8007613"
@@ -565,20 +565,6 @@
   "location": "Bengaluru",
   "why": "not a software title",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
- },
- {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
- },
- {
-  "company": "NVIDIA",
-  "title": "System Software Engineer",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549"
  },
  {
   "company": "NVIDIA",
@@ -606,7 +592,7 @@
   "title": "HPC Operations Engineer - EDA Infrastructure",
   "location": "India, Bengaluru",
   "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2031860"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2032599"
  },
  {
   "company": "NVIDIA",
@@ -810,6 +796,13 @@
   "location": "New York City Office / United States (Remote)",
   "why": "old (2026-05-04)",
   "url": "https://jobs.ashbyhq.com/plaid/a9dc0810-546b-4773-9545-2862409e24b4"
+ },
+ {
+  "company": "Plaid",
+  "title": "Software Engineer, Full Stack",
+  "location": "Seattle Office / United States",
+  "why": "old (2026-09-01)",
+  "url": "https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea"
  },
  {
   "company": "Plane",
