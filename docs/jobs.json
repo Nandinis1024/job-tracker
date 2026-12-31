@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-31 07:58 UTC",
-  "count": 81,
-  "stretch": 44,
+  "updated": "2026-12-31 20:33 UTC",
+  "count": 78,
+  "stretch": 45,
   "new": 3,
   "sources_ok": 183,
   "sources_failed": 156
@@ -837,11 +837,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -860,11 +860,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -975,29 +975,6 @@
    "sort_date": "2026-12-30"
   },
   {
-   "id": "Oracle::354416",
-   "company": "Oracle",
-   "title": "Application Software Engineer 1",
-   "location": "India / BENGALURU, KARNATAKA, India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416",
-   "posted": "2026-12-28",
-   "posted_label": null,
-   "remote": false,
-   "source": "Oracle HCM",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-28",
-   "is_new": false,
-   "sort_date": "2026-12-28"
-  },
-  {
    "id": "Goldman Sachs::https://higher.gs.com/roles/186504",
    "company": "Goldman Sachs",
    "title": "Asset & Wealth Management-AM Mosaic Technology-Bengaluru-Associate-Software Engineering",
@@ -1067,29 +1044,6 @@
    "sort_date": "2026-12-23"
   },
   {
-   "id": "Qualcomm::446719814299",
-   "company": "Qualcomm",
-   "title": "Linux Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446719814299",
-   "posted": "2026-12-23",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-23"
-  },
-  {
    "id": "Goldman Sachs::https://higher.gs.com/roles/191245",
    "company": "Goldman Sachs",
    "title": "GBM - Private Dept-Bengaluru-Associate-Software Engineering",
@@ -1109,29 +1063,6 @@
    "level2": false,
    "founding": false,
    "first_seen": "2026-12-22",
-   "is_new": false,
-   "sort_date": "2026-12-22"
-  },
-  {
-   "id": "Microsoft::1970393557113347",
-   "company": "Microsoft",
-   "title": "Software Engineering",
-   "location": "India, Multiple Locations, Multiple Locations / India, Karnataka, Bangalore / India, Telangana, Hyderabad",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113347",
-   "posted": "2026-12-22",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-09",
    "is_new": false,
    "sort_date": "2026-12-22"
   },
@@ -1226,6 +1157,29 @@
    "first_seen": "2026-12-15",
    "is_new": false,
    "sort_date": "2026-12-15"
+  },
+  {
+   "id": "Qualcomm::446720647233",
+   "company": "Qualcomm",
+   "title": "Associate Engineer - DFT",
+   "location": "Bangalore, India",
+   "url": "https://careers.qualcomm.com/careers/job/446720647233",
+   "posted": "2026-12-14",
+   "posted_label": null,
+   "remote": false,
+   "source": "Eightfold",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": null,
+   "fit": "Entry-level match",
+   "entry": true,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-15",
+   "is_new": false,
+   "sort_date": "2026-12-14"
   },
   {
    "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
@@ -1665,29 +1619,6 @@
    "sort_date": "2026-09-17"
   },
   {
-   "id": "NVIDIA::/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
-   "company": "NVIDIA",
-   "title": "Platform Software Engineer – Factory",
-   "location": "India, Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
-   "posted": "2026-12-31",
-   "posted_label": "Posted Today",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Backend",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-31",
-   "is_new": true,
-   "sort_date": "2026-12-31"
-  },
-  {
    "id": "SAP Labs::https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
    "company": "SAP Labs",
    "title": "Associate Platform Engineering",
@@ -2123,6 +2054,29 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-23"
+  },
+  {
+   "id": "Amazon::10619095",
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10619095/software-development-engineer-rbs-tech",
+   "posted": "2026-12-31",
+   "posted_label": null,
+   "remote": false,
+   "source": "amazon.jobs",
+   "tier": "mnc",
+   "category": "Software Engineer (general)",
+   "loc_kind": "Bangalore",
+   "min_years": 3,
+   "fit": "3+ yrs (stretch)",
+   "entry": false,
+   "stretch": true,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-31",
+   "is_new": true,
+   "sort_date": "2026-12-31"
   },
   {
    "id": "Truefoundry::5518110008",
@@ -3873,7 +3827,7 @@
    "company": "Amazon",
    "ok": true,
    "info": "amazon",
-   "jobs": 42
+   "jobs": 43
   },
   {
    "company": "American Express",
@@ -4359,7 +4313,7 @@
    "company": "Microsoft",
    "ok": true,
    "info": "eightfold",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Mindtickle",
@@ -4491,7 +4445,7 @@
    "company": "Oracle",
    "ok": true,
    "info": "oracle_hcm",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Outmarket AI",
@@ -4557,7 +4511,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 11
+   "jobs": 12
   },
   {
    "company": "Ramp",
