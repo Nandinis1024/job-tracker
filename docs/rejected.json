@@ -147,13 +147,6 @@
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
  },
  {
-  "company": "Autostep (YC)",
-  "title": "SWE/AI Engineer/FDE Contractor",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
- },
- {
   "company": "Bosch",
   "title": "eAxle System engineer_Performance",
   "location": "Bengaluru, Karnataka, India",
@@ -463,6 +456,13 @@
  },
  {
   "company": "HP",
+  "title": "Database Engineering SME, Global Database Administration",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
   "title": "Software System Engineer",
   "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
   "why": "asks 4+ years",
@@ -470,16 +470,9 @@
  },
  {
   "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "2 Locations",
-  "why": "location",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
- },
- {
-  "company": "HP",
   "title": "Identity Governance and Administration Engineer",
   "location": "Bengaluru, Karnataka, India",
-  "why": "not a software title",
+  "why": "asks 5+ years",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
  },
  {
@@ -534,16 +527,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
@@ -560,9 +553,16 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
  },
  {
+  "company": "Morgan Stanley",
+  "title": "Full Stack Java Developer",
+  "location": "New York, New York, United States of America",
+  "why": "asks 5+ years",
+  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
+ },
+ {
   "company": "Mspilot (YC)",
   "title": "Founding Engineer - AI Infra",
-  "location": "Remote (from posting)",
+  "location": "Remote (from posting) India",
   "why": "asks 5+ years",
   "url": "https://www.ycombinator.com/companies/mspilot/jobs/CuNpIm2-founding-engineer-ai-infra"
  },
@@ -572,6 +572,13 @@
   "location": "India, Bengaluru",
   "why": "asks 5+ years",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
  },
  {
   "company": "NVIDIA",
@@ -600,20 +607,6 @@
   "location": "India, Bengaluru / India, Pune",
   "why": "old (2026-07-20)",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "old (2026-07-29)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
- },
- {
-  "company": "Novelcare (YC)",
-  "title": "Software Engineer",
-  "location": "Remote (from posting)",
-  "why": "location",
-  "url": "https://www.ycombinator.com/companies/novelcare/jobs/jaYqk7J-software-engineer"
  },
  {
   "company": "Okta",
@@ -865,14 +858,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
@@ -883,10 +876,10 @@
  },
  {
   "company": "Qualcomm",
-  "title": "2027 Campus Hire_ System Engineer",
+  "title": "WLAN- Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334828"
+  "url": "https://careers.qualcomm.com/careers/job/446721334036"
  },
  {
   "company": "Recall Ai (YC)",
