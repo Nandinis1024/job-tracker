@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-31 20:33 UTC",
-  "count": 78,
+  "updated": "2027-01-01 08:23 UTC",
+  "count": 76,
   "stretch": 45,
   "new": 3,
   "sources_ok": 183,
@@ -492,6 +492,29 @@
    "sort_date": "2026-12-05"
   },
   {
+   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "company": "Morgan Stanley",
+   "title": "Full Stack Java Developer",
+   "location": "New York, New York, United States of America",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
+   "posted": "2026-12-02",
+   "posted_label": "Posted 30+ Days Ago",
+   "remote": false,
+   "source": "Workday",
+   "tier": "mnc",
+   "category": "Full-stack",
+   "loc_kind": "Abroad (check visa)",
+   "min_years": null,
+   "fit": "Check experience",
+   "entry": false,
+   "stretch": false,
+   "level2": false,
+   "founding": false,
+   "first_seen": "2026-12-04",
+   "is_new": false,
+   "sort_date": "2026-12-02"
+  },
+  {
    "id": "Reddit::8415139",
    "company": "Reddit",
    "title": "Full-Stack Software Engineer, Signals",
@@ -513,29 +536,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-12-02"
-  },
-  {
-   "id": "Morgan Stanley::/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "company": "Morgan Stanley",
-   "title": "Full Stack Java Developer",
-   "location": "New York, New York, United States of America",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825",
-   "posted": "2026-12-01",
-   "posted_label": "Posted 30+ Days Ago",
-   "remote": false,
-   "source": "Workday",
-   "tier": "mnc",
-   "category": "Full-stack",
-   "loc_kind": "Abroad (check visa)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-12-01"
   },
   {
    "id": "Qualcomm::446720751091",
@@ -837,11 +837,11 @@
    "sort_date": "2026-10-08"
   },
   {
-   "id": "Stripe::8214616",
+   "id": "Stripe::8214618",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | Canada Locations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+   "location": "N/A | US",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -860,11 +860,11 @@
    "sort_date": "2026-09-28"
   },
   {
-   "id": "Stripe::8214618",
+   "id": "Stripe::8214616",
    "company": "Stripe",
    "title": "Full Stack Engineer, Enterprise Engineering",
-   "location": "N/A | US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+   "location": "N/A | Canada Locations",
+   "url": "https://stripe.com/jobs/search?gh_jid=8214616",
    "posted": "2026-09-28",
    "posted_label": null,
    "remote": false,
@@ -927,29 +927,6 @@
    "first_seen": "2026-12-04",
    "is_new": false,
    "sort_date": "2026-09-03"
-  },
-  {
-   "id": "OpenAI::c442eab0-b8b4-40f6-b0f2-0fc91aea294a",
-   "company": "OpenAI",
-   "title": "Product Engineer, Cyber",
-   "location": "San Francisco / United States (Remote)",
-   "url": "https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a",
-   "posted": "2026-09-02",
-   "posted_label": null,
-   "remote": true,
-   "source": "Ashby",
-   "tier": "remote_global",
-   "category": "Full-stack",
-   "loc_kind": "Abroad remote (check eligibility)",
-   "min_years": null,
-   "fit": "Check experience",
-   "entry": false,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-04",
-   "is_new": false,
-   "sort_date": "2026-09-02"
   },
   {
    "id": "PayPal::274924240530",
@@ -1157,29 +1134,6 @@
    "first_seen": "2026-12-15",
    "is_new": false,
    "sort_date": "2026-12-15"
-  },
-  {
-   "id": "Qualcomm::446720647233",
-   "company": "Qualcomm",
-   "title": "Associate Engineer - DFT",
-   "location": "Bangalore, India",
-   "url": "https://careers.qualcomm.com/careers/job/446720647233",
-   "posted": "2026-12-14",
-   "posted_label": null,
-   "remote": false,
-   "source": "Eightfold",
-   "tier": "mnc",
-   "category": "Software Engineer (general)",
-   "loc_kind": "Bangalore",
-   "min_years": null,
-   "fit": "Entry-level match",
-   "entry": true,
-   "stretch": false,
-   "level2": false,
-   "founding": false,
-   "first_seen": "2026-12-15",
-   "is_new": false,
-   "sort_date": "2026-12-14"
   },
   {
    "id": "Clerk::ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
@@ -3002,12 +2956,6 @@
    "jobs": 0
   },
   {
-   "company": "Deel",
-   "ok": false,
-   "info": "no board found for slugs ['deel']",
-   "jobs": 0
-  },
-  {
    "company": "Delhivery",
    "ok": false,
    "info": "no board found for slugs ['delhivery']",
@@ -3071,6 +3019,12 @@
    "company": "Exotel",
    "ok": false,
    "info": "no board found for slugs ['exotel']",
+   "jobs": 0
+  },
+  {
+   "company": "Expedia Group",
+   "ok": false,
+   "info": "RuntimeError: no job links found on page (site layout may have changed)",
    "jobs": 0
   },
   {
@@ -3845,7 +3799,7 @@
    "company": "Apple",
    "ok": true,
    "info": "browser",
-   "jobs": 2
+   "jobs": 1
   },
   {
    "company": "Asana",
@@ -3998,6 +3952,12 @@
    "jobs": 0
   },
   {
+   "company": "Deel",
+   "ok": true,
+   "info": "bamboohr:deel",
+   "jobs": 0
+  },
+  {
    "company": "Deliveroo",
    "ok": true,
    "info": "greenhouse:deliveroo",
@@ -4061,12 +4021,6 @@
    "company": "Even Healthcare",
    "ok": true,
    "info": "ashby:even",
-   "jobs": 0
-  },
-  {
-   "company": "Expedia Group",
-   "ok": true,
-   "info": "browser",
    "jobs": 0
   },
   {
@@ -4511,7 +4465,7 @@
    "company": "Qualcomm",
    "ok": true,
    "info": "eightfold",
-   "jobs": 12
+   "jobs": 11
   },
   {
    "company": "Ramp",
@@ -4829,7 +4783,7 @@
    "company": "YC startups (remote)",
    "ok": true,
    "info": "browser",
-   "jobs": 6
+   "jobs": 7
   },
   {
    "company": "Zania",
