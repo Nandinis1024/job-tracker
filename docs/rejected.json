@@ -462,6 +462,27 @@
   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer"
  },
  {
+  "company": "HP",
+  "title": "Database Engineering SME, Global Database Administration",
+  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
+  "why": "asks 12+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
+ },
+ {
+  "company": "HP",
+  "title": "Software System Engineer",
+  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
+  "why": "asks 4+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
+ },
+ {
+  "company": "HP",
+  "title": "Identity Governance and Administration Engineer",
+  "location": "Bengaluru, Karnataka, India",
+  "why": "asks 5+ years",
+  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
+ },
+ {
   "company": "Hevo Data",
   "title": "SDE II",
   "location": "Bangalore, India",
@@ -513,16 +534,16 @@
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Bengaluru",
+  "location": "Gurugram | Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
  },
  {
   "company": "MongoDB",
   "title": "Technical Services Engineer",
-  "location": "Gurugram | Bengaluru",
+  "location": "Bengaluru",
   "why": "asks 5+ years",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650"
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
  },
  {
   "company": "MongoDB",
@@ -546,18 +567,53 @@
   "url": "https://www.ycombinator.com/companies/mspilot/jobs/CuNpIm2-founding-engineer-ai-infra"
  },
  {
+  "company": "NVIDIA",
+  "title": "Platform Software Engineer – Factory",
+  "location": "India, Bengaluru",
+  "why": "asks 5+ years",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "CAD Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Chip Power Estimation Engineer",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer - EDA Infrastructure",
+  "location": "India, Bengaluru",
+  "why": "not a software title",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2032599"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "AI Developer Technology Engineer",
+  "location": "India, Bengaluru / India, Pune",
+  "why": "old (2026-07-20)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "HPC Operations Engineer",
+  "location": "India, Bengaluru",
+  "why": "old (2026-07-29)",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
+ },
+ {
   "company": "Okta",
   "title": "Demo Engineering Developer",
   "location": "Bengaluru, India",
   "why": "asks 5+ years",
   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182"
- },
- {
-  "company": "Onetext (YC)",
-  "title": "Engineering Leader",
-  "location": "Remote (from posting) India",
-  "why": "asks 6+ years",
-  "url": "https://www.ycombinator.com/companies/onetext/jobs/IdYhq5x-engineering-leader"
  },
  {
   "company": "OpenAI",
@@ -809,14 +865,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
@@ -827,10 +883,10 @@
  },
  {
   "company": "Qualcomm",
-  "title": "WLAN- Engineer",
+  "title": "2027 Campus Hire_ System Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721334036"
+  "url": "https://careers.qualcomm.com/careers/job/446721334828"
  },
  {
   "company": "Recall Ai (YC)",
