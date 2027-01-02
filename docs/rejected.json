@@ -147,6 +147,13 @@
   "url": "https://www.ycombinator.com/companies/autoace/jobs/56pn7Dj-software-engineer-full-stack"
  },
  {
+  "company": "Autostep (YC)",
+  "title": "SWE/AI Engineer/FDE Contractor",
+  "location": "Remote (from posting)",
+  "why": "location",
+  "url": "https://www.ycombinator.com/companies/autostep/jobs/Ea7OtaG-swe-ai-engineer-fde-contractor"
+ },
+ {
   "company": "Bosch",
   "title": "eAxle System engineer_Performance",
   "location": "Bengaluru, Karnataka, India",
@@ -455,27 +462,6 @@
   "url": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer"
  },
  {
-  "company": "HP",
-  "title": "Database Engineering SME, Global Database Administration",
-  "location": "Tlaquepaque, Jalisco, Mexico / Bengaluru, Karnataka, India",
-  "why": "asks 12+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Database-Engineering-SME--Global-Database-Administration_3170490-1"
- },
- {
-  "company": "HP",
-  "title": "Software System Engineer",
-  "location": "Bengaluru, Karnataka, India / Tlaquepaque, Jalisco, Mexico",
-  "why": "asks 4+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/Data-Analytics--AI-Platforms_3165880-1"
- },
- {
-  "company": "HP",
-  "title": "Identity Governance and Administration Engineer",
-  "location": "Bengaluru, Karnataka, India",
-  "why": "asks 5+ years",
-  "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/IGA-Engineer_3149122-1"
- },
- {
   "company": "Hevo Data",
   "title": "SDE II",
   "location": "Bangalore, India",
@@ -553,60 +539,11 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
  },
  {
-  "company": "Morgan Stanley",
-  "title": "Full Stack Java Developer",
-  "location": "New York, New York, United States of America",
-  "why": "asks 5+ years",
-  "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825"
- },
- {
   "company": "Mspilot (YC)",
   "title": "Founding Engineer - AI Infra",
-  "location": "Remote (from posting) India",
+  "location": "Remote (from posting)",
   "why": "asks 5+ years",
   "url": "https://www.ycombinator.com/companies/mspilot/jobs/CuNpIm2-founding-engineer-ai-infra"
- },
- {
-  "company": "NVIDIA",
-  "title": "Platform Software Engineer – Factory",
-  "location": "India, Bengaluru",
-  "why": "asks 5+ years",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195"
- },
- {
-  "company": "NVIDIA",
-  "title": "CAD Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1"
- },
- {
-  "company": "NVIDIA",
-  "title": "Chip Power Estimation Engineer",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Chip-Power-Estimation-Engineer_JR2025565"
- },
- {
-  "company": "NVIDIA",
-  "title": "HPC Operations Engineer - EDA Infrastructure",
-  "location": "India, Bengaluru",
-  "why": "not a software title",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2032599"
- },
- {
-  "company": "NVIDIA",
-  "title": "AI Developer Technology Engineer",
-  "location": "India, Bengaluru / India, Pune",
-  "why": "old (2026-07-20)",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/AI-Developer-Technology-Engineer_JR2008156"
  },
  {
   "company": "Okta",
@@ -614,6 +551,13 @@
   "location": "Bengaluru, India",
   "why": "asks 5+ years",
   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182"
+ },
+ {
+  "company": "Onetext (YC)",
+  "title": "Engineering Leader",
+  "location": "Remote (from posting) India",
+  "why": "asks 6+ years",
+  "url": "https://www.ycombinator.com/companies/onetext/jobs/IdYhq5x-engineering-leader"
  },
  {
   "company": "OpenAI",
@@ -756,6 +700,13 @@
   "url": "https://jobs.ashbyhq.com/openai/c442eab0-b8b4-40f6-b0f2-0fc91aea294a"
  },
  {
+  "company": "OpenAI",
+  "title": "Full Stack Software Engineer, Product Explorations",
+  "location": "San Francisco / United States (Remote)",
+  "why": "old (2026-09-03)",
+  "url": "https://jobs.ashbyhq.com/openai/4d1ede8c-3d4c-4503-8408-81e4b68c5c91"
+ },
+ {
   "company": "Outmarket AI",
   "title": "Full Stack AI Engineer",
   "location": "Remote US / Remote India / United States",
@@ -858,14 +809,14 @@
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446722548488"
+  "url": "https://careers.qualcomm.com/careers/job/446721997186"
  },
  {
   "company": "Qualcomm",
   "title": "Engineer",
   "location": "Bangalore, India",
   "why": "not a software title",
-  "url": "https://careers.qualcomm.com/careers/job/446721997186"
+  "url": "https://careers.qualcomm.com/careers/job/446722548488"
  },
  {
   "company": "Qualcomm",
